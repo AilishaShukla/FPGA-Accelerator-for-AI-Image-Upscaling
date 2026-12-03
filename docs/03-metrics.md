@@ -66,7 +66,7 @@ Target |error| ≤ 20 %. If it is larger, explain why in the report (AXI burst s
 | Compute roof (GOPS) | 2 · DSP_count · f (one INT8 MAC per DSP per cycle; double it only if packing is implemented) |
 | Memory roof | BW_DDR · arithmetic intensity |
 | Arithmetic intensity, L2 alone | OPS_L2 / (IFM + OFM + weights bytes) = 10.75 G / 28.0 MB ≈ **384 OP/B** |
-| Arithmetic intensity, app layer-by-layer | 12.35 G / ~57 MB ≈ 215 OP/B |
+| Arithmetic intensity, app layer-by-layer | 12.35 G / 59.8 MB ≈ 207 OP/B (`model/roofline.py`) |
 
 Plot every version's measured GOPS as a point. Points should move up toward the compute roof as the versions improve. DSP_count and BW_DDR come from the VCK5000 data sheet; cite it.
 

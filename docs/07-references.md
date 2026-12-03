@@ -58,7 +58,7 @@ Every claim in the proposal and reports should cite an ID from here. Status: ✅
 | ID | Reference | Used for | Status |
 |---|---|---|---|
 | R21 | AMD, *Versal AI Core Series Data Sheet: Overview* (DS950). VC1902: **1,968 DSP engines** | Roofline compute roof | ✅ count; cite DS950 directly |
-| R22 | AMD, *VCK5000 Versal Development Card* product brief / UG1428. 16 GB off-chip memory; **102.4 GB/s** listed as off-chip bandwidth ([brief](https://www.mouser.com/datasheet/2/903/xilinx_vck5000_product_brief-2634597.pdf)) | Roofline memory roof | ⚠️ sources disagree (one table says 70 GB/s "DDR" vs. 102.4 "total"): confirm in UG1428 |
+| R22 | AMD, *VCK5000 Versal Development Card* product brief / UG1428. 16 GB off-chip memory; **102.4 GB/s** listed as off-chip bandwidth ([brief](https://www.mouser.com/datasheet/2/903/xilinx_vck5000_product_brief-2634597.pdf)) | Roofline memory roof | ✅ `platforminfo` on the course platform: "four channels of DDR4-3200" = 4 × 25.6 = 102.4 GB/s peak (saved in `results/profile/platforminfo.txt`) |
 | R23 | AMD, *VCK5000 Gen4x8 QDMA Vitis Platform* user guide. [link](https://xilinx.github.io/Alveo-Versal-Platforms/alveoversalplatforms/build/html/docs/user-guide/ug_vck5000_gen4x8_qdma.html) | Platform memory banks and connectivity for the `.cfg` | ✅ |
 | R24 | AMD, *Vitis High-Level Synthesis User Guide* (UG1399), 2022.2 edition | Pragmas: pipeline, unroll, array_partition, dataflow, stream | ✅ |
 | R25 | [github.com/Xilinx/Vitis-HLS-Introductory-Examples](https://github.com/Xilinx/Vitis-HLS-Introductory-Examples) | Minimal HLS patterns (line buffer, dataflow, streams) | ✅ |

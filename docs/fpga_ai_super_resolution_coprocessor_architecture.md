@@ -75,14 +75,14 @@ The proposal still needs **measured** profiling. Time each layer of the C++ gold
 | Parameter | Value | Source / note |
 |---|---|---|
 | Kernel clock | 200 MHz | Fixed by course Makefile |
-| DSP58 slices (VC1902) | ≈1,968 | **Verify** against the VCK5000 data sheet |
-| Off-chip memory | DDR4 | **Look up** peak bandwidth for the roofline |
+| DSP58 slices (VC1902) | 1,968 | DS950 [R21]; `platforminfo` confirms device `xcvc1902` |
+| Off-chip memory | 4 × DDR4-3200 = **102.4 GB/s** peak; one 512-bit AXI port at 200 MHz = 12.8 GB/s | `platforminfo` description [R22, R23] |
 | Total weights (all layers, INT8) | ≈21 KB | Fits entirely in on-chip BRAM/registers |
 
 **Compute roof:** 1 INT8 MAC per DSP per cycle gives ≈1,968 × 200 MHz ≈ 394 GMAC/s ≈ **0.79 TOPS**. That is an upper bound; a realistic design will use a fraction of it. Packing 2 INT8 MACs per DSP could roughly double it (report this only if it is actually implemented).
 
 **Arithmetic intensity:**
-- *Layer-by-layer through DDR:* about 57 MB of traffic per 540² frame (dominated by the 64-channel and 32-channel intermediates) → ≈215 OP/byte.
+- *Layer-by-layer through DDR:* about 60 MB of traffic per 540² frame (dominated by the 64-channel and 32-channel intermediates; includes pixel-shuffle traffic and bias) → ≈207 OP/byte (`model/roofline.py`).
 - *Fully fused, streaming:* about 1.5 MB (input + output only) → ≈8,400 OP/byte.
 
 Both points sit far to the right of any realistic DDR ridge point. **The design is compute-bound**, so the optimization effort belongs in the MAC array and II, not in memory bandwidth. Wide ports still matter so that loads don't serialize against compute.
@@ -118,7 +118,7 @@ Key design decisions:
 - **Packing:** 64 INT8 values per 512-bit word. Derive every wide index from the scalar index, then divide by elements-per-word (the Lab 2 lesson).
 - **Pixel shuffle** is a pure address remap. Do it in `writeOFM` or on the host.
 
-**Expected L2 performance (To × Ti = 512):** 5.37 GMAC / 512 ≈ 10.5 M cycles → **≈52 ms per 540² frame** at 200 MHz (≈102 GOPS). This is the baseline for the analytical model. Doubling the MAC array to 1,024 roughly halves it, if DSPs and timing allow.
+**Expected L2 performance (To × Ti = 512):** 5.37 GMAC / 512 ≈ 10.5 M cycles → **≈52 ms per 540² frame** at 200 MHz (≈102 GMAC/s ≈ **205 GOPS**). This is the baseline for the analytical model. Doubling the MAC array to 1,024 roughly halves it, if DSPs and timing allow.
 
 ---
 

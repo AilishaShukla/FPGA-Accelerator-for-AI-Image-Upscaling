@@ -1,0 +1,121 @@
+==========================
+Basic Platform Information
+==========================
+Platform:           gen4x8_qdma_2
+File:               /opt/xilinx/platforms/xilinx_vck5000_gen4x8_qdma_2_202220_1/xilinx_vck5000_gen4x8_qdma_2_202220_1.xpfm
+Description:        
+This platform targets the Versal VCK5000 Alveo Developer Kit. This high-performance acceleration platform features four channels of DDR4-3200 SDRAM, and Xilinx XDMA for PCI Express with PCIe Gen4x8 connectivity.
+    
+
+=====================================================
+Reconfigurable Partition Platform (Shell) Information
+=====================================================
+  Reconfigurable Partition:
+    id: 0
+    Hardware Platform:            /opt/xilinx/platforms/xilinx_vck5000_gen4x8_qdma_2_202220_1/hw/xilinx_vck5000_gen4x8_qdma_2_202220_1.xsa
+    Hardware Emulation Platform:  /opt/xilinx/platforms/xilinx_vck5000_gen4x8_qdma_2_202220_1/hw_emu/hw_emu.xsa
+
+=====================================
+Hardware Platform (Shell) Information
+=====================================
+Vendor:                           xilinx
+Board:                            VCK5000 (gen4x8_qdma_2)
+Name:                             gen4x8_qdma_2
+Version:                          202220.1
+Generated Version:                2022.2
+Hardware:                         1
+Software Emulation:               1
+Hardware Emulation:               0
+Hardware Emulation Platform:      0
+FPGA Family:                      versal
+FPGA Device:                      xcvc1902
+Board Vendor:                     xilinx.com
+Board Name:                       xilinx.com:vck5000:1.0
+Board Part:                       xcvc1902-vsvd1760-2MP-e-S
+
+==========
+Design IDs
+==========
+  Design ID:             144035756
+  Parent ID:             534844207
+  Node ID:               4097379089
+
+=====================
+Interface Information
+=====================
+  Interface Name: PCIe
+  Interface Type: gen4x8
+  PCIe Vendor Id:    0x10ee
+  PCIe Device Id:    0x5048
+  PCIe Subsystem Id: 0x000e
+
+=================
+Clock Information
+=================
+  Default Clock Index: 0
+  Clock Index:         0
+    Frequency:         299.996999
+  Clock Index:         1
+    Frequency:         499.994999
+  Clock Index:         2
+    Frequency:         99.999992
+
+==========
+Valid SLRs
+==========
+SLR0
+
+=====================
+Resource Availability
+=====================
+  =====
+  Total
+  =====
+    LUTs:  887807
+    FFs:   1780497
+    BRAMs: 967
+
+  =======
+  Per SLR
+  =======
+    SLR0:
+
+==================
+Memory Information
+==================
+  Bus SP Tag: BRAM
+  Bus SP Tag: MC_NOC0
+
+=============================
+Software Platform Information
+=============================
+Number of Runtimes:            1
+Default System Configuration:  config0_0
+System Configurations:
+  System Config Name:                      config0_0
+  System Config Description:               config0_0 Linux OS on x86_0
+  System Config Default Processor Group:   x86_0
+  System Config Default Boot Image:        standard
+  System Config Is QEMU Supported:         1
+  System Config Processor Groups:
+    Processor Group Name:      x86_0
+    Processor Group CPU Type:  x86
+    Processor Group OS Name:   Linux OS
+    Processor Group Name:      aie_domain
+    Processor Group CPU Type:  ai_engine
+    Processor Group OS Name:   aie_runtime
+  System Config Boot Images:
+    Boot Image Name:           standard
+    Boot Image Type:           
+    Boot Image BIF:            
+    Boot Image Data:           
+    Boot Image Boot Mode:      
+    Boot Image RootFileSystem: 
+    Boot Image Mount Path:     
+    Boot Image Read Me:        
+    Boot Image QEMU Args:      config0_0/qemu/pmc_args.txt:config0_0/qemu/qemu_args.txt
+    Boot Image QEMU Boot:      
+    Boot Image QEMU Dev Tree:  
+Supported Runtimes:
+  Runtime: OpenCL
+

@@ -25,6 +25,7 @@ extern "C" void conv3x3_l2(const block_t *ifm, const block_t *wts, const block_t
 
 ofm_word:
     for (int q = 0; q < n_words; q++) {
+#pragma HLS loop_tripcount min = 1 max = 145800 avg = 145800  // 540*540/2: lets csynth report cycles
         block_t out = 0;
     pixel:
         for (int p = 0; p < PIX_PER_OFM_WORD; p++) {

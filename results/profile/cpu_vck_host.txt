@@ -1,0 +1,1 @@
+# Machine: Intel(R) Xeon(R) Gold 6346 CPU @ 3.10GHz, g++ (Ubuntu 9.4.0-1ubuntu1~20.04.2) 9.4.0, -O2, single thread. Date: 2026-11-19. echo # Command: ./profile_cpu 540 540 10 ./profile_cpu 540 540 10

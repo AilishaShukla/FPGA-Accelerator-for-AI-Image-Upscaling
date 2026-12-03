@@ -6,23 +6,23 @@ Each row maps a guideline requirement (the course guideline PDF, kept locally an
 
 | ✓ | Required content | Section | Source |
 |---|---|---|---|
-| [ ] | Project scope and target application | 1 | [00-goals.md](00-goals.md), brief §1–2 |
-| [ ] | Profiling results (timer-based or literature) | 2 | B5 CPU timing + analytical table (brief §4) |
-| [ ] | Why this kernel | 3 | L2 = 87 % of MACs; Amdahl's law |
-| [ ] | Expected delivery + how to evaluate | 4 | [00-goals.md](00-goals.md) goals table, [03-metrics.md](03-metrics.md) |
-| [ ] | Timeline for the three milestones | 5 | [04-plan.md](04-plan.md) |
-| [ ] | Background, related work, tools | 6 | [07-references.md](07-references.md) suggested paragraph |
-| [ ] | Supplement (links, papers) | App. | 07-references §G |
+| [x] | Project scope and target application | 1 | [00-goals.md](00-goals.md), brief §1–2 |
+| [x] | Profiling results (timer-based or literature) | 2 | B5 CPU timing + analytical table (brief §4) |
+| [x] | Why this kernel | 3 | L2 = 87 % of MACs; Amdahl's law |
+| [x] | Expected delivery + how to evaluate | 4 | [00-goals.md](00-goals.md) goals table, [03-metrics.md](03-metrics.md) |
+| [x] | Timeline for the three milestones | 5 | [04-plan.md](04-plan.md) |
+| [x] | Background, related work, tools | 6 | [07-references.md](07-references.md) suggested paragraph |
+| [x] | Supplement (links, papers) | App. | 07-references §G |
 
 ## Milestone 1 report
 
 | ✓ | Required content | Source |
 |---|---|---|
-| [ ] | Target application stated (ESPCN ×2, Y, INT8) | [06-model-and-quantization.md](06-model-and-quantization.md) §1 |
-| [ ] | Model architecture, layer by layer (conv and non-conv: ReLU, pixel shuffle) | 06 §1 |
-| [ ] | Per-layer kernel information: shapes, MACs, bytes, measured time | Brief §4 + B5 |
-| [ ] | Roofline on VCK5000, with L2 and whole-app points | [03-metrics.md](03-metrics.md) §5, R17/R18/R21/R22 |
-| [ ] | Quantization quality (T0) | `eval_psnr.py` output |
+| [x] | Target application stated (ESPCN ×2, Y, INT8) | [06-model-and-quantization.md](06-model-and-quantization.md) §1 |
+| [x] | Model architecture, layer by layer (conv and non-conv: ReLU, pixel shuffle) | 06 §1 |
+| [x] | Per-layer kernel information: shapes, MACs, bytes, measured time | Brief §4 + B5 |
+| [x] | Roofline on VCK5000, with L2 and whole-app points | [03-metrics.md](03-metrics.md) §5, R17/R18/R21/R22 |
+| [x] | Quantization quality (T0) | `eval_psnr.py` output |
 
 ## Milestone 2 report
 
