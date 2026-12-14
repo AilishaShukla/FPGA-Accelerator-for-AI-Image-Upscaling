@@ -1,5 +1,15 @@
 # INT8 Super-Resolution CNN Accelerator on the AMD VCK5000
 
+![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)
+![Vitis HLS](https://img.shields.io/badge/Vitis%20HLS-2022.2-ED1C24?logo=amd&logoColor=white)
+![AMD VCK5000](https://img.shields.io/badge/AMD-Versal%20VCK5000-ED1C24?logo=amd&logoColor=white)
+![XRT](https://img.shields.io/badge/XRT-host%20runtime-555555)
+![Python](https://img.shields.io/badge/Python-3.9-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-INT8%20quantization-EE4C2C?logo=pytorch&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-reference%20model-013243?logo=numpy&logoColor=white)
+![Timing](https://img.shields.io/badge/timing-closed%20at%20200%20MHz-2E7D32)
+![Tests](https://img.shields.io/badge/tests-11%2F11%20injected%20bugs%20caught-2E7D32)
+
 A custom FPGA accelerator, written in C++ with Vitis HLS, for the heaviest layer of an image-upscaling neural network (ESPCN ×2). It runs on a real AMD/Xilinx VCK5000 data-center card, and its output matches a software reference **bit for bit**.
 
 | **7,521×** faster than baseline | **120×** faster than a CPU core | **406.9 GOPS** at 200 MHz | **0 / 9.3 M** output errors | **±2 %** cycle-model accuracy |
@@ -18,8 +28,6 @@ All numbers were measured on the board: one 540×540 frame, the median of 10 run
 - **Designed the hardware** in four versions (V0 → V3): a 1,024-MAC parallel array, line buffers that read each pixel from DDR once, and a streaming dataflow pipeline that overlaps I/O with compute.
 - **Predicted each version's speed** from the HLS schedule before every 30-minute build. All four predictions landed within 2 % of the measured time.
 - **Built a test-first flow**: a bit-exact C++ golden model, a laptop testbench that catches 11 out of 11 injected bugs, hardware emulation, then on-board runs.
-
-**Tools:** C++17 · Vitis HLS / Vivado 2022.2 · XRT · AMD Versal VCK5000 · Python / PyTorch / NumPy
 
 ---
 
@@ -58,7 +66,7 @@ L2 was 84.7 % of the CPU time, so accelerating it alone can give at most 6.5× (
 
 ---
 
-## Proof it runs on hardware
+## Running on real hardware
 
 ![Terminal output of host.exe for V0-V3 on the VCK5000](docs/figs/runs_v0_v3.png)
 
@@ -137,6 +145,21 @@ More detail: [architecture](docs/01-architecture.md) · [quantization](docs/06-m
 
 The testbench is itself tested. A kernel that writes zeros must fail, and `make t2-mutation` injects 11 realistic bugs (flipped kernel, off-by-one channel slice, missing padding, 16-bit accumulator, truncating instead of rounding, ...). Every one must be caught. Full plan: [docs/02-test-plan.md](docs/02-test-plan.md).
 </details>
+
+---
+
+## Tech stack
+
+| Layer | Choice | Why |
+|---|---|---|
+| Hardware | ![AMD](https://img.shields.io/badge/-AMD%20Versal%20VCK5000-ED1C24?logo=amd&logoColor=white) | Data-center FPGA card with 1,968 DSPs, enough for a 1,024-MAC array |
+| Kernel | ![C++](https://img.shields.io/badge/-C%2B%2B17-00599C?logo=cplusplus&logoColor=white) ![Vitis HLS](https://img.shields.io/badge/-Vitis%20HLS%202022.2-ED1C24?logo=amd&logoColor=white) | Hardware written as C++ with pragmas, so each version is a small, testable change |
+| Build | ![Vivado](https://img.shields.io/badge/-Vivado%20%2F%20v%2B%2B-ED1C24?logo=amd&logoColor=white) ![Make](https://img.shields.io/badge/-Make-6D00CC?logo=gnu&logoColor=white) | One command per version, from HLS to a routed bitstream |
+| Host | ![XRT](https://img.shields.io/badge/-XRT-555555) ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?logo=cplusplus&logoColor=white) | Loads the bitstream, moves buffers over PCIe, times every run |
+| Model | ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?logo=pytorch&logoColor=white) | Trains ESPCN ×2 and quantizes it to INT8 |
+| Reference | ![NumPy](https://img.shields.io/badge/-NumPy-013243?logo=numpy&logoColor=white) ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?logo=cplusplus&logoColor=white) | Two independent bit-exact models that check each other and the FPGA |
+| Testing | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) ![g++](https://img.shields.io/badge/-g%2B%2B%20testbench-00599C?logo=cplusplus&logoColor=white) | Laptop testbench plus a mutation test, before any 30-minute build |
+| Report | ![LaTeX](https://img.shields.io/badge/-LaTeX-008080?logo=latex&logoColor=white) | Milestone reports with the roofline and per-version models |
 
 ---
 
