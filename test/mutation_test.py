@@ -24,7 +24,7 @@ MUTANTS = [
      "const ap_int<8> xv = xw(8 * ((ci + 1) % CIN) + 7, 8 * ((ci + 1) % CIN));"),
     ("wrong Cout weight word", "wts[co * TAPS + ky * KSIZE + kx]", "wts[((co + 1) % COUT) * TAPS + ky * KSIZE + kx]"),
     ("output pixels swapped in word", "const int bit = 8 * (COUT * p + co);", "const int bit = 8 * (COUT * (1 - p) + co);"),
-    ("no zero padding at right edge", "ix < 0 || ix >= W", "ix < 0 || ix > W"),
+    ("no zero padding at right edge", "ix >= 0 && ix < W;", "ix >= 0 && ix <= W;"),
     ("bias ignored", "int32_t acc = (ap_int<32>)bword(32 * (co % 16) + 31, 32 * (co % 16));", "int32_t acc = 0;"),
     ("int16 accumulator", "acc += (int32_t)xv * (int32_t)wv;", "acc = (int16_t)(acc + (int32_t)xv * (int32_t)wv);"),
     ("truncate instead of round", "quant::requantize_relu(acc, requant_mult, requant_shift)",

@@ -188,6 +188,6 @@ comp/
 |---|---|---|---|---|
 | V0 | 512b, no pragmas | none, reads DDR per MAC | scalar nested loops | DDR latency per access |
 | V1 | 512b | weights + IFM tile on chip | unroll To×Ti, pipeline II=1 | serialized load → compute → store |
-| V2 | 512b, burst | line buffers, each IFM read once | same as V1 | compute (36 cycles/pixel) |
-| V3 | 512b, burst | line buffers | `dataflow` + streams across read/window/PE/write | compute only, with overlapped I/O |
+| V2 | 512b, burst | circular 3-row line buffer, each IFM row read once | unroll To×Ti = 32×32 (1024 MACs), 18 cycles/pixel (D20) | compute (18 cycles/pixel), serialized row I/O |
+| V3 | 512b, one burst per port for the whole frame | same circular 3-row line buffer, filled from a stream inside the compute loop (column x+1 of row y+1 at step 1 of pixel x) | `dataflow`: `read_ifm` → `compute` (32×32 PE, 18 cycles/pixel) → `write_ofm`, `hls::stream<block_t>` between stages (D21) | compute only (≈ 9,760 cycles/row); I/O fully overlapped |
 | V4* | same | fused L1→L2→L3 or parameterized K/Cin/Cout | stretch | – |

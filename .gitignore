@@ -53,3 +53,9 @@ xrt.run_summary
 
 # --- Local build output ---
 build/
+
+# --- Report build outputs ---
+*.aux
+*.toc
+reports/m3/project_*.zip
+reports/m3/project_*/

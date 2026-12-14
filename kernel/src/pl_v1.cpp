@@ -1,18 +1,5 @@
 // pl_v1.cpp - V1 for ESPCN layer L2 (3x3 conv, 64 -> 32, ReLU).
-//
-// Changes from V0 (docs/01-architecture.md section 6):
-//   * Weights and bias are burst-loaded once into on-chip buffers.
-//   * Per output row, the three IFM rows it needs are burst-loaded into an
-//     on-chip row tile; the output row is collected on chip and burst-written.
-//   * PE array: To = 32 output channels x Ti = 16 input channels = 512 MACs per
-//     cycle. One output pixel takes 9 taps x (64 / 16) Cin chunks = 36 cycles.
-//   * The compute loop runs over (x, tap, chunk) as one flat loop at II = 1, so
-//     the pipeline fills once per row, not once per pixel. Each Cout keeps its
-//     own accumulator; the 16 products of a chunk are summed by an adder tree
-//     before the single loop-carried add, so the recurrence is one add.
-//
-// Load -> compute -> store still run one after another for each row (V2 adds
-// line buffers so each IFM row is read once; V3 overlaps the stages).
+// Weights and input rows held on chip, burst loads and stores, and a pipelined 32x16 MAC array (512 MACs per cycle).
 #include "conv3x3_l2.h"
 #include "quant.h"
 

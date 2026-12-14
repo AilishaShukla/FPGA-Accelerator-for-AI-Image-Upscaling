@@ -1,11 +1,5 @@
 // pl_v0.cpp - V0 baseline for ESPCN layer L2 (3x3 conv, 64 -> 32, ReLU).
-//
-// Straight nested loops with no optimization pragmas: every MAC tap reads its
-// IFM and weight words directly from DDR. This is the correctness baseline and
-// the "before" point for the speedup table (docs/01-architecture.md section 6).
-//
-// Only interface pragmas are used: each AXI pointer on its own bundle, as in
-// the contract. Weights and bias share gmem1.
+// Plain loop nest that reads every operand from DDR; pipelining is off on the tap loops so the hardware is correct.
 #include "conv3x3_l2.h"
 #include "quant.h"
 
@@ -38,12 +32,21 @@ ofm_word:
                 int32_t acc = (ap_int<32>)bword(32 * (co % 16) + 31, 32 * (co % 16));
             ky:
                 for (int ky = 0; ky < KSIZE; ky++) {
+#pragma HLS pipeline off
                 kx:
                     for (int kx = 0; kx < KSIZE; kx++) {
+#pragma HLS pipeline off
                         const int iy = y + ky - 1;
                         const int ix = x + kx - 1;
-                        if (iy < 0 || iy >= H || ix < 0 || ix >= W) continue;  // zero padding
-                        const block_t xw = ifm[iy * W + ix];
+                        // Zero padding: always read (from a safe address), then mask.
+                        // `pipeline off` above: HLS auto-pipelined ky_kx (II 3, depth 84)
+                        // with DDR reads in flight, and that RTL gave wrong values on the
+                        // board (D22). Each tap now finishes before the next starts.
+                        const bool in = iy >= 0 && iy < H && ix >= 0 && ix < W;
+                        const int iy_s = in ? iy : 0;
+                        const int ix_s = in ? ix : 0;
+                        const block_t xr = ifm[iy_s * W + ix_s];
+                        const block_t xw = in ? xr : (block_t)0;
                         const block_t ww = wts[co * TAPS + ky * KSIZE + kx];
                     cin:
                         for (int ci = 0; ci < CIN; ci++) {

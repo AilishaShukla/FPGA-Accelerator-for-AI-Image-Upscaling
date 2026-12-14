@@ -95,6 +95,7 @@ Then copy `results/v1/` back to the laptop (`rsync -av vm1:~/comp/results/ resul
 | Symptom | Likely cause | Fix |
 |---|---|---|
 | `libxrt_coreutil.so.2: cannot open` | XRT not sourced on the VCK | `source /opt/xilinx/xrt/setup.sh` |
+| `v++: not found` (make fails in seconds) | New tmux window or ssh login on the VM without the tools loaded | `cd ~/comp/kernel && source env.sh`, then `rm -rf _x.vN.hw build_dir.vN.hw` and rerun `make` |
 | `xrt::kernel` throws "No such compute unit" | Kernel name mismatch | The HLS top name, `--kernel` flag and host string must all be `conv3x3_l2` |
 | Host hangs at `wait()` | A dataflow stream is unbalanced | Should have been caught by the T2 stream-empty check. Rerun `check_conv.sh` |
 | HLS stuck on "Creating a HLS clock" for more than 10 min | Partitioning is too aggressive | Shrink To×Ti; partition the weights by Cout only |
