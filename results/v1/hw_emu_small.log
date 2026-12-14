@@ -1,0 +1,23 @@
+frame 16x16  mult=1225613774 shift=41  runs=1+1
+load conv3x3_l2_v1_hw_emu.xclbin
+INFO: [HW-EMU 01] Hardware emulation runs simulation underneath. Using a large data set will result in long simulation times. It is recommended that a small dataset is used for faster execution. The flow uses approximate models for Global memories and interconnect and hence the performance data generated is approximate.
+qemu-system-microblazeel: /ps_pmc_rp@0: Disconnected clk=58169621799 ns
+
+configuring penguin scheduler mode
+scheduler config ert(0), dataflow(1), slots(16), cudma(1), cuisr(0), cdma(0), cus(1)
+
+=== metrics (docs/03-metrics.md) ===
+frame             16 x 16
+t_kernel_median   27.002524 s
+t_kernel_min      27.002524 s
+t_kernel_max      27.002524 s
+runs              1 (+1 warm-up)
+spread            0.0 %
+t_h2d             1.332627 s
+t_d2h             0.021071 s
+gops              0.000
+measured_cycles   5400504730
+mismatches        0 / 8192
+TEST PASSED!
+INFO: [HW-EMU 06-0] Waiting for the simulator process to exit
+INFO: [HW-EMU 06-1] All the simulator processes exited successfully

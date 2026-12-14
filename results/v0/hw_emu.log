@@ -1,0 +1,2029 @@
+INFO: [SYSTEM_LINK 82-37] [19:10:00] cf2bd finished successfully
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 429.152 ; gain = 0.000
+; free physical = 22095 ; free virtual = 31358
+INFO: [v++ 60-1441] [19:10:00] Run run_link: Step system_link: Completed
+Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 434.980 ; gain = 0.000
+; free physical = 22152 ; free virtual = 31415
+INFO: [v++ 60-1443] [19:10:00] Run run_link: Step cf2sw: Started
+INFO: [v++ 60-1453] Command Line: cf2sw -sdsl /home/ailisha_shukla/comp/kernel/build_dir.v0
+.hw_emu/link/int/sdsl.dat -rtd /home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/link/in
+t/cf2sw.rtd -nofilter /home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/link/int/cf2sw_f
+ull.rtd -xclbin /home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/link/int/xclbin_orig.x
+ml -o /home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/link/int/xclbin_orig.1.xml
+INFO: [v++ 60-1454] Run Directory: /home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/lin
+k/run_link
+INFO: [v++ 60-1441] [19:10:02] Run run_link: Step cf2sw: Completed
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 434.980 ; gain = 0.000
+; free physical = 22153 ; free virtual = 31417
+INFO: [v++ 60-1443] [19:10:02] Run run_link: Step rtd2_system_diagram: Started
+INFO: [v++ 60-1453] Command Line: rtd2SystemDiagram
+INFO: [v++ 60-1454] Run Directory: /home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/lin
+k/run_link
+INFO: [v++ 60-1441] [19:10:03] Run run_link: Step rtd2_system_diagram: Completed
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.22 . Memory (MB): peak = 434.980 ; gain = 0.0
+00 ; free physical = 22141 ; free virtual = 31404
+INFO: [v++ 60-1443] [19:10:03] Run run_link: Step vpl: Started
+INFO: [v++ 60-1453] Command Line: vpl -t hw_emu -f xilinx_vck5000_gen4x8_qdma_2_202220_1 -s
+ -g --kernel_frequency 200 --remote_ip_cache /home/ailisha_shukla/comp/kernel/.ipcache --ou
+tput_dir /home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/link/int --log_dir /home/aili
+sha_shukla/comp/kernel/build_dir.v0.hw_emu/logs/link --report_dir /home/ailisha_shukla/comp
+/kernel/build_dir.v0.hw_emu/reports/link --config /home/ailisha_shukla/comp/kernel/build_di
+r.v0.hw_emu/link/int/vplConfig.ini -k /home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/
+link/int/kernel_info.dat --webtalk_flag Vitis --temp_dir /home/ailisha_shukla/comp/kernel/b
+uild_dir.v0.hw_emu/link --emulation_mode debug_waveform --no-info --iprepo /home/ailisha_sh
+ukla/comp/kernel/build_dir.v0.hw_emu/link/int/xo/ip_repo/xilinx_com_hls_conv3x3_l2_1_0 --me
+ssageDb /home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/link/run_link/vpl.pb /home/ail
+isha_shukla/comp/kernel/build_dir.v0.hw_emu/link/int/dr.bd.tcl
+INFO: [v++ 60-1454] Run Directory: /home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/lin
+k/run_link
+
+****** vpl v2022.2 (64-bit)
+  **** SW Build 3671529 on 2022-10-13-17:52:11
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+INFO: [VPL 60-839] Read in kernel information from file '/home/ailisha_shukla/comp/kernel/b
+uild_dir.v0.hw_emu/link/int/kernel_info.dat'.
+INFO: [VPL 74-78] Compiler Version string: 2022.2
+INFO: [VPL 60-423]   Target device: xilinx_vck5000_gen4x8_qdma_2_202220_1
+INFO: [VPL 60-1032] Extracting hardware platform to /home/ailisha_shukla/comp/kernel/build_
+dir.v0.hw_emu/link/vivado/vpl/.local/hw_platform
+[19:10:19] Run vpl: Step create_project: Started
+Creating Vivado project.
+[19:10:45] Run vpl: Step create_project: Completed
+[19:10:45] Run vpl: Step create_bd: Started
+[19:11:22] Run vpl: Step create_bd: Completed
+[19:11:22] Run vpl: Step update_bd: Started
+[19:11:24] Run vpl: Step update_bd: Completed
+[19:11:24] Run vpl: Step generate_target: Started
+[19:12:39] Run vpl: Step generate_target: RUNNING...
+^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[
+A^[[A[19:13:56] Run vpl: Step generate_target: RUNNING...
+[19:15:11] Run vpl: Step generate_target: RUNNING...
+[19:16:26] Run vpl: Step generate_target: RUNNING...
+[19:17:41] Run vpl: Step generate_target: RUNNING...
+[19:18:57] Run vpl: Step generate_target: RUNNING...
+[19:19:33] Run vpl: Step generate_target: Completed
+[19:19:33] Run vpl: Step config_hw_emu.gen_scripts: Started
+[19:20:49] Run vpl: Step config_hw_emu.gen_scripts: RUNNING...
+^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[
+A^[[A^[[A^[[A^[[A^[[A[19:22:05] Run vpl: Step config_hw_emu.gen_scripts: RUNNING...
+[19:22:38] Run vpl: Step config_hw_emu.gen_scripts: Completed
+[19:22:38] Run vpl: Step config_hw_emu.compile: Started
+[19:23:53] Run vpl: Step config_hw_emu.compile: RUNNING...
+[19:25:09] Run vpl: Step config_hw_emu.compile: RUNNING...
+[19:25:30] Run vpl: Step config_hw_emu.compile: Completed
+[19:25:30] Run vpl: Step config_hw_emu.elaborate: Started
+[19:26:46] Run vpl: Step config_hw_emu.elaborate: RUNNING...
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_3e08_one_0 is lock
+ed. The IP is locked for the following reason - * The IP Data in the repository is incompat
+ible with the current instance (despite having identical Version and Revision). You will ne
+ed to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_3e08_s00mmu_0 is l
+ocked. The IP is locked for the following reason - * IP definition 'SC MMU (1.0)' for IP 'b
+d_3e08_s00mmu_0' (customized with software release 2022.1) has a different revision in the
+IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_3e08_s00sic_0 is l
+ocked. The IP is locked for the following reason - * IP definition 'SC SI_CONVERTER (1.0)'
+for IP 'bd_3e08_s00sic_0' (customized with software release 2022.1) has a different revisio
+n in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_3ef8_one_0 is lock
+ed. The IP is locked for the following reason - * The IP Data in the repository is incompat
+ible with the current instance (despite having identical Version and Revision). You will ne
+ed to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_3ef8_s00mmu_0 is l
+ocked. The IP is locked for the following reason - * IP definition 'SC MMU (1.0)' for IP 'b
+d_3ef8_s00mmu_0' (customized with software release 2022.1) has a different revision in the
+IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_3ef8_s00sic_0 is l
+ocked. The IP is locked for the following reason - * IP definition 'SC SI_CONVERTER (1.0)'
+for IP 'bd_3ef8_s00sic_0' (customized with software release 2022.1) has a different revisio
+n in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_3f18_one_0 is lock
+ed. The IP is locked for the following reason - * The IP Data in the repository is incompat
+ible with the current instance (despite having identical Version and Revision). You will ne
+ed to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_3f18_s00mmu_0 is l
+ocked. The IP is locked for the following reason - * IP definition 'SC MMU (1.0)' for IP 'b
+d_3f18_s00mmu_0' (customized with software release 2022.1) has a different revision in the
+IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_3f18_s00sic_0 is l
+ocked. The IP is locked for the following reason - * IP definition 'SC SI_CONVERTER (1.0)'
+for IP 'bd_3f18_s00sic_0' (customized with software release 2022.1) has a different revisio
+n in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_5a06_one_0 is lock
+ed. The IP is locked for the following reason - * The IP Data in the repository is incompat
+ible with the current instance (despite having identical Version and Revision). You will ne
+ed to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_5a06_s00mmu_0 is l
+ocked. The IP is locked for the following reason - * IP definition 'SC MMU (1.0)' for IP 'b
+d_5a06_s00mmu_0' (customized with software release 2022.1) has a different revision in the
+IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_5a06_s00sic_0 is l
+ocked. The IP is locked for the following reason - * IP definition 'SC SI_CONVERTER (1.0)'
+for IP 'bd_5a06_s00sic_0' (customized with software release 2022.1) has a different revisio
+n in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_73bb_M00_AXI_nsu_0
+ is locked. The IP is locked for the following reason - * The IP Data in the repository is
+incompatible with the current instance (despite having identical Version and Revision). You
+ will need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_7b0f_M00_AXI_nsu_0
+ is locked. The IP is locked for the following reason - * The IP Data in the repository is
+incompatible with the current instance (despite having identical Version and Revision). You
+ will need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_7b0f_M01_AXI_nsu_0
+ is locked. The IP is locked for the following reason - * The IP Data in the repository is
+incompatible with the current instance (despite having identical Version and Revision). You
+ will need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_7b0f_S00_AXI_nmu_0
+ is locked. The IP is locked for the following reason - * The IP Data in the repository is
+incompatible with the current instance (despite having identical Version and Revision). You
+ will need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_7b0f_S01_AXI_nmu_0
+ is locked. The IP is locked for the following reason - * The IP Data in the repository is
+incompatible with the current instance (despite having identical Version and Revision). You
+ will need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_7b0f_S02_AXI_nmu_0
+ is locked. The IP is locked for the following reason - * The IP Data in the repository is
+incompatible with the current instance (despite having identical Version and Revision). You
+ will need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_7b0f_S03_AXI_nmu_0
+ is locked. The IP is locked for the following reason - * The IP Data in the repository is
+incompatible with the current instance (despite having identical Version and Revision). You
+ will need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_7b0f_S04_AXI_nmu_0
+ is locked. The IP is locked for the following reason - * The IP Data in the repository is
+incompatible with the current instance (despite having identical Version and Revision). You
+ will need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_7b0f_S05_AXI_nmu_0
+ is locked. The IP is locked for the following reason - * The IP Data in the repository is
+incompatible with the current instance (despite having identical Version and Revision). You
+ will need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_7b0f_S06_AXI_nmu_0
+ is locked. The IP is locked for the following reason - * The IP Data in the repository is
+incompatible with the current instance (despite having identical Version and Revision). You
+ will need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_7b0f_S07_AXI_rpu_0
+ is locked. The IP is locked for the following reason - * The IP Data in the repository is
+incompatible with the current instance (despite having identical Version and Revision). You
+ will need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_7b0f_const_0_0 is
+locked. The IP is locked for the following reason - * The IP Data in the repository is inco
+mpatible with the current instance (despite having identical Version and Revision). You wil
+l need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_c6da_cpm_0_0 is lo
+cked. The IP is locked for the following reason - * IP definition 'Versal ACAP CPM4 (1.0)'
+for IP 'bd_c6da_cpm_0_0' (customized with software release 2022.1) has a different revision
+ in the IP Catalog.
+ * IP 'bd_c6da_cpm_0_0' contains one or more locked subcores.* Please repackage the parent
+IP 'bd_c6da'.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_c6da_pspmc_0_0 is
+locked. The IP is locked for the following reason - * IP 'bd_c6da_pspmc_0_0' contains one o
+r more locked subcores.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_fea9_one_0 is lock
+ed. The IP is locked for the following reason - * The IP Data in the repository is incompat
+ible with the current instance (despite having identical Version and Revision). You will ne
+ed to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_fea9_s00mmu_0 is l
+ocked. The IP is locked for the following reason - * IP definition 'SC MMU (1.0)' for IP 'b
+d_fea9_s00mmu_0' (customized with software release 2022.1) has a different revision in the
+IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_fea9_s00sic_0 is l
+ocked. The IP is locked for the following reason - * IP definition 'SC SI_CONVERTER (1.0)'
+for IP 'bd_fea9_s00sic_0' (customized with software release 2022.1) has a different revisio
+n in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_ff49_one_0 is lock
+ed. The IP is locked for the following reason - * The IP Data in the repository is incompat
+ible with the current instance (despite having identical Version and Revision). You will ne
+ed to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_ff49_s00mmu_0 is l
+ocked. The IP is locked for the following reason - * IP definition 'SC MMU (1.0)' for IP 'b
+d_ff49_s00mmu_0' (customized with software release 2022.1) has a different revision in the
+IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_ff49_s00sic_0 is l
+ocked. The IP is locked for the following reason - * IP definition 'SC SI_CONVERTER (1.0)'
+for IP 'bd_ff49_s00sic_0' (customized with software release 2022.1) has a different revisio
+n in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_2f4f_MC0_ddrc_0_ph
+y is locked. The IP is locked for the following reason - * The IP Data in the repository is
+ incompatible with the current instance (despite having identical Version and Revision). Yo
+u will need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_2f4f_MC1_ddrc_0_ph
+y is locked. The IP is locked for the following reason - * The IP Data in the repository is
+ incompatible with the current instance (despite having identical Version and Revision). Yo
+u will need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_2f4f_MC2_ddrc_0_ph
+y is locked. The IP is locked for the following reason - * The IP Data in the repository is
+ incompatible with the current instance (despite having identical Version and Revision). Yo
+u will need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_2f4f_MC3_ddrc_0_ph
+y is locked. The IP is locked for the following reason - * The IP Data in the repository is
+ incompatible with the current instance (despite having identical Version and Revision). Yo
+u will need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_c6da_cpm_0_0_gt_qu
+ad_0 is locked. The IP is locked for the following reason - * IP definition 'Versal ACAPs T
+ransceivers Wizard (1.1)' for IP 'bd_c6da_cpm_0_0_gt_quad_0' (customized with software rele
+ase 2022.1) has a different revision in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_c6da_cpm_0_0_gt_qu
+ad_1 is locked. The IP is locked for the following reason - * IP definition 'Versal ACAPs T
+ransceivers Wizard (1.1)' for IP 'bd_c6da_cpm_0_0_gt_quad_1' (customized with software rele
+ase 2022.1) has a different revision in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP versal_cips_ps_vip_0
+is locked. The IP is locked for the following reason - * IP definition 'Everest VIP (1.0)'
+for IP 'versal_cips_ps_vip_0' (customized with software release 2022.1) has a different rev
+ision in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0_Co
+nfigNoc_0 is locked. The IP is locked for the following reason - * The IP Data in the repos
+itory is incompatible with the current instance (despite having identical Version and Revis
+ion). You will need to upgrade the IP before viewing the customization and generating outpu
+ts.
+ * IP 'VitisRegion_inst_0_ConfigNoc_0' contains one or more locked subcores.* Please upgrad
+e the IP.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0_DD
+RNoc_0 is locked. The IP is locked for the following reason - * The IP Data in the reposito
+ry is incompatible with the current instance (despite having identical Version and Revision
+). You will need to upgrade the IP before viewing the customization and generating outputs.
+ * IP 'VitisRegion_inst_0_DDRNoc_0' contains one or more locked subcores.* Please upgrade t
+he IP.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0_ai
+_engine_0_0 is locked. The IP is locked for the following reason - * IP definition 'AI Engi
+ne (2.0)' for IP 'VitisRegion_inst_0_ai_engine_0_0' (customized with software release 2022.
+1) has a different revision in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0_ax
+i_bram_ctrl_0_0 is locked. The IP is locked for the following reason - * IP definition 'AXI
+ BRAM Controller (4.1)' for IP 'VitisRegion_inst_0_axi_bram_ctrl_0_0' (customized with soft
+ware release 2022.1) has a different revision in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0_cl
+k_wizard_0_0 is locked. The IP is locked for the following reason - * IP definition 'Clocki
+ng Wizard (1.0)' for IP 'VitisRegion_inst_0_clk_wizard_0_0' (customized with software relea
+se 2022.1) has a different revision in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0_em
+b_mem_gen_0_0 is locked. The IP is locked for the following reason - * The IP Data in the r
+epository is incompatible with the current instance (despite having identical Version and R
+evision). You will need to upgrade the IP before viewing the customization and generating o
+utputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0_ic
+n_ctrl_1_0 is locked. The IP is locked for the following reason - * IP definition 'AXI Smar
+tConnect (1.0)' for IP 'VitisRegion_inst_0_icn_ctrl_1_0' (customized with software release
+2022.1) has a different revision in the IP Catalog.
+ * IP 'VitisRegion_inst_0_icn_ctrl_1_0' contains one or more locked subcores.* Target IP de
+finition 'AXI SmartConnect (1.0)' requires a revision change. Please review the change log
+before upgrading the IP.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0_ic
+n_ctrl_2_0 is locked. The IP is locked for the following reason - * IP definition 'AXI Smar
+tConnect (1.0)' for IP 'VitisRegion_inst_0_icn_ctrl_2_0' (customized with software release
+2022.1) has a different revision in the IP Catalog.
+ * IP 'VitisRegion_inst_0_icn_ctrl_2_0' contains one or more locked subcores.* Target IP de
+finition 'AXI SmartConnect (1.0)' requires a revision change. Please review the change log
+before upgrading the IP.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0_ic
+n_ctrl_3_0 is locked. The IP is locked for the following reason - * IP definition 'AXI Smar
+tConnect (1.0)' for IP 'VitisRegion_inst_0_icn_ctrl_3_0' (customized with software release
+2022.1) has a different revision in the IP Catalog.
+ * IP 'VitisRegion_inst_0_icn_ctrl_3_0' contains one or more locked subcores.* Target IP de
+finition 'AXI SmartConnect (1.0)' requires a revision change. Please review the change log
+before upgrading the IP.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0_ic
+n_ctrl_4_0 is locked. The IP is locked for the following reason - * IP definition 'AXI Smar
+tConnect (1.0)' for IP 'VitisRegion_inst_0_icn_ctrl_4_0' (customized with software release
+2022.1) has a different revision in the IP Catalog.
+ * IP 'VitisRegion_inst_0_icn_ctrl_4_0' contains one or more locked subcores.* Target IP de
+finition 'AXI SmartConnect (1.0)' requires a revision change. Please review the change log
+before upgrading the IP.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0_ic
+n_ctrl_5_0 is locked. The IP is locked for the following reason - * IP definition 'AXI Smar
+tConnect (1.0)' for IP 'VitisRegion_inst_0_icn_ctrl_5_0' (customized with software release
+2022.1) has a different revision in the IP Catalog.
+ * IP 'VitisRegion_inst_0_icn_ctrl_5_0' contains one or more locked subcores.* Target IP de
+finition 'AXI SmartConnect (1.0)' requires a revision change. Please review the change log
+before upgrading the IP.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0_no
+c_c2h_0 is locked. The IP is locked for the following reason - * The IP Data in the reposit
+ory is incompatible with the current instance (despite having identical Version and Revisio
+n). You will need to upgrade the IP before viewing the customization and generating outputs
+.
+ * IP 'VitisRegion_inst_0_noc_c2h_0' contains one or more locked subcores.* Please upgrade
+the IP.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0_to
+_delete_kernel_ctrl_0_0 is locked. The IP is locked for the following reason - * IP definit
+ion 'AXI GPIO (2.0)' for IP 'VitisRegion_inst_0_to_delete_kernel_ctrl_0_0' (customized with
+ software release 2022.1) has a different revision in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0_to
+_delete_kernel_ctrl_1_0 is locked. The IP is locked for the following reason - * IP definit
+ion 'AXI GPIO (2.0)' for IP 'VitisRegion_inst_0_to_delete_kernel_ctrl_1_0' (customized with
+ software release 2022.1) has a different revision in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0_to
+_delete_kernel_ctrl_2_0 is locked. The IP is locked for the following reason - * IP definit
+ion 'AXI GPIO (2.0)' for IP 'VitisRegion_inst_0_to_delete_kernel_ctrl_2_0' (customized with
+ software release 2022.1) has a different revision in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0_to
+_delete_kernel_ctrl_3_0 is locked. The IP is locked for the following reason - * IP definit
+ion 'AXI GPIO (2.0)' for IP 'VitisRegion_inst_0_to_delete_kernel_ctrl_3_0' (customized with
+ software release 2022.1) has a different revision in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP design_1_CIPS_0_0 is
+locked. The IP is locked for the following reason - * IP definition 'Control, Interfaces &
+Processing System (3.2)' for IP 'design_1_CIPS_0_0' (customized with software release 2022.
+1) has a newer minor version in the IP Catalog.
+ * IP definition 'Control, Interfaces & Processing System (3.2)' for IP 'design_1_CIPS_0_0'
+ (customized with software release 2022.1) has a different revision in the IP Catalog.* Tar
+get IP definition 'Control, Interfaces & Processing System (3.3)' requires a minor version
+change. Please review the change log before upgrading the IP.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP design_1_cips_noc_0 i
+s locked. The IP is locked for the following reason - * The IP Data in the repository is in
+compatible with the current instance (despite having identical Version and Revision). You w
+ill need to upgrade the IP before viewing the customization and generating outputs.
+ * IP 'design_1_cips_noc_0' contains one or more locked subcores.* Please upgrade the IP.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP design_1_dfx_decouple
+r_0 is locked. The IP is locked for the following reason - * IP definition 'DFX Decoupler (
+1.0)' for IP 'design_1_dfx_decoupler_0' (customized with software release 2022.1) has a dif
+ferent revision in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP design_1_icn_ctrl_0_0
+ is locked. The IP is locked for the following reason - * IP definition 'AXI SmartConnect (
+1.0)' for IP 'design_1_icn_ctrl_0_0' (customized with software release 2022.1) has a differ
+ent revision in the IP Catalog.
+ * IP 'design_1_icn_ctrl_0_0' contains one or more locked subcores.* Target IP definition '
+AXI SmartConnect (1.0)' requires a revision change. Please review the change log before upg
+rading the IP.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP design_1_noc_ddr_0 is
+ locked. The IP is locked for the following reason - * The IP Data in the repository is inc
+ompatible with the current instance (despite having identical Version and Revision). You wi
+ll need to upgrade the IP before viewing the customization and generating outputs.
+ * IP 'design_1_noc_ddr_0' contains one or more locked subcores.* Please upgrade the IP.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_0920_M00_INI_stub_
+nmu_0 is locked. The IP is locked for the following reason - * The IP Data in the repositor
+y is incompatible with the current instance (despite having identical Version and Revision)
+. You will need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_0920_no_black_box_
+0 is locked. The IP is locked for the following reason - * The IP Data in the repository is
+ incompatible with the current instance (despite having identical Version and Revision). Yo
+u will need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_0920_stub_clock_0
+is locked. The IP is locked for the following reason - * The IP Data in the repository is i
+ncompatible with the current instance (despite having identical Version and Revision). You
+will need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_2f4f_MC0_ddrc_0 is
+ locked. The IP is locked for the following reason - * The IP Data in the repository is inc
+ompatible with the current instance (despite having identical Version and Revision). You wi
+ll need to upgrade the IP before viewing the customization and generating outputs.
+ * IP 'bd_2f4f_MC0_ddrc_0' contains one or more locked subcores.* Please repackage the pare
+nt IP 'bd_2f4f'.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_2f4f_MC1_ddrc_0 is
+ locked. The IP is locked for the following reason - * The IP Data in the repository is inc
+ompatible with the current instance (despite having identical Version and Revision). You wi
+ll need to upgrade the IP before viewing the customization and generating outputs.
+ * IP 'bd_2f4f_MC1_ddrc_0' contains one or more locked subcores.* Please repackage the pare
+nt IP 'bd_2f4f'.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_2f4f_MC2_ddrc_0 is
+ locked. The IP is locked for the following reason - * The IP Data in the repository is inc
+ompatible with the current instance (despite having identical Version and Revision). You wi
+ll need to upgrade the IP before viewing the customization and generating outputs.
+ * IP 'bd_2f4f_MC2_ddrc_0' contains one or more locked subcores.* Please repackage the pare
+nt IP 'bd_2f4f'.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_2f4f_MC3_ddrc_0 is
+ locked. The IP is locked for the following reason - * The IP Data in the repository is inc
+ompatible with the current instance (despite having identical Version and Revision). You wi
+ll need to upgrade the IP before viewing the customization and generating outputs.
+ * IP 'bd_2f4f_MC3_ddrc_0' contains one or more locked subcores.* Please repackage the pare
+nt IP 'bd_2f4f'.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_3ac8_S00_AXI_nmu_0
+ is locked. The IP is locked for the following reason - * The IP Data in the repository is
+incompatible with the current instance (despite having identical Version and Revision). You
+ will need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_3ac8_S01_AXI_nmu_0
+ is locked. The IP is locked for the following reason - * The IP Data in the repository is
+incompatible with the current instance (despite having identical Version and Revision). You
+ will need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_3ac8_S02_AXI_nmu_0
+ is locked. The IP is locked for the following reason - * The IP Data in the repository is
+incompatible with the current instance (despite having identical Version and Revision). You
+ will need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_3ac8_S03_AXI_nmu_0
+ is locked. The IP is locked for the following reason - * The IP Data in the repository is
+incompatible with the current instance (despite having identical Version and Revision). You
+ will need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_3ac8_const_0_0 is
+locked. The IP is locked for the following reason - * The IP Data in the repository is inco
+mpatible with the current instance (despite having identical Version and Revision). You wil
+l need to upgrade the IP before viewing the customization and generating outputs.
+.
+Check VPL, containing 2 checks, has run: 0 errors, 72 warning violations
+[19:27:12] Run vpl: Step config_hw_emu.elaborate: Completed
+[19:27:12] Run vpl: FINISHED. Run Status: config_hw_emu.elaborate Complete!
+INFO: [v++ 60-1441] [19:27:12] Run run_link: Step vpl: Completed
+Time (s): cpu = 00:00:10 ; elapsed = 00:17:10 . Memory (MB): peak = 434.980 ; gain = 0.000
+; free physical = 16794 ; free virtual = 27144
+INFO: [v++ 60-1443] [19:27:12] Run run_link: Step rtdgen: Started
+INFO: [v++ 60-1453] Command Line: rtdgen
+INFO: [v++ 60-1454] Run Directory: /home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/lin
+k/run_link
+INFO: [v++ 60-991] clock name 'clk_wizard_0/clk_out1' (clock ID '0') is being mapped to clo
+ck name 'DATA_CLK' in the xclbin
+INFO: [v++ 60-1230] The compiler selected the following frequencies for the runtime control
+lable kernel clock(s) and scalable system clock(s): Kernel (DATA) clock: clk_wizard_0/clk_o
+ut1 = 200, Kernel (KERNEL) clock: clk_wizard_0/clk_out1 = 200
+INFO: [v++ 60-1453] Command Line: cf2sw -a /home/ailisha_shukla/comp/kernel/build_dir.v0.hw
+_emu/link/int/address_map.xml -sdsl /home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/li
+nk/int/sdsl.dat -xclbin /home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/link/int/xclbi
+n_orig.xml -rtd /home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/link/int/conv3x3_l2_v0
+_hw_emu.rtd -o /home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/link/int/conv3x3_l2_v0_
+hw_emu.xml
+INFO: [v++ 60-1652] Cf2sw returned exit code: 0
+WARNING: [v++ 60-1455] Debuggable symbols are not generated successfully, clean up /home/ai
+lisha_shukla/comp/kernel/build_dir.v0.hw_emu/link/int/consolidated.cf
+INFO: [v++ 60-1441] [19:27:17] Run run_link: Step rtdgen: Completed
+Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 434.980 ; gain = 0.000
+; free physical = 20964 ; free virtual = 31346
+INFO: [v++ 60-1443] [19:27:17] Run run_link: Step xclbinutil: Started
+INFO: [v++ 60-1453] Command Line: xclbinutil --add-section PDI:RAW:/home/ailisha_shukla/com
+p/kernel/build_dir.v0.hw_emu/link/run_link/../int/vpl_gen_fixed_presynth.pdi --add-section
+DEBUG_IP_LAYOUT:JSON:/home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/link/int/debug_ip
+_layout.rtd --add-section BITSTREAM:RAW:/home/ailisha_shukla/comp/kernel/build_dir.v0.hw_em
+u/link/int/behav.xse --force --target hw_emu --key-value SYS:dfx_enable:false --add-section
+ :JSON:/home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/link/int/conv3x3_l2_v0_hw_emu.r
+td --add-section CLOCK_FREQ_TOPOLOGY:JSON:/home/ailisha_shukla/comp/kernel/build_dir.v0.hw_
+emu/link/int/conv3x3_l2_v0_hw_emu_xml.rtd --add-section BUILD_METADATA:JSON:/home/ailisha_s
+hukla/comp/kernel/build_dir.v0.hw_emu/link/int/conv3x3_l2_v0_hw_emu_build.rtd --add-section
+ EMBEDDED_METADATA:RAW:/home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/link/int/conv3x
+3_l2_v0_hw_emu.xml --add-section SYSTEM_METADATA:RAW:/home/ailisha_shukla/comp/kernel/build
+_dir.v0.hw_emu/link/int/systemDiagramModelSlrBaseAddress.json --key-value SYS:PlatformVBNV:
+xilinx.com_xd_vck5000_1_0 --output /home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/lin
+k/int/conv3x3_l2_v0_hw_emu.xclbin
+INFO: [v++ 60-1454] Run Directory: /home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/lin
+k/run_link
+XRT Build Version: 2.14.384 (2022.2)
+       Build Date: 2022-12-09 00:55:08
+          Hash ID: 090bb050d570d2b668477c3bd0f979dc3a34b9db
+Creating a default 'in-memory' xclbin image.
+
+Section: 'PDI'(18) was successfully added.
+Size   : 419632 bytes
+Format : RAW
+File   : '/home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/link/run_link/../int/vpl_gen
+_fixed_presynth.pdi'
+
+Section: 'DEBUG_IP_LAYOUT'(9) was successfully added.
+Size   : 584 bytes
+Format : JSON
+File   : '/home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/link/int/debug_ip_layout.rtd
+'
+
+Section: 'BITSTREAM'(0) was successfully added.
+Size   : 33666594 bytes
+Format : RAW
+File   : '/home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/link/int/behav.xse'
+
+Section: 'MEM_TOPOLOGY'(6) was successfully added.
+Format : JSON
+File   : 'mem_topology'
+
+Section: 'IP_LAYOUT'(8) was successfully added.
+Format : JSON
+File   : 'ip_layout'
+
+Section: 'CONNECTIVITY'(7) was successfully added.
+Format : JSON
+File   : 'connectivity'
+
+Section: 'CLOCK_FREQ_TOPOLOGY'(11) was successfully added.
+Size   : 274 bytes
+Format : JSON
+File   : '/home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/link/int/conv3x3_l2_v0_hw_em
+u_xml.rtd'
+
+Section: 'BUILD_METADATA'(14) was successfully added.
+Size   : 3019 bytes
+Format : JSON
+File   : '/home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/link/int/conv3x3_l2_v0_hw_em
+u_build.rtd'
+
+Section: 'EMBEDDED_METADATA'(2) was successfully added.
+Size   : 5266 bytes
+Format : RAW
+File   : '/home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/link/int/conv3x3_l2_v0_hw_em
+u.xml'
+
+Section: 'SYSTEM_METADATA'(22) was successfully added.
+Size   : 17856 bytes
+Format : RAW
+File   : '/home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/link/int/systemDiagramModelS
+lrBaseAddress.json'
+Successfully wrote (34123327 bytes) to the output file: /home/ailisha_shukla/comp/kernel/bu
+ild_dir.v0.hw_emu/link/int/conv3x3_l2_v0_hw_emu.xclbin
+Leaving xclbinutil.
+INFO: [v++ 60-1441] [19:27:17] Run run_link: Step xclbinutil: Completed
+Time (s): cpu = 00:00:00.07 ; elapsed = 00:00:00.17 . Memory (MB): peak = 434.980 ; gain =
+0.000 ; free physical = 20929 ; free virtual = 31344
+INFO: [v++ 60-1443] [19:27:17] Run run_link: Step xclbinutilinfo: Started
+INFO: [v++ 60-1453] Command Line: xclbinutil --quiet --force --info /home/ailisha_shukla/co
+mp/kernel/build_dir.v0.hw_emu/link/int/conv3x3_l2_v0_hw_emu.xclbin.info --input /home/ailis
+ha_shukla/comp/kernel/build_dir.v0.hw_emu/link/int/conv3x3_l2_v0_hw_emu.xclbin
+INFO: [v++ 60-1454] Run Directory: /home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/lin
+k/run_link
+INFO: [v++ 60-1441] [19:27:18] Run run_link: Step xclbinutilinfo: Completed
+Time (s): cpu = 00:00:00.27 ; elapsed = 00:00:00.33 . Memory (MB): peak = 434.980 ; gain =
+0.000 ; free physical = 20930 ; free virtual = 31345
+INFO: [v++ 60-1443] [19:27:18] Run run_link: Step generate_sc_driver: Started
+INFO: [v++ 60-1453] Command Line:
+INFO: [v++ 60-1454] Run Directory: /home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/lin
+k/run_link
+INFO: [v++ 60-1441] [19:27:18] Run run_link: Step generate_sc_driver: Completed
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 434.980 ; gain = 0.000
+; free physical = 20930 ; free virtual = 31345
+Check POST-VPL, containing 1 checks, has run: 0 errors
+INFO: [v++ 60-244] Generating system estimate report...
+INFO: [v++ 60-1092] Generated system estimate report: /home/ailisha_shukla/comp/kernel/buil
+d_dir.v0.hw_emu/reports/link/system_estimate_conv3x3_l2_v0_hw_emu.xtxt
+INFO: [v++ 82-3844] Successfully added runtime data to ./conv3x3_l2_v0_hw_emu.xsa
+INFO: [v++ 60-586] Created conv3x3_l2_v0_hw_emu.xsa
+INFO: [v++ 60-1307] Run completed. Additional information can be found in:
+        Guidance: /home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/reports/link/v++_lin
+k_conv3x3_l2_v0_hw_emu_guidance.html
+        Steps Log File: /home/ailisha_shukla/comp/kernel/build_dir.v0.hw_emu/logs/link/link
+.steps.log
+
+INFO: [v++ 60-2343] Use the vitis_analyzer tool to visualize and navigate the relevant repo
+rts. Run the following command.
+    vitis_analyzer /home/ailisha_shukla/comp/kernel/conv3x3_l2_v0_hw_emu.xsa.link_summary
+INFO: [v++ 60-791] Total elapsed time: 0h 17m 53s
+INFO: [v++ 60-1653] Closing dispatch client.
+v++ -p -t hw_emu -f xilinx_vck5000_gen4x8_qdma_2_202220_1 conv3x3_l2_v0_hw_emu.xsa -o conv3
+x3_l2_v0_hw_emu.xclbin --package.boot_mode=ospi
+Option Map File Used: '/tools/Xilinx/Vitis/2022.2/data/vitis/vpp/optMap.xml'
+
+****** v++ v2022.2 (64-bit)
+  **** SW Build 3671529 on 2022-10-13-17:52:11
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+INFO: [v++ 60-1306] Additional information associated with this v++ package can be found at
+:
+        Reports: /home/ailisha_shukla/comp/kernel/_x/reports/package
+        Log files: /home/ailisha_shukla/comp/kernel/_x/logs/package
+Running Dispatch Server on port: 44701
+INFO: [v++ 60-1548] Creating build summary session with primary output /home/ailisha_shukla
+/comp/kernel/conv3x3_l2_v0_hw_emu.xclbin.package_summary, at Thu Dec  3 19:27:33 2026
+INFO: [v++ 60-1315] Creating rulecheck session with output '/home/ailisha_shukla/comp/kerne
+l/_x/reports/package/v++_package_conv3x3_l2_v0_hw_emu_guidance.html', at Thu Dec  3 19:27:3
+4 2026
+INFO: [v++ 60-895]   Target platform: /opt/xilinx/platforms/xilinx_vck5000_gen4x8_qdma_2_20
+2220_1/xilinx_vck5000_gen4x8_qdma_2_202220_1.xpfm
+INFO: [v++ 60-1578]   This platform contains Xilinx Shell Archive '/opt/xilinx/platforms/xi
+linx_vck5000_gen4x8_qdma_2_202220_1/hw/xilinx_vck5000_gen4x8_qdma_2_202220_1.xsa'
+INFO: [v++ 74-78] Compiler Version string: 2022.2
+INFO: [v++ 60-2256] Packaging for hardware emulation
+INFO: [v++ 82-3881] device architecture set to versal
+INFO: [v++ 82-1012] deleting existing /home/ailisha_shukla/comp/kernel/boot_image.bif
+INFO: [v++ 82-1022] generating /home/ailisha_shukla/comp/kernel/boot_image.bif
+INFO: [v++ 82-3884] generating pdi for arch versal with bif /home/ailisha_shukla/comp/kerne
+l/boot_image.bif
+
+
+****** Xilinx Bootgen v2022.2.0
+  **** Build date : Oct 13 2022-12:22:43
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+[WARNING]: No partition images given
+
+[INFO]   : Bootimage generated successfully
+
+INFO: [v++ 82-1023] generating boot files
+
+
+****** Xilinx Bootgen v2022.2.0
+  **** Build date : Oct 13 2022-12:22:43
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+INFO: [v++ 82-6533] Set the flow to generate the DTB from the QEMU Component.
+INFO: [v++ 82-3582] QEMU and NOC addressing from XSA database
+INFO: [v++ 82-3564] Deleting existing file: /home/ailisha_shukla/comp/kernel/_x/package/qem
+u_dts_files/ddr_memspec.dtsi
+INFO: [v++ 82-3571] Creating noc_memory_config file
+INFO: [v++ 82-3579] Launched the XSCT to generate qemu addressing.
+ERROR: xlsclients is not available on the system, please make sure xlsclients is available
+on the system.
+ERROR: [v++ 82-3578] Failed to execute the qemu_addressing tcl script
+INFO: [v++ 82-3574] Executing ddr_memspec.dtsi to generate PS and PMC DTB files
+1+0 records in
+1+0 records out
+536870912 bytes (537 MB, 512 MiB) copied, 1.47144 s, 365 MB/s
+418928+0 records in
+418928+0 records out
+418928 bytes (419 kB, 409 KiB) copied, 0.675819 s, 620 kB/s
+INFO: [v++ 82-1017] deleting existing qemu_args.txt
+INFO: [v++ 82-1016] deleting existing pmc_args.txt
+INFO: [v++ 82-3854] deleting existing cfg directory
+INFO: [v++ 82-3501] Deleting existing emulation_data directory
+INFO: [v++ 82-1069] deleting existing sim directory
+INFO: [v++ 82-1014] deleting existing launch_hw_emulator.sh
+INFO: [v++ 82-1022] generating /home/ailisha_shukla/comp/kernel/launch_hw_emu.sh
+INFO: [v++ 60-2460] Successfully copied a temporary xclbin to the output xclbin: /home/aili
+sha_shukla/comp/kernel/conv3x3_l2_v0_hw_emu.xclbin
+INFO: [v++ 60-2343] Use the vitis_analyzer tool to visualize and navigate the relevant repo
+rts. Run the following command.
+    vitis_analyzer /home/ailisha_shukla/comp/kernel/conv3x3_l2_v0_hw_emu.xclbin.package_sum
+mary
+INFO: [v++ 60-791] Total elapsed time: 0h 0m 28s
+INFO: [v++ 60-1653] Closing dispatch client.
+### conv3x3_l2_v0_hw_emu.xclbin done
+ailisha_shukla@localhost:~/comp/kernel$ tmux attach -t comp
+sessions should be nested with care, unset $TMUX to force
+ailisha_shukla@localhost:~/comp/kernel$ clear
+ailisha_shukla@localhost:~/comp/kernel$ source env.sh
+Autocomplete enabled for the xbutil command
+Autocomplete enabled for the xbmgmt command
+XILINX_XRT        : /opt/xilinx/xrt
+PATH              : /opt/xilinx/xrt/bin:/tools/Xilinx/Vitis_HLS/2022.2/bin:/tools/Xilinx/Mo
+del_Composer/2022.2/bin:/tools/Xilinx/Vitis/2022.2/bin:/tools/Xilinx/Vitis/2022.2/gnu/micro
+blaze/lin/bin:/tools/Xilinx/Vitis/2022.2/gnu/arm/lin/bin:/tools/Xilinx/Vitis/2022.2/gnu/mic
+roblaze/linux_toolchain/lin64_le/bin:/tools/Xilinx/Vitis/2022.2/gnu/aarch32/lin/gcc-arm-lin
+ux-gnueabi/bin:/tools/Xilinx/Vitis/2022.2/gnu/aarch32/lin/gcc-arm-none-eabi/bin:/tools/Xili
+nx/Vitis/2022.2/gnu/aarch64/lin/aarch64-linux/bin:/tools/Xilinx/Vitis/2022.2/gnu/aarch64/li
+n/aarch64-none/bin:/tools/Xilinx/Vitis/2022.2/gnu/armr5/lin/gcc-arm-none-eabi/bin:/tools/Xi
+linx/Vitis/2022.2/tps/lnx64/cmake-3.3.2/bin:/tools/Xilinx/Vitis/2022.2/aietools/bin:/tools/
+Xilinx/Vivado/2022.2/bin:/opt/xilinx/xrt/bin:/tools/Xilinx/Vitis_HLS/2022.2/bin:/tools/Xili
+nx/Model_Composer/2022.2/bin:/tools/Xilinx/Vitis/2022.2/bin:/tools/Xilinx/Vitis/2022.2/gnu/
+microblaze/lin/bin:/tools/Xilinx/Vitis/2022.2/gnu/arm/lin/bin:/tools/Xilinx/Vitis/2022.2/gn
+u/microblaze/linux_toolchain/lin64_le/bin:/tools/Xilinx/Vitis/2022.2/gnu/aarch32/lin/gcc-ar
+m-linux-gnueabi/bin:/tools/Xilinx/Vitis/2022.2/gnu/aarch32/lin/gcc-arm-none-eabi/bin:/tools
+/Xilinx/Vitis/2022.2/gnu/aarch64/lin/aarch64-linux/bin:/tools/Xilinx/Vitis/2022.2/gnu/aarch
+64/lin/aarch64-none/bin:/tools/Xilinx/Vitis/2022.2/gnu/armr5/lin/gcc-arm-none-eabi/bin:/too
+ls/Xilinx/Vitis/2022.2/tps/lnx64/cmake-3.3.2/bin:/tools/Xilinx/Vitis/2022.2/aietools/bin:/t
+ools/Xilinx/Vivado/2022.2/bin:/opt/xilinx/xrt/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:
+/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+LD_LIBRARY_PATH   : /opt/xilinx/xrt/lib:/opt/xilinx/xrt/lib:/opt/xilinx/xrt/lib:/opt/xilinx
+/xrt/lib
+PYTHONPATH        : /opt/xilinx/xrt/python:/opt/xilinx/xrt/python:/opt/xilinx/xrt/python:/o
+pt/xilinx/xrt/python
+ailisha_shukla@localhost:~/comp/kernel$ export XCL_EMULATION_MODE=hw_emu
+ailisha_shukla@localhost:~/comp/kernel$ ./host.exe conv3x3_l2_v0_hw_emu.xclbin ../vectors/r
+andom_small_1 1 | tee
+^Cailisha_shukla@localhost:~/comp/kernel$ ./host.exe conv3x3_l2_v0_hw_emu.xclbin ../vectors
+/random_small_1 1 | tee
+frame 16x16  mult=1225613774 shift=41  runs=1+1
+load conv3x3_l2_v0_hw_emu.xclbin
+nohup: redirecting stderr to stdout
+INFO: [HW-EMU 05] Path of the simulation directory : /home/ailisha_shukla/comp/kernel/.run/
+257395/hw_em/device0/binary_0/behav_waveform/xsim
+INFO: [HW-EMU 01] Hardware emulation runs simulation underneath. Using a large data set wil
+l result in long simulation times. It is recommended that a small dataset is used for faste
+r execution. The flow uses approximate models for Global memories and interconnect and henc
+e the performance data generated is approximate.
+configuring penguin scheduler mode
+scheduler config ert(0), dataflow(1), slots(16), cudma(1), cuisr(0), cdma(0), cus(1)
+INFO::[ Vitis-EM 22 ] [Time elapsed: 5 minute(s) 44 seconds, Emulation time: 1.43746 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 984.250 KB             WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 1108.500 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 1.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 6 minute(s) 0 seconds, Emulation time: 1.49864 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 1025.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 1155.250 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 2.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 6 minute(s) 18 seconds, Emulation time: 1.5665 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 1083.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 1220.312 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 2.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 6 minute(s) 36 seconds, Emulation time: 1.63575 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 1143.812 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 1287.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 2.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 6 minute(s) 46 seconds, Emulation time: 1.67554 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 1178.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 1325.312 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 2.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 6 minute(s) 57 seconds, Emulation time: 1.71652 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 1213.562 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 1364.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 2.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 7 minute(s) 7 seconds, Emulation time: 1.75634 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 1247.875 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 1402.812 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 2.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 7 minute(s) 17 seconds, Emulation time: 1.79484 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 1279.375 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 1438.062 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 2.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 7 minute(s) 27 seconds, Emulation time: 1.83583 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 1305.062 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 1467.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 2.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 7 minute(s) 39 seconds, Emulation time: 1.87903 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 1342.188 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 1508.938 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 2.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 7 minute(s) 49 seconds, Emulation time: 1.91885 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 1377.062 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 1547.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 2.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 8 minute(s) 0 seconds, Emulation time: 1.96087 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 1413.062 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 1587.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 2.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 8 minute(s) 10 seconds, Emulation time: 2.0007 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 1447.375 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 1625.812 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 2.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 8 minute(s) 25 seconds, Emulation time: 2.05872 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 1498.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 1682.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 2.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 8 minute(s) 36 seconds, Emulation time: 2.10196 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 1535.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 1723.312 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 2.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 8 minute(s) 48 seconds, Emulation time: 2.14729 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 1567.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 1759.500 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 3.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 8 minute(s) 58 seconds, Emulation time: 2.18343 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 1594.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 1790.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 3.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 9 minute(s) 18 seconds, Emulation time: 2.25567 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 1655.875 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 1858.812 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 3.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 9 minute(s) 31 seconds, Emulation time: 2.30424 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 1698.062 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 1905.688 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 3.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 9 minute(s) 49 seconds, Emulation time: 2.36977 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 1754.875 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 1968.812 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 3.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 9 minute(s) 59 seconds, Emulation time: 2.4082 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 1788.062 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 2005.688 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 3.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 10 minute(s) 10 seconds, Emulation time: 2.44663 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 1821.250 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 2042.562 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 3.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 10 minute(s) 20 seconds, Emulation time: 2.48511 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 1846.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 2071.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 3.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 10 minute(s) 30 seconds, Emulation time: 2.52366 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 1876.188 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 2104.875 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 3.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 11 minute(s) 7 seconds, Emulation time: 2.66313 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 1996.562 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 2238.688 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 3.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 11 minute(s) 17 seconds, Emulation time: 2.70174 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 2030.312 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 2276.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 3.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 11 minute(s) 27 seconds, Emulation time: 2.74036 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 2063.500 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 2313.062 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 3.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 11 minute(s) 37 seconds, Emulation time: 2.77895 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 2096.938 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 2350.250 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 3.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 11 minute(s) 47 seconds, Emulation time: 2.8176 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 2121.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 2378.562 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 4.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 11 minute(s) 57 seconds, Emulation time: 2.85615 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 2151.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 2412.312 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 4.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 12 minute(s) 8 seconds, Emulation time: 2.89714 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 2187.062 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 2451.750 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 4.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 12 minute(s) 18 seconds, Emulation time: 2.93814 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 2223.062 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 2491.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 4.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 12 minute(s) 28 seconds, Emulation time: 2.97911 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 2258.500 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 2531.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 4.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 12 minute(s) 39 seconds, Emulation time: 3.0201 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 2293.500 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 2570.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 4.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 12 minute(s) 49 seconds, Emulation time: 3.05996 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 2328.250 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 2608.500 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 4.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 12 minute(s) 59 seconds, Emulation time: 3.10096 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 2363.688 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 2647.875 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 4.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 13 minute(s) 9 seconds, Emulation time: 3.14196 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 2392.750 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 2680.938 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 4.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 13 minute(s) 19 seconds, Emulation time: 3.183 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 2422.562 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 2714.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 4.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 13 minute(s) 29 seconds, Emulation time: 3.22401 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 2458.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 2754.062 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 4.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 13 minute(s) 40 seconds, Emulation time: 3.26502 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 2493.438 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 2793.500 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 4.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 13 minute(s) 50 seconds, Emulation time: 3.30603 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 2529.438 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 2833.375 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 4.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 14 minute(s) 0 seconds, Emulation time: 3.34701 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 2564.312 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 2872.188 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 4.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 14 minute(s) 32 seconds, Emulation time: 3.46847 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 2665.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 2984.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 4.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 15 minute(s) 23 seconds, Emulation time: 3.66375 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 2826.812 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 3165.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 5.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 15 minute(s) 45 seconds, Emulation time: 3.74774 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 2899.375 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 3245.750 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 5.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 15 minute(s) 56 seconds, Emulation time: 3.79203 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 2935.750 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 3286.375 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 5.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 16 minute(s) 7 seconds, Emulation time: 3.83182 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 2959.938 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 3314.438 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 5.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 16 minute(s) 19 seconds, Emulation time: 3.87832 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3000.438 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 3359.375 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 5.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 16 minute(s) 31 seconds, Emulation time: 3.92376 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3039.812 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 3403.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 5.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 16 minute(s) 49 seconds, Emulation time: 3.99303 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3100.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 3470.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 5.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 16 minute(s) 59 seconds, Emulation time: 4.03165 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3133.188 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 3506.875 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 5.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 17 minute(s) 9 seconds, Emulation time: 4.07032 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3166.688 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 3544.188 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 5.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 17 minute(s) 19 seconds, Emulation time: 4.10892 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3200.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 3581.250 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 5.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 17 minute(s) 30 seconds, Emulation time: 4.1487 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3225.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 3610.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 6.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 17 minute(s) 40 seconds, Emulation time: 4.18735 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3255.938 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 3644.688 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 6.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 17 minute(s) 50 seconds, Emulation time: 4.22599 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3289.375 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 3681.750 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 6.000 KB
+
+^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[AINFO::[ Vitis-EM 22 ] [Time ela
+psed: 18 minute(s) 0 seconds, Emulation time: 4.2646 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3322.562 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 3718.688 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 6.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 18 minute(s) 10 seconds, Emulation time: 4.30312 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3356.250 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 3756.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 6.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 18 minute(s) 20 seconds, Emulation time: 4.34167 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3389.500 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 3793.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 6.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 18 minute(s) 31 seconds, Emulation time: 4.38015 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3422.688 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 3829.875 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 6.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 18 minute(s) 41 seconds, Emulation time: 4.41748 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3454.750 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 3865.562 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 6.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 18 minute(s) 51 seconds, Emulation time: 4.45479 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3486.250 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 3900.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 6.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 19 minute(s) 1 seconds, Emulation time: 4.49331 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3508.562 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 3926.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 6.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 19 minute(s) 11 seconds, Emulation time: 4.53183 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3542.188 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 3964.062 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 6.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 19 minute(s) 21 seconds, Emulation time: 4.57285 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3577.188 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4002.938 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 6.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 19 minute(s) 32 seconds, Emulation time: 4.61385 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3612.875 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4042.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 6.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 19 minute(s) 42 seconds, Emulation time: 4.65486 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3648.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4082.250 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 6.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 19 minute(s) 52 seconds, Emulation time: 4.69588 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3684.062 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4121.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 6.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 20 minute(s) 2 seconds, Emulation time: 4.73571 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3718.375 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4159.750 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 6.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 20 minute(s) 12 seconds, Emulation time: 4.77436 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3751.562 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4196.688 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 6.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 20 minute(s) 22 seconds, Emulation time: 4.81416 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3777.562 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4226.562 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 7.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 20 minute(s) 33 seconds, Emulation time: 4.85392 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3808.750 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4261.500 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 7.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 20 minute(s) 43 seconds, Emulation time: 4.89262 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3841.938 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4298.438 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 7.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 20 minute(s) 53 seconds, Emulation time: 4.93124 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3875.688 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4335.875 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 7.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 21 minute(s) 3 seconds, Emulation time: 4.96989 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3908.875 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4372.812 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 7.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 21 minute(s) 13 seconds, Emulation time: 5.00851 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3942.312 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4410.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 7.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 21 minute(s) 23 seconds, Emulation time: 5.04713 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 3975.812 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4447.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 7.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 21 minute(s) 33 seconds, Emulation time: 5.08694 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4010.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4485.312 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 7.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 21 minute(s) 44 seconds, Emulation time: 5.12796 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4042.375 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4521.500 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 7.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 21 minute(s) 54 seconds, Emulation time: 5.16902 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4062.375 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4545.438 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 7.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 22 minute(s) 4 seconds, Emulation time: 5.21004 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4086.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4573.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 7.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 22 minute(s) 14 seconds, Emulation time: 5.25105 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4109.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4600.562 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 7.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 22 minute(s) 24 seconds, Emulation time: 5.29208 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4133.250 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4628.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 7.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 22 minute(s) 47 seconds, Emulation time: 5.38287 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4185.500 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4689.188 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 7.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 22 minute(s) 59 seconds, Emulation time: 5.42727 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4211.250 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4719.188 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 7.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 23 minute(s) 9 seconds, Emulation time: 5.46828 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4231.250 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4743.062 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 7.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 23 minute(s) 19 seconds, Emulation time: 5.50996 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4247.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4762.375 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 8.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 23 minute(s) 29 seconds, Emulation time: 5.55097 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4270.750 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4789.938 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 8.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 23 minute(s) 39 seconds, Emulation time: 5.59199 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4294.750 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4817.875 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 8.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 23 minute(s) 49 seconds, Emulation time: 5.63303 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4318.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4845.062 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 8.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 24 minute(s) 0 seconds, Emulation time: 5.67401 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4341.875 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4872.938 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 8.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 24 minute(s) 10 seconds, Emulation time: 5.71382 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4364.875 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4899.688 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 8.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 24 minute(s) 20 seconds, Emulation time: 5.75479 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4388.500 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4927.250 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 8.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 24 minute(s) 30 seconds, Emulation time: 5.79582 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4410.750 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4953.438 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 8.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 24 minute(s) 40 seconds, Emulation time: 5.83686 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4433.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 4980.250 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 8.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 24 minute(s) 50 seconds, Emulation time: 5.87671 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4467.938 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 5018.438 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 8.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 25 minute(s) 0 seconds, Emulation time: 5.91657 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4502.812 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 5057.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 8.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 25 minute(s) 10 seconds, Emulation time: 5.95757 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4538.250 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 5096.500 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 8.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 25 minute(s) 21 seconds, Emulation time: 5.99858 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4573.688 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 5135.875 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 8.000 KB
+
+^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[
+A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[AINFO::[ Vitis-EM 22 ] [Time elapsed: 25 minute
+(s) 31 seconds, Emulation time: 6.03958 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4609.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 5175.250 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 8.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 25 minute(s) 41 seconds, Emulation time: 6.0806 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4644.562 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 5214.688 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 8.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 25 minute(s) 51 seconds, Emulation time: 6.12161 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4680.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 5254.062 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 8.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 26 minute(s) 1 seconds, Emulation time: 6.16264 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4703.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 5281.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 9.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 26 minute(s) 12 seconds, Emulation time: 6.20365 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4738.875 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 5320.812 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 9.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 26 minute(s) 22 seconds, Emulation time: 6.24347 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4773.750 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 5359.500 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 9.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 26 minute(s) 32 seconds, Emulation time: 6.28449 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4809.188 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 5398.875 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 9.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 26 minute(s) 42 seconds, Emulation time: 6.32548 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4844.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 5438.250 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 9.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 26 minute(s) 53 seconds, Emulation time: 6.36644 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4880.062 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 5477.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 9.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 27 minute(s) 3 seconds, Emulation time: 6.40746 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4915.500 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 5517.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 9.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 27 minute(s) 13 seconds, Emulation time: 6.44847 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 4950.938 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 5556.438 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 9.000 KB
+
+^[[B^[[B^[[B^[[A^[[A^[[A^[[A^[[A^[[A^[[AINFO::[ Vitis-EM 22 ] [Time elapsed: 27 minute(s) 5
+3 seconds, Emulation time: 6.60996 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 5078.438 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 5699.438 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 9.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 28 minute(s) 3 seconds, Emulation time: 6.64982 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 5113.312 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 5738.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 9.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 29 minute(s) 17 seconds, Emulation time: 6.93838 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 5351.062 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 6003.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 10.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 29 minute(s) 27 seconds, Emulation time: 6.9782 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 5385.375 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 6041.812 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 10.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 30 minute(s) 31 seconds, Emulation time: 7.23869 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 5598.938 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 6280.375 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 10.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 30 minute(s) 42 seconds, Emulation time: 7.27968 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 5634.375 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 6319.750 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 10.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 30 minute(s) 52 seconds, Emulation time: 7.32183 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 5670.938 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 6360.375 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 10.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 31 minute(s) 3 seconds, Emulation time: 7.36158 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 5705.250 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 6398.500 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 10.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 31 minute(s) 13 seconds, Emulation time: 7.40242 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 5740.688 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 6437.875 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 10.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 31 minute(s) 24 seconds, Emulation time: 7.44105 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 5773.875 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 6474.812 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 10.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 31 minute(s) 34 seconds, Emulation time: 7.47969 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 5799.750 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 6504.375 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 11.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 31 minute(s) 44 seconds, Emulation time: 7.52179 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 5831.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 6540.312 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 11.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 31 minute(s) 56 seconds, Emulation time: 7.56722 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 5871.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 6584.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 11.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 32 minute(s) 9 seconds, Emulation time: 7.61617 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 5913.188 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 6630.938 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 11.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 32 minute(s) 20 seconds, Emulation time: 7.66172 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 5952.562 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 6674.688 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 11.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 32 minute(s) 30 seconds, Emulation time: 7.70036 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 5986.312 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 6712.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 11.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 32 minute(s) 41 seconds, Emulation time: 7.74134 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 6021.750 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 6751.500 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 11.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 32 minute(s) 55 seconds, Emulation time: 7.79828 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 6067.500 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 6802.750 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 11.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 33 minute(s) 11 seconds, Emulation time: 7.8632 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 6114.938 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 6856.438 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 11.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 33 minute(s) 21 seconds, Emulation time: 7.90302 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 6149.812 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 6895.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 11.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 33 minute(s) 36 seconds, Emulation time: 7.96328 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 6202.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 6953.250 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 11.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 33 minute(s) 49 seconds, Emulation time: 8.01564 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 6247.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 7003.312 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 11.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 33 minute(s) 59 seconds, Emulation time: 8.05665 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 6282.562 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 7042.688 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 11.000 KB
+
+^[[B^[[B^[[B^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[AINFO::[ Vitis-EM 22 ] [Time elapsed
+: 34 minute(s) 9 seconds, Emulation time: 8.09649 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 6317.438 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 7081.375 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 11.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 34 minute(s) 20 seconds, Emulation time: 8.13749 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 6346.938 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 7114.812 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 11.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 34 minute(s) 30 seconds, Emulation time: 8.17853 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 6376.312 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 7148.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 12.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 34 minute(s) 40 seconds, Emulation time: 8.2184 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 6410.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 7186.312 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 12.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 34 minute(s) 50 seconds, Emulation time: 8.25939 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 6446.062 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 7225.688 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 12.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 35 minute(s) 1 seconds, Emulation time: 8.30037 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 6481.500 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 7265.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 12.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 35 minute(s) 11 seconds, Emulation time: 8.34021 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 6515.812 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 7303.188 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 12.000 KB
+
+^[[B^[[B^[[B^[[B^[[B^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[
+A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[AINFO::[ Vitis-EM 22 ] [Tim
+e elapsed: 35 minute(s) 21 seconds, Emulation time: 8.38002 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 6550.688 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 7341.875 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 12.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 35 minute(s) 31 seconds, Emulation time: 8.41989 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 6585.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 7380.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 12.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 35 minute(s) 41 seconds, Emulation time: 8.46088 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 6617.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 7416.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 12.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 35 minute(s) 51 seconds, Emulation time: 8.50189 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 6643.875 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 7446.812 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 12.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 36 minute(s) 1 seconds, Emulation time: 8.54047 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 6677.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 7484.250 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 12.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 36 minute(s) 11 seconds, Emulation time: 8.57908 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 6710.812 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 7521.188 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 12.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 36 minute(s) 22 seconds, Emulation time: 8.61892 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 6745.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 7559.312 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 12.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 36 minute(s) 32 seconds, Emulation time: 8.65994 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 6780.562 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 7598.688 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 12.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 36 minute(s) 42 seconds, Emulation time: 8.70095 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 6816.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 7638.062 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 12.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 36 minute(s) 52 seconds, Emulation time: 8.74193 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 6851.812 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 7677.875 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 12.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 37 minute(s) 2 seconds, Emulation time: 8.7829 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 6887.438 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 7717.375 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 12.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 37 minute(s) 13 seconds, Emulation time: 8.82268 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 6910.250 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 7744.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 13.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 37 minute(s) 23 seconds, Emulation time: 8.86127 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 6942.938 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 7780.375 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 13.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 37 minute(s) 33 seconds, Emulation time: 8.89988 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 6976.688 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 7817.875 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 13.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 37 minute(s) 43 seconds, Emulation time: 8.93971 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7010.688 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 7855.750 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 13.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 37 minute(s) 53 seconds, Emulation time: 8.97953 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7045.312 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 7894.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 13.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 38 minute(s) 4 seconds, Emulation time: 9.01939 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7079.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 7932.312 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 13.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 38 minute(s) 14 seconds, Emulation time: 9.05922 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7114.188 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 7970.688 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 13.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 38 minute(s) 24 seconds, Emulation time: 9.09904 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7148.812 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 8009.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 13.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 38 minute(s) 34 seconds, Emulation time: 9.14004 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7177.500 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 8041.750 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 13.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 38 minute(s) 44 seconds, Emulation time: 9.17987 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7206.562 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 8074.688 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 13.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 38 minute(s) 54 seconds, Emulation time: 9.21969 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7241.438 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 8113.375 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 13.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 39 minute(s) 4 seconds, Emulation time: 9.2595 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7275.562 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 8151.375 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 13.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 39 minute(s) 15 seconds, Emulation time: 9.29933 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7310.062 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 8189.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 13.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 39 minute(s) 25 seconds, Emulation time: 9.33914 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7344.375 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 8227.812 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 13.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 39 minute(s) 35 seconds, Emulation time: 9.37897 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7378.750 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 8266.062 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 13.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 39 minute(s) 45 seconds, Emulation time: 9.41879 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7413.562 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 8304.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 13.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 39 minute(s) 55 seconds, Emulation time: 9.45861 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7445.250 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 8340.188 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 13.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 40 minute(s) 5 seconds, Emulation time: 9.49845 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7470.188 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 8369.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 14.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 40 minute(s) 15 seconds, Emulation time: 9.53827 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7505.062 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 8407.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 14.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 40 minute(s) 25 seconds, Emulation time: 9.57691 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7538.250 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 8444.562 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 14.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 40 minute(s) 35 seconds, Emulation time: 9.61676 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7572.875 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 8483.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 14.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 40 minute(s) 46 seconds, Emulation time: 9.65655 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7607.438 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 8521.375 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 14.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 40 minute(s) 56 seconds, Emulation time: 9.69639 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7641.750 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 8559.500 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 14.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 41 minute(s) 6 seconds, Emulation time: 9.73621 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7676.062 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 8597.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 14.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 41 minute(s) 16 seconds, Emulation time: 9.77607 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7710.375 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 8635.812 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 14.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 41 minute(s) 26 seconds, Emulation time: 9.81589 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7735.500 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 8664.750 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 14.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 41 minute(s) 36 seconds, Emulation time: 9.85572 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7767.562 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 8700.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 14.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 41 minute(s) 46 seconds, Emulation time: 9.8944 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7800.750 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 8737.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 14.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 41 minute(s) 57 seconds, Emulation time: 9.93425 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7835.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 8776.250 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 14.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 42 minute(s) 7 seconds, Emulation time: 9.97407 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7869.938 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 8814.438 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 14.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 42 minute(s) 17 seconds, Emulation time: 10.0138 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7904.250 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 8852.562 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 14.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 42 minute(s) 27 seconds, Emulation time: 10.0536 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7939.062 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 8891.250 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 14.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 42 minute(s) 38 seconds, Emulation time: 10.0946 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 7974.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 8930.062 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 14.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 42 minute(s) 48 seconds, Emulation time: 10.1345 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 8003.250 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 8963.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 14.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 42 minute(s) 58 seconds, Emulation time: 10.1755 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 8032.312 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 8996.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 15.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 43 minute(s) 8 seconds, Emulation time: 10.2153 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 8066.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 9034.312 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 15.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 43 minute(s) 18 seconds, Emulation time: 10.2552 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 8101.500 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 9073.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 15.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 43 minute(s) 28 seconds, Emulation time: 10.295 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 8135.812 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 9111.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 15.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 43 minute(s) 38 seconds, Emulation time: 10.3348 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 8170.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 9149.312 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 15.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 43 minute(s) 48 seconds, Emulation time: 10.3747 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 8204.438 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 9187.438 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 15.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 43 minute(s) 59 seconds, Emulation time: 10.4145 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 8238.750 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 9225.562 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 15.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 44 minute(s) 9 seconds, Emulation time: 10.4543 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 8271.750 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 9262.375 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 15.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 44 minute(s) 19 seconds, Emulation time: 10.4953 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 8291.375 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 9285.938 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 15.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 44 minute(s) 31 seconds, Emulation time: 10.5465 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 8321.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 9320.500 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 15.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 44 minute(s) 54 seconds, Emulation time: 10.6387 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 8374.250 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 9382.625 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 15.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 45 minute(s) 4 seconds, Emulation time: 10.6785 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 8397.125 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 9409.312 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 15.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 45 minute(s) 15 seconds, Emulation time: 10.7183 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 8420.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 9436.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 15.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 45 minute(s) 25 seconds, Emulation time: 10.7605 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 8444.375 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 9464.438 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 15.000 KB
+
+INFO::[ Vitis-EM 22 ] [Time elapsed: 45 minute(s) 36 seconds, Emulation time: 10.8026 ms]
+Data transfer between kernel(s) and global memory(s)
+conv3x3_l2_1:m_axi_gmem0-DDR          RD = 8464.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem1-DDR          RD = 9488.000 KB            WR = 0.000 KB
+conv3x3_l2_1:m_axi_gmem2-DDR          RD = 0.000 KB               WR = 16.000 KB
+
+qemu-system-microblazeel: /ps_pmc_rp@0: Disconnected clk=2729319512847 ns
+
+  mismatch (y=0, x=1, co=2): fpga 30 golden 36
+  mismatch (y=3, x=1, co=2): fpga 52 golden 46
+  mismatch (y=3, x=1, co=14): fpga 6 golden 8
+  mismatch (y=3, x=2, co=6): fpga 1 golden 0
+  mismatch (y=3, x=3, co=22): fpga 18 golden 16
+  mismatch (y=3, x=7, co=2): fpga 81 golden 83
+  mismatch (y=3, x=10, co=2): fpga 67 golden 69
+  mismatch (y=3, x=10, co=26): fpga 53 golden 45
+  mismatch (y=3, x=13, co=2): fpga 36 golden 34
+  mismatch (y=4, x=1, co=6): fpga 23 golden 25
+
+=== metrics (docs/03-metrics.md) ===
+frame             16 x 16
+t_kernel_median   1346.104146 s
+t_kernel_min      1346.104146 s
+t_kernel_max      1346.104146 s
+runs              1 (+1 warm-up)
+spread            0.0 %
+t_h2d             0.884049 s
+t_d2h             0.021576 s
+gops              0.000
+measured_cycles   269220829148
+mismatches        99 / 8192
+TEST FAILED!
+INFO: [HW-EMU 06-0] Waiting for the simulator process to exit
+INFO: [HW-EMU 06-1] All the simulator processes exited successfully
+INFO: [HW-EMU 07-0] Please refer the path "/home/ailisha_shukla/comp/kernel/.run/257395/hw_
+em/device0/binary_0/behav_waveform/xsim/simulate.log" for more detailed simulation infos, e
+rrors and warnings.
+ailisha_shukla@localhost:~/comp/kernel$ clear
+ailisha_shukla@localhost:~/comp/kernel$ ../results/v0/hw_emu.log
+-bash: ../results/v0/hw_emu.log: No such file or directory
+ailisha_shukla@localhost:~/comp/kernel$ tmux attach -t comp
+sessions should be nested with care, unset $TMUX to force
+ailisha_shukla@localhost:~/comp/kernel$ B02149452
+B02149452: command not found
+ailisha_shukla@localhost:~/comp/kernel$ tmux capture-pane -pS -3000 > ../results/v0/hw_emu.
+log
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,16 @@
+frame 540x540  mult=1502719173 shift=39  runs=1+10
+load conv3x3_l2_v2_hw.xclbin
+
+=== metrics (docs/03-metrics.md) ===
+frame             540 x 540
+t_kernel_median   0.029000 s
+t_kernel_min      0.028994 s
+t_kernel_max      0.029007 s
+runs              10 (+1 warm-up)
+spread            0.0 %
+t_h2d             0.001934 s
+t_d2h             0.000805 s
+gops              370.670
+measured_cycles   5800065
+mismatches        0 / 9331200
+TEST PASSED!

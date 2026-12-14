@@ -1,0 +1,82 @@
+{
+  "version": "v0",
+  "frame": [
+    540,
+    540
+  ],
+  "t_kernel_s": {
+    "median": 198.69076,
+    "min": 198.69076,
+    "max": 198.69076,
+    "runs": 1
+  },
+  "t_h2d_s": 0.001954,
+  "t_d2h_s": 0.000851,
+  "gops": 0.054,
+  "predicted_cycles": 39640833000,
+  "measured_cycles": 39738151912,
+  "model_error_pct": -0.24,
+  "resources": {
+    "LUT": 25763,
+    "LUTAsMem": 3052,
+    "REG": 39405,
+    "BRAM": 55,
+    "URAM": 0,
+    "DSP": 11
+  },
+  "freq_mhz": 200.0,
+  "wns_ns": 0.159,
+  "hls_loops": [
+    {
+      "name": "cin",
+      "trip": 64,
+      "ii": null,
+      "depth": 6,
+      "pipelined": false
+    },
+    {
+      "name": "kx",
+      "trip": 3,
+      "ii": null,
+      "depth": 462,
+      "pipelined": false
+    },
+    {
+      "name": "ky",
+      "trip": 3,
+      "ii": null,
+      "depth": 1389,
+      "pipelined": false
+    },
+    {
+      "name": "cout",
+      "trip": 32,
+      "ii": null,
+      "depth": 4247,
+      "pipelined": false
+    },
+    {
+      "name": "pixel",
+      "trip": 2,
+      "ii": null,
+      "depth": 135941,
+      "pipelined": false
+    },
+    {
+      "name": "ofm_word",
+      "trip": 145800,
+      "ii": null,
+      "depth": 271885,
+      "pipelined": false
+    }
+  ],
+  "hls_note": "D22 build: no loop pipelined. depth = iteration latency from csynth.rpt.",
+  "test": "PASSED",
+  "mismatches": 0,
+  "small_frame": {
+    "vector": "random_small_1",
+    "t_kernel_s": 0.174488,
+    "measured_cycles": 34897535,
+    "mismatches": 0
+  }
+}

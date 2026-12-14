@@ -1,0 +1,18 @@
+{
+  "version": "v1",
+  "frame": [540, 540],
+  "t_kernel_s": {"median": 0.058801, "min": 0.058792, "max": 0.058805, "runs": 10},
+  "t_h2d_s": 0.001937, "t_d2h_s": 0.000842,
+  "gops": 182.811,
+  "predicted_cycles": 11541170, "measured_cycles": 11760281, "model_error_pct": -1.86,
+  "resources": {"LUT": 58609, "LUTAsMem": 15480, "REG": 77609, "BRAM": 106, "URAM": 0, "DSP": 586},
+  "freq_mhz": 200.0, "wns_ns": 0.111,
+  "hls_loops": [
+    {"name": "load_wts", "trip": 288, "ii": 1, "depth": 3},
+    {"name": "load_bias", "trip": 2, "ii": 1, "depth": 3},
+    {"name": "load_px", "trip": 540, "ii": 1, "depth": 3},
+    {"name": "compute", "trip": 19440, "ii": 1, "depth": 37},
+    {"name": "store_row", "trip": 270, "ii": 1, "depth": 3}
+  ],
+  "test": "PASSED", "mismatches": 0
+}

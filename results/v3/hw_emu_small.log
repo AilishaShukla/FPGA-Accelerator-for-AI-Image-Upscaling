@@ -1,0 +1,1805 @@
+INFO: [v++ 60-1454] Run Directory: /home/ailisha_shukla/comp/kernel/build_dir.v0.hw/link
+/run_link
+INFO: [v++ 60-991] clock name 'blp_s_aclk_kernel_01' (clock ID '1') is being mapped to c
+lock name 'KERNEL_CLK' in the xclbin
+INFO: [v++ 60-991] clock name 'blp_s_aclk_kernel_00' (clock ID '0') is being mapped to c
+lock name 'DATA_CLK' in the xclbin
+INFO: [v++ 60-1230] The compiler selected the following frequencies for the runtime cont
+rollable kernel clock(s) and scalable system clock(s): Kernel (KERNEL) clock: blp_s_aclk
+_kernel_01 = 500, Kernel (DATA) clock: blp_s_aclk_kernel_00 = 200
+INFO: [v++ 60-1453] Command Line: cf2sw -a /home/ailisha_shukla/comp/kernel/build_dir.v0
+.hw/link/int/address_map.xml -sdsl /home/ailisha_shukla/comp/kernel/build_dir.v0.hw/link
+/int/sdsl.dat -xclbin /home/ailisha_shukla/comp/kernel/build_dir.v0.hw/link/int/xclbin_o
+rig.xml -rtd /home/ailisha_shukla/comp/kernel/build_dir.v0.hw/link/int/conv3x3_l2_v0_hw.
+rtd -o /home/ailisha_shukla/comp/kernel/build_dir.v0.hw/link/int/conv3x3_l2_v0_hw.xml
+INFO: [v++ 60-1652] Cf2sw returned exit code: 0
+INFO: [v++ 60-1441] [21:12:44] Run run_link: Step rtdgen: Completed
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:07 . Memory (MB): peak = 446.574 ; gain = 0.0
+00 ; free physical = 9376 ; free virtual = 26542
+INFO: [v++ 60-1443] [21:12:44] Run run_link: Step xclbinutil: Started
+INFO: [v++ 60-1453] Command Line: xclbinutil --add-section DEBUG_IP_LAYOUT:JSON:/home/ai
+lisha_shukla/comp/kernel/build_dir.v0.hw/link/int/debug_ip_layout.rtd --add-section BITS
+TREAM_PARTIAL_PDI:raw:/home/ailisha_shukla/comp/kernel/build_dir.v0.hw/link/int/partial.
+pdi --force --target hw --key-value SYS:dfx_enable:true --add-section :JSON:/home/ailish
+a_shukla/comp/kernel/build_dir.v0.hw/link/int/conv3x3_l2_v0_hw.rtd --append-section :JSO
+N:/home/ailisha_shukla/comp/kernel/build_dir.v0.hw/link/int/appendSection.rtd --add-sect
+ion CLOCK_FREQ_TOPOLOGY:JSON:/home/ailisha_shukla/comp/kernel/build_dir.v0.hw/link/int/c
+onv3x3_l2_v0_hw_xml.rtd --add-section BUILD_METADATA:JSON:/home/ailisha_shukla/comp/kern
+el/build_dir.v0.hw/link/int/conv3x3_l2_v0_hw_build.rtd --add-section EMBEDDED_METADATA:R
+AW:/home/ailisha_shukla/comp/kernel/build_dir.v0.hw/link/int/conv3x3_l2_v0_hw.xml --add-
+section SYSTEM_METADATA:RAW:/home/ailisha_shukla/comp/kernel/build_dir.v0.hw/link/int/sy
+stemDiagramModelSlrBaseAddress.json --key-value SYS:PlatformVBNV:xilinx_vck5000_gen4x8_q
+dma_2_202220_1 --output /home/ailisha_shukla/comp/kernel/build_dir.v0.hw/link/int/conv3x
+3_l2_v0_hw.xclbin
+INFO: [v++ 60-1454] Run Directory: /home/ailisha_shukla/comp/kernel/build_dir.v0.hw/link
+/run_link
+XRT Build Version: 2.14.384 (2022.2)
+       Build Date: 2022-12-09 00:55:08
+          Hash ID: 090bb050d570d2b668477c3bd0f979dc3a34b9db
+Creating a default 'in-memory' xclbin image.
+
+Section: 'DEBUG_IP_LAYOUT'(9) was successfully added.
+Size   : 440 bytes
+Format : JSON
+File   : '/home/ailisha_shukla/comp/kernel/build_dir.v0.hw/link/int/debug_ip_layout.rtd'
+
+Section: 'BITSTREAM_PARTIAL_PDI'(19) was successfully added.
+Size   : 7591472 bytes
+Format : raw
+File   : '/home/ailisha_shukla/comp/kernel/build_dir.v0.hw/link/int/partial.pdi'
+
+Section: 'MEM_TOPOLOGY'(6) was successfully added.
+Format : JSON
+File   : 'mem_topology'
+
+Section: 'IP_LAYOUT'(8) was successfully added.
+Format : JSON
+File   : 'ip_layout'
+
+Section: 'CONNECTIVITY'(7) was successfully added.
+Format : JSON
+File   : 'connectivity'
+
+Section: 'CLOCK_FREQ_TOPOLOGY'(11) was successfully added.
+Size   : 274 bytes
+Format : JSON
+File   : '/home/ailisha_shukla/comp/kernel/build_dir.v0.hw/link/int/conv3x3_l2_v0_hw_xml
+.rtd'
+
+Section: 'BUILD_METADATA'(14) was successfully added.
+Size   : 3002 bytes
+Format : JSON
+File   : '/home/ailisha_shukla/comp/kernel/build_dir.v0.hw/link/int/conv3x3_l2_v0_hw_bui
+ld.rtd'
+
+Section: 'EMBEDDED_METADATA'(2) was successfully added.
+Size   : 5436 bytes
+Format : RAW
+File   : '/home/ailisha_shukla/comp/kernel/build_dir.v0.hw/link/int/conv3x3_l2_v0_hw.xml
+'
+
+Section: 'SYSTEM_METADATA'(22) was successfully added.
+Size   : 13192 bytes
+Format : RAW
+File   : '/home/ailisha_shukla/comp/kernel/build_dir.v0.hw/link/int/systemDiagramModelSl
+rBaseAddress.json'
+
+Section: 'PARTITION_METADATA'(20) was successfully appended to.
+Format : JSON
+File   : 'partition_metadata'
+Successfully wrote (7622935 bytes) to the output file: /home/ailisha_shukla/comp/kernel/
+build_dir.v0.hw/link/int/conv3x3_l2_v0_hw.xclbin
+Leaving xclbinutil.
+INFO: [v++ 60-1441] [21:12:44] Run run_link: Step xclbinutil: Completed
+Time (s): cpu = 00:00:00.1 ; elapsed = 00:00:00.12 . Memory (MB): peak = 446.574 ; gain
+= 0.000 ; free physical = 9369 ; free virtual = 26542
+INFO: [v++ 60-1443] [21:12:44] Run run_link: Step xclbinutilinfo: Started
+INFO: [v++ 60-1453] Command Line: xclbinutil --quiet --force --info /home/ailisha_shukla
+/comp/kernel/build_dir.v0.hw/link/int/conv3x3_l2_v0_hw.xclbin.info --input /home/ailisha
+_shukla/comp/kernel/build_dir.v0.hw/link/int/conv3x3_l2_v0_hw.xclbin
+INFO: [v++ 60-1454] Run Directory: /home/ailisha_shukla/comp/kernel/build_dir.v0.hw/link
+/run_link
+INFO: [v++ 60-1441] [21:12:44] Run run_link: Step xclbinutilinfo: Completed
+Time (s): cpu = 00:00:00.12 ; elapsed = 00:00:00.15 . Memory (MB): peak = 446.574 ; gain
+ = 0.000 ; free physical = 9368 ; free virtual = 26542
+INFO: [v++ 60-1443] [21:12:44] Run run_link: Step generate_sc_driver: Started
+INFO: [v++ 60-1453] Command Line:
+INFO: [v++ 60-1454] Run Directory: /home/ailisha_shukla/comp/kernel/build_dir.v0.hw/link
+/run_link
+INFO: [v++ 60-1441] [21:12:44] Run run_link: Step generate_sc_driver: Completed
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 446.574 ; gain = 0.0
+00 ; free physical = 9368 ; free virtual = 26542
+Check POST-VPL, containing 1 checks, has run: 0 errors
+INFO: [v++ 60-244] Generating system estimate report...
+INFO: [v++ 60-1092] Generated system estimate report: /home/ailisha_shukla/comp/kernel/b
+uild_dir.v0.hw/reports/link/system_estimate_conv3x3_l2_v0_hw.xtxt
+INFO: [v++ 82-3844] Successfully added runtime data to ./conv3x3_l2_v0_hw.xsa
+INFO: [v++ 60-586] Created /home/ailisha_shukla/comp/kernel/conv3x3_l2_v0_hw.ltx
+INFO: [v++ 60-586] Created conv3x3_l2_v0_hw.xsa
+INFO: [v++ 60-1307] Run completed. Additional information can be found in:
+        Guidance: /home/ailisha_shukla/comp/kernel/build_dir.v0.hw/reports/link/v++_link
+_conv3x3_l2_v0_hw_guidance.html
+        Timing Report: /home/ailisha_shukla/comp/kernel/build_dir.v0.hw/reports/link/imp
+/impl_1_xilinx_vck5000_gen4x8_qdma_2_202220_1_bb_locked_timing_summary_routed.rpt
+        Vivado Log: /home/ailisha_shukla/comp/kernel/build_dir.v0.hw/logs/link/vivado.lo
+g
+        Steps Log File: /home/ailisha_shukla/comp/kernel/build_dir.v0.hw/logs/link/link.
+steps.log
+
+INFO: [v++ 60-2343] Use the vitis_analyzer tool to visualize and navigate the relevant r
+eports. Run the following command.
+    vitis_analyzer /home/ailisha_shukla/comp/kernel/conv3x3_l2_v0_hw.xsa.link_summary
+INFO: [v++ 60-791] Total elapsed time: 0h 59m 15s
+INFO: [v++ 60-1653] Closing dispatch client.
+v++ -p -t hw -f xilinx_vck5000_gen4x8_qdma_2_202220_1 conv3x3_l2_v0_hw.xsa -o conv3x3_l2
+_v0_hw.xclbin --package.boot_mode=ospi
+Option Map File Used: '/tools/Xilinx/Vitis/2022.2/data/vitis/vpp/optMap.xml'
+
+****** v++ v2022.2 (64-bit)
+  **** SW Build 3671529 on 2022-10-13-17:52:11
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+INFO: [v++ 60-1306] Additional information associated with this v++ package can be found
+ at:
+        Reports: /home/ailisha_shukla/comp/kernel/_x/reports/package
+        Log files: /home/ailisha_shukla/comp/kernel/_x/logs/package
+Running Dispatch Server on port: 35781
+INFO: [v++ 60-1548] Creating build summary session with primary output /home/ailisha_shu
+kla/comp/kernel/conv3x3_l2_v0_hw.xclbin.package_summary, at Thu Dec 10 21:13:12 2026
+INFO: [v++ 60-1315] Creating rulecheck session with output '/home/ailisha_shukla/comp/ke
+rnel/_x/reports/package/v++_package_conv3x3_l2_v0_hw_guidance.html', at Thu Dec 10 21:13
+:12 2026
+INFO: [v++ 60-895]   Target platform: /opt/xilinx/platforms/xilinx_vck5000_gen4x8_qdma_2
+_202220_1/xilinx_vck5000_gen4x8_qdma_2_202220_1.xpfm
+INFO: [v++ 60-1578]   This platform contains Xilinx Shell Archive '/opt/xilinx/platforms
+/xilinx_vck5000_gen4x8_qdma_2_202220_1/hw/xilinx_vck5000_gen4x8_qdma_2_202220_1.xsa'
+INFO: [v++ 74-78] Compiler Version string: 2022.2
+INFO: [v++ 60-2256] Packaging for hardware
+INFO: [v++ 60-2460] Successfully copied a temporary xclbin to the output xclbin: /home/a
+ilisha_shukla/comp/kernel/conv3x3_l2_v0_hw.xclbin
+INFO: [v++ 60-2343] Use the vitis_analyzer tool to visualize and navigate the relevant r
+eports. Run the following command.
+    vitis_analyzer /home/ailisha_shukla/comp/kernel/conv3x3_l2_v0_hw.xclbin.package_summ
+ary
+INFO: [v++ 60-791] Total elapsed time: 0h 0m 16s
+INFO: [v++ 60-1653] Closing dispatch client.
+### conv3x3_l2_v0_hw.xclbin done
+ailisha_shukla@localhost:~/comp/kernel$ clear
+
+ailisha_shukla@localhost:~/comp/kernel$ make save VERSION=v0
+mkdir -p ../results/v0
+cp src/pl_v0.cpp ../results/v0/
+cp conv3x3_l2_v0_hw.xclbin ../results/v0/
+cp ./_x.v0.hw/conv3x3_l2.log ../results/v0/hls.log
+cp ./build_dir.v0.hw/reports/link/imp/impl_1_full_util_routed.rpt ./build_dir.v0.hw/repo
+rts/link/imp/impl_1_slr_util_routed.rpt ../results/v0/
+cp ./build_dir.v0.hw/reports/link/imp/impl_1_xilinx_vck5000_gen4x8_qdma_2_202220_1_bb_lo
+cked_timing_summary_routed.rpt ../results/v0/
+test -f ../results/v0/NOTES.md || cp ../results/TEMPLATE_NOTES.md ../results/v0/NOTES.md
+saved to ../results/v0. Add run.log from the VCK and fill in NOTES.md + metrics.json
+ailisha_shukla@localhost:~/comp/kernel$ grep -A4 "Design Timing Summary" ../results/v0/*
+timing_summary_routed.rpt | tail -2
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      T
+HS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Faili
+ng Endpoints  TPWS Total Endpoints
+ailisha_shukla@localhost:~/comp/kernel$ grep -A6 "Design Timing Summary" ../results/v0/*
+timing_summary_routed.rpt | tail -1
+      0.234        0.000                      0               117153        0.012
+ 0.000                      0               117007        0.000        0.000
+           0                 42822
+ailisha_shukla@localhost:~/comp/kernel$ scp conv3x3_l2_v0_hw.xclbin vck5000:~/comp/
+ailisha_shukla@172.16.100.1's password:
+conv3x3_l2_v0_hw.xclbin                                  100% 7444KB 161.0MB/s   00:00
+
+ailisha_shukla@localhost:~/comp/kernel$ scp -r ../vectors/random_small_1 vck5000:~/comp/
+vectors/
+ailisha_shukla@172.16.100.1's password:
+l2_w.bin                                                 100%   18KB  19.4MB/s   00:00
+
+shape.txt                                                100%    6    16.7KB/s   00:00
+
+l2_out.bin                                               100% 8192    22.0MB/s   00:00
+
+qparams.bin                                              100%   24    62.8KB/s   00:00
+
+l1_out.bin                                               100%   16KB  29.7MB/s   00:00
+
+l2_b.bin                                                 100%  128   380.8KB/s   00:00
+
+ailisha_shukla@localhost:~/comp/kernel$ clear
+ailisha_shukla@localhost:~/comp/kernel$ ssh vck5000
+ailisha_shukla@172.16.100.1's password:
+Welcome to Ubuntu 20.04.6 LTS (GNU/Linux 5.4.0-216-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/pro
+
+This system has been minimized by removing packages and content that are
+not required on a system that users do not log into.
+
+To restore this content, you can run the 'unminimize' command.
+Last login: Thu Dec 10 15:35:26 2026 from 172.16.100.33
+ailisha_shukla@arclab0:~$ cd ~/comp
+ailisha_shukla@arclab0:~/comp$ source /opt/xilinx/xrt/setup.sh
+Autocomplete not enabled for XRT tools
+XILINX_XRT        : /opt/xilinx/xrt
+PATH              : /opt/xilinx/xrt/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bi
+n:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+LD_LIBRARY_PATH   : /opt/xilinx/xrt/lib
+PYTHONPATH        : /opt/xilinx/xrt/python
+ailisha_shukla@arclab0:~/comp$ ./host.exe conv3x3_l2_v0_hw.xclbin vectors/random_small_1
+ 1 2>&1 | tee run_v0_small.log
+frame 16x16  mult=1225613774 shift=41  runs=1+1
+load conv3x3_l2_v0_hw.xclbin
+  mismatch (y=0, x=1, co=3): fpga 11 golden 12
+  mismatch (y=0, x=2, co=27): fpga 39 golden 37
+  mismatch (y=0, x=4, co=27): fpga 43 golden 40
+  mismatch (y=0, x=5, co=11): fpga 2 golden 0
+  mismatch (y=0, x=5, co=19): fpga 51 golden 55
+  mismatch (y=0, x=5, co=27): fpga 12 golden 8
+  mismatch (y=0, x=6, co=19): fpga 21 golden 19
+  mismatch (y=0, x=6, co=27): fpga 52 golden 51
+  mismatch (y=0, x=7, co=3): fpga 16 golden 8
+  mismatch (y=0, x=7, co=19): fpga 45 golden 50
+
+=== metrics (docs/03-metrics.md) ===
+frame             16 x 16
+t_kernel_median   0.007983 s
+t_kernel_min      0.007983 s
+t_kernel_max      0.007983 s
+runs              1 (+1 warm-up)
+spread            0.0 %
+t_h2d             0.000049 s
+t_d2h             0.000023 s
+gops              1.182
+measured_cycles   1596567
+mismatches        243 / 8192
+TEST FAILED!
+ailisha_shukla@arclab0:~/comp$ cp fpga_l2_out.bin board_out_v0_small.bin
+ailisha_shukla@arclab0:~/comp$ ./host.exe conv3x3_l2_v0_hw.xclbin vectors/real_frame 3 2
+>&1 | tee run_v0.log
+^[[Aframe 540x540  mult=1502719173 shift=39  runs=1+3
+load conv3x3_l2_v0_hw.xclbin
+  mismatch (y=0, x=9, co=28): fpga 4 golden 5
+  mismatch (y=0, x=12, co=22): fpga 3 golden 1
+  mismatch (y=0, x=23, co=22): fpga 1 golden 0
+  mismatch (y=0, x=28, co=1): fpga 10 golden 11
+  mismatch (y=0, x=33, co=29): fpga 36 golden 38
+  mismatch (y=0, x=37, co=19): fpga 6 golden 7
+  mismatch (y=0, x=40, co=22): fpga 0 golden 1
+  mismatch (y=0, x=42, co=7): fpga 14 golden 15
+  mismatch (y=0, x=42, co=15): fpga 20 golden 19
+  mismatch (y=0, x=44, co=17): fpga 21 golden 20
+
+=== metrics (docs/03-metrics.md) ===
+frame             540 x 540
+t_kernel_median   9.010843 s
+t_kernel_min      9.010831 s
+t_kernel_max      9.010957 s
+runs              3 (+1 warm-up)
+spread            0.0 %
+t_h2d             0.001956 s
+t_d2h             0.000869 s
+gops              1.193
+measured_cycles   1802168573
+mismatches        35056 / 9331200
+TEST FAILED!
+ailisha_shukla@arclab0:~/comp$ clear
+
+ailisha_shukla@arclab0:~/comp$ cp run_v0.log run_v0_bug.log
+ailisha_shukla@arclab0:~/comp$ cp run_v0_small.log run_v0_small_bug.log
+ailisha_shukla@arclab0:~/comp$ exit
+logout
+Connection to 172.16.100.1 closed.
+ailisha_shukla@localhost:~/comp/kernel$ clear
+ailisha_shukla@localhost:~/comp/kernel$ scp vck5000:~/comp/board_out_v0_small.bin ~/comp
+/results/v0/
+ailisha_shukla@172.16.100.1's password:
+board_out_v0_small.bin                                   100% 8192    19.3MB/s   00:00
+
+ailisha_shukla@localhost:~/comp/kernel$ clear
+ailisha_shukla@localhost:~/comp/kernel$  make hls VERSION=v3
+mkdir -p ./_x.v3.hw
+v++ --platform xilinx_vck5000_gen4x8_qdma_2_202220_1 -t hw -s -g --kernel conv3x3_l2 -Is
+rc -I../golden --hls.clock 300000000:conv3x3_l2 --temp_dir ./_x.v3.hw -c -o _x.v3.hw/con
+v3x3_l2.xo src/pl_v3.cpp | tee ./_x.v3.hw/conv3x3_l2.log
+Option Map File Used: '/tools/Xilinx/Vitis/2022.2/data/vitis/vpp/optMap.xml'
+
+****** v++ v2022.2 (64-bit)
+  **** SW Build 3671529 on 2022-10-13-17:52:11
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+INFO: [v++ 60-1306] Additional information associated with this v++ compile can be found
+ at:
+        Reports: /home/ailisha_shukla/comp/kernel/_x.v3.hw/reports/conv3x3_l2
+        Log files: /home/ailisha_shukla/comp/kernel/_x.v3.hw/logs/conv3x3_l2
+Running Dispatch Server on port: 44695
+INFO: [v++ 60-1548] Creating build summary session with primary output /home/ailisha_shu
+kla/comp/kernel/_x.v3.hw/conv3x3_l2.xo.compile_summary, at Fri Dec 11 00:22:11 2026
+INFO: [v++ 60-1315] Creating rulecheck session with output '/home/ailisha_shukla/comp/ke
+rnel/_x.v3.hw/reports/conv3x3_l2/v++_compile_conv3x3_l2_guidance.html', at Fri Dec 11 00
+:22:11 2026
+INFO: [v++ 60-895]   Target platform: /opt/xilinx/platforms/xilinx_vck5000_gen4x8_qdma_2
+_202220_1/xilinx_vck5000_gen4x8_qdma_2_202220_1.xpfm
+INFO: [v++ 60-1578]   This platform contains Xilinx Shell Archive '/opt/xilinx/platforms
+/xilinx_vck5000_gen4x8_qdma_2_202220_1/hw/xilinx_vck5000_gen4x8_qdma_2_202220_1.xsa'
+INFO: [v++ 74-78] Compiler Version string: 2022.2
+INFO: [v++ 60-585] Compiling for hardware target
+INFO: [v++ 60-423]   Target device: xilinx_vck5000_gen4x8_qdma_2_202220_1
+INFO: [v++ 60-242] Creating kernel: 'conv3x3_l2'
+INFO: [v++ 60-1616] Creating a HLS clock using hls.clock option: 300 MHz
+
+===>The following messages were generated while  performing high-level synthesis for ker
+nel: conv3x3_l2 Log file: /home/ailisha_shukla/comp/kernel/_x.v3.hw/conv3x3_l2/conv3x3_l
+2/vitis_hls.log :
+INFO: [v++ 204-61] Pipelining loop 'read_ifm'.
+INFO: [v++ 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 3, loop 'r
+ead_ifm'
+INFO: [v++ 204-61] Pipelining loop 'load_wts'.
+INFO: [v++ 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 3, loop 'l
+oad_wts'
+INFO: [v++ 204-61] Pipelining loop 'load_bias'.
+INFO: [v++ 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 3, loop 'l
+oad_bias'
+INFO: [v++ 204-61] Pipelining loop 'prime_row0'.
+INFO: [v++ 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'p
+rime_row0'
+INFO: [v++ 204-61] Pipelining function 'requantize_relu'.
+INFO: [v++ 200-1470] Pipelining result : Target II = 0, Final II = 1, Depth = 6, functio
+n 'requantize_relu'
+INFO: [v++ 204-61] Pipelining loop 'compute'.
+INFO: [v++ 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 38, loop '
+compute'
+INFO: [v++ 204-61] Pipelining loop 'write_ofm'.
+INFO: [v++ 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 3, loop 'w
+rite_ofm'
+INFO: [v++ 200-790] **** Loop Constraint Status: All loop constraints were satisfied.
+INFO: [v++ 200-789] **** Estimated Fmax: 22.24 MHz
+INFO: [v++ 60-594] Finished kernel compilation
+INFO: [v++ 60-244] Generating system estimate report...
+INFO: [v++ 60-1092] Generated system estimate report: /home/ailisha_shukla/comp/kernel/_
+x.v3.hw/reports/conv3x3_l2/system_estimate_conv3x3_l2.xtxt
+INFO: [v++ 60-586] Created _x.v3.hw/conv3x3_l2.xo
+INFO: [v++ 60-2343] Use the vitis_analyzer tool to visualize and navigate the relevant r
+eports. Run the following command.
+    vitis_analyzer /home/ailisha_shukla/comp/kernel/_x.v3.hw/conv3x3_l2.xo.compile_summa
+ry
+INFO: [v++ 60-791] Total elapsed time: 0h 4m 38s
+INFO: [v++ 60-1653] Closing dispatch client.
+INFO: [v++ 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 3, loop 'r
+ead_ifm'
+INFO: [v++ 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 3, loop 'l
+oad_wts'
+INFO: [v++ 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 3, loop 'l
+oad_bias'
+INFO: [v++ 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'p
+rime_row0'
+INFO: [v++ 200-1470] Pipelining result : Target II = 0, Final II = 1, Depth = 6, functio
+n 'requantize_relu'
+INFO: [v++ 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 38, loop '
+compute'
+INFO: [v++ 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 3, loop 'w
+rite_ofm'
+INFO: [v++ 200-790] **** Loop Constraint Status: All loop constraints were satisfied.
+ailisha_shukla@localhost:~/comp/kernel$ clear
+ailisha_shukla@localhost:~/comp/kernel$ make all VERSION=v3 2>&1 | tee build_v3_hw.log
+mkdir -p ./build_dir.v3.hw
+v++ -l --kernel_frequency 200 --platform xilinx_vck5000_gen4x8_qdma_2_202220_1 -t hw -s
+-g --temp_dir ./build_dir.v3.hw -o conv3x3_l2_v3_hw.xsa _x.v3.hw/conv3x3_l2.xo | tee ./b
+uild_dir.v3.hw/link.log
+Option Map File Used: '/tools/Xilinx/Vitis/2022.2/data/vitis/vpp/optMap.xml'
+
+****** v++ v2022.2 (64-bit)
+  **** SW Build 3671529 on 2022-10-13-17:52:11
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+INFO: [v++ 60-897] Reading --xp value from platform: vivado_param:project.ensureVersalHa
+sCIPS=false
+INFO: [v++ 60-897] Reading --xp value from platform: vivado_param:bd.enableAutoConnectio
+nsInNoc=1
+INFO: [v++ 60-897] Reading --xp value from platform: vivado_param:constr.restoreXDEFCons
+traintsASTCL=1
+INFO: [v++ 60-897] Reading --xp value from platform: vivado_param:ips.enableSLRParameter
+=4
+INFO: [v++ 60-1306] Additional information associated with this v++ link can be found at
+:
+        Reports: /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/reports/link
+        Log files: /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/logs/link
+Running Dispatch Server on port: 36537
+INFO: [v++ 60-1548] Creating build summary session with primary output /home/ailisha_shu
+kla/comp/kernel/conv3x3_l2_v3_hw.xsa.link_summary, at Fri Dec 11 01:19:16 2026
+INFO: [v++ 60-1315] Creating rulecheck session with output '/home/ailisha_shukla/comp/ke
+rnel/build_dir.v3.hw/reports/link/v++_link_conv3x3_l2_v3_hw_guidance.html', at Fri Dec 1
+1 01:19:16 2026
+INFO: [v++ 60-895]   Target platform: /opt/xilinx/platforms/xilinx_vck5000_gen4x8_qdma_2
+_202220_1/xilinx_vck5000_gen4x8_qdma_2_202220_1.xpfm
+INFO: [v++ 60-1578]   This platform contains Xilinx Shell Archive '/opt/xilinx/platforms
+/xilinx_vck5000_gen4x8_qdma_2_202220_1/hw/xilinx_vck5000_gen4x8_qdma_2_202220_1.xsa'
+INFO: [v++ 74-78] Compiler Version string: 2022.2
+INFO: [v++ 60-629] Linking for hardware target
+INFO: [v++ 60-423]   Target device: xilinx_vck5000_gen4x8_qdma_2_202220_1
+INFO: [v++ 60-1332] Run 'run_link' status: Not started
+INFO: [v++ 60-1443] [01:19:20] Run run_link: Step system_link: Started
+INFO: [v++ 60-1453] Command Line: system_link --xo /home/ailisha_shukla/comp/kernel/_x.v
+3.hw/conv3x3_l2.xo -keep --xpfm /opt/xilinx/platforms/xilinx_vck5000_gen4x8_qdma_2_20222
+0_1/xilinx_vck5000_gen4x8_qdma_2_202220_1.xpfm --target hw --output_dir /home/ailisha_sh
+ukla/comp/kernel/build_dir.v3.hw/link/int --temp_dir /home/ailisha_shukla/comp/kernel/bu
+ild_dir.v3.hw/link/sys_link
+INFO: [v++ 60-1454] Run Directory: /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link
+/run_link
+INFO: [SYSTEM_LINK 82-70] Extracting xo v3 file /home/ailisha_shukla/comp/kernel/_x.v3.h
+w/conv3x3_l2.xo
+INFO: [SYSTEM_LINK 82-53] Creating IP database /home/ailisha_shukla/comp/kernel/build_di
+r.v3.hw/link/sys_link/_sysl/.cdb/xd_ip_db.xml
+INFO: [SYSTEM_LINK 82-38] [01:19:22] build_xd_ip_db started: /tools/Xilinx/Vitis/2022.2/
+bin/build_xd_ip_db -ip_search 0  -sds-pf /home/ailisha_shukla/comp/kernel/build_dir.v3.h
+w/link/sys_link/xilinx_vck5000_gen4x8_qdma_2_202220_1.hpfm -clkid 0 -ip /home/ailisha_sh
+ukla/comp/kernel/build_dir.v3.hw/link/sys_link/iprepo/xilinx_com_hls_conv3x3_l2_1_0,conv
+3x3_l2 -o /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link/sys_link/_sysl/.cdb/xd_i
+p_db.xml
+INFO: [SYSTEM_LINK 82-37] [01:19:30] build_xd_ip_db finished successfully
+Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 429.152 ; gain = 0.0
+00 ; free physical = 13418 ; free virtual = 31021
+INFO: [SYSTEM_LINK 82-51] Create system connectivity graph
+INFO: [SYSTEM_LINK 82-102] Applying explicit connections to the system connectivity grap
+h: /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link/sys_link/cfgraph/cfgen_cfgraph.
+xml
+INFO: [SYSTEM_LINK 82-38] [01:19:30] cfgen started: /tools/Xilinx/Vitis/2022.2/bin/cfgen
+  -dpa_mem_offload false -dmclkid 0 -r /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/
+link/sys_link/_sysl/.cdb/xd_ip_db.xml -o /home/ailisha_shukla/comp/kernel/build_dir.v3.h
+w/link/sys_link/cfgraph/cfgen_cfgraph.xml
+INFO: [CFGEN 83-0] Kernel Specs:
+INFO: [CFGEN 83-0]   kernel: conv3x3_l2, num: 1  {conv3x3_l2_1}
+INFO: [CFGEN 83-2226] Inferring mapping for argument conv3x3_l2_1.ifm to MC_NOC0
+INFO: [CFGEN 83-2226] Inferring mapping for argument conv3x3_l2_1.wts to MC_NOC0
+INFO: [CFGEN 83-2226] Inferring mapping for argument conv3x3_l2_1.bias to MC_NOC0
+INFO: [CFGEN 83-2226] Inferring mapping for argument conv3x3_l2_1.ofm to MC_NOC0
+INFO: [SYSTEM_LINK 82-37] [01:19:32] cfgen finished successfully
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 429.152 ; gain = 0.0
+00 ; free physical = 13419 ; free virtual = 31022
+INFO: [SYSTEM_LINK 82-52] Create top-level block diagram
+INFO: [SYSTEM_LINK 82-38] [01:19:32] cf2bd started: /tools/Xilinx/Vitis/2022.2/bin/cf2bd
+  --linux --trace_buffer 1024 --input_file /home/ailisha_shukla/comp/kernel/build_dir.v3
+.hw/link/sys_link/cfgraph/cfgen_cfgraph.xml --ip_db /home/ailisha_shukla/comp/kernel/bui
+ld_dir.v3.hw/link/sys_link/_sysl/.cdb/xd_ip_db.xml --cf_name dr --working_dir /home/aili
+sha_shukla/comp/kernel/build_dir.v3.hw/link/sys_link/_sysl/.xsd --temp_dir /home/ailisha
+_shukla/comp/kernel/build_dir.v3.hw/link/sys_link --output_dir /home/ailisha_shukla/comp
+/kernel/build_dir.v3.hw/link/int --target_bd ulp_inst_0.bd
+INFO: [CF2BD 82-31] Launching cf2xd: cf2xd -linux -trace-buffer 1024 -i /home/ailisha_sh
+ukla/comp/kernel/build_dir.v3.hw/link/sys_link/cfgraph/cfgen_cfgraph.xml -r /home/ailish
+a_shukla/comp/kernel/build_dir.v3.hw/link/sys_link/_sysl/.cdb/xd_ip_db.xml -o dr.xml
+INFO: [CF2BD 82-28] cf2xd finished successfully
+INFO: [CF2BD 82-31] Launching cf_xsd: cf_xsd -disable-address-gen -bd ulp_inst_0.bd -dn
+dr -dp /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link/sys_link/_sysl/.xsd
+INFO: [CF2BD 82-28] cf_xsd finished successfully
+INFO: [SYSTEM_LINK 82-37] [01:19:34] cf2bd finished successfully
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 429.152 ; gain = 0.0
+00 ; free physical = 13413 ; free virtual = 31020
+INFO: [v++ 60-1441] [01:19:34] Run run_link: Step system_link: Completed
+Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 454.578 ; gain = 0.0
+00 ; free physical = 13471 ; free virtual = 31079
+INFO: [v++ 60-1443] [01:19:34] Run run_link: Step cf2sw: Started
+INFO: [v++ 60-1453] Command Line: cf2sw -sdsl /home/ailisha_shukla/comp/kernel/build_dir
+.v3.hw/link/int/sdsl.dat -rtd /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link/int/
+cf2sw.rtd -nofilter /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link/int/cf2sw_full
+.rtd -xclbin /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link/int/xclbin_orig.xml -
+o /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link/int/xclbin_orig.1.xml
+INFO: [v++ 60-1454] Run Directory: /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link
+/run_link
+INFO: [v++ 60-1441] [01:19:37] Run run_link: Step cf2sw: Completed
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 454.578 ; gain = 0.0
+00 ; free physical = 13471 ; free virtual = 31079
+INFO: [v++ 60-1443] [01:19:37] Run run_link: Step rtd2_system_diagram: Started
+INFO: [v++ 60-1453] Command Line: rtd2SystemDiagram
+INFO: [v++ 60-1454] Run Directory: /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link
+/run_link
+INFO: [v++ 60-1441] [01:19:37] Run run_link: Step rtd2_system_diagram: Completed
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.24 . Memory (MB): peak = 454.578 ; gain =
+0.000 ; free physical = 13460 ; free virtual = 31068
+INFO: [v++ 60-1443] [01:19:37] Run run_link: Step vpl: Started
+INFO: [v++ 60-1453] Command Line: vpl -t hw -f xilinx_vck5000_gen4x8_qdma_2_202220_1 -s
+-g --kernel_frequency 200 --remote_ip_cache /home/ailisha_shukla/comp/kernel/.ipcache --
+output_dir /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link/int --log_dir /home/ail
+isha_shukla/comp/kernel/build_dir.v3.hw/logs/link --report_dir /home/ailisha_shukla/comp
+/kernel/build_dir.v3.hw/reports/link --config /home/ailisha_shukla/comp/kernel/build_dir
+.v3.hw/link/int/vplConfig.ini -k /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link/i
+nt/kernel_info.dat --webtalk_flag Vitis --temp_dir /home/ailisha_shukla/comp/kernel/buil
+d_dir.v3.hw/link --no-info --iprepo /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/lin
+k/int/xo/ip_repo/xilinx_com_hls_conv3x3_l2_1_0 --messageDb /home/ailisha_shukla/comp/ker
+nel/build_dir.v3.hw/link/run_link/vpl.pb /home/ailisha_shukla/comp/kernel/build_dir.v3.h
+w/link/int/dr.bd.tcl
+INFO: [v++ 60-1454] Run Directory: /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link
+/run_link
+
+****** vpl v2022.2 (64-bit)
+  **** SW Build 3671529 on 2022-10-13-17:52:11
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+INFO: [VPL 60-839] Read in kernel information from file '/home/ailisha_shukla/comp/kerne
+l/build_dir.v3.hw/link/int/kernel_info.dat'.
+INFO: [VPL 74-78] Compiler Version string: 2022.2
+INFO: [VPL 60-423]   Target device: xilinx_vck5000_gen4x8_qdma_2_202220_1
+INFO: [VPL 60-1032] Extracting hardware platform to /home/ailisha_shukla/comp/kernel/bui
+ld_dir.v3.hw/link/vivado/vpl/.local/hw_platform
+[01:19:53] Run vpl: Step create_project: Started
+Creating Vivado project.
+[01:19:57] Run vpl: Step create_project: Completed
+[01:19:57] Run vpl: Step create_bd: Started
+[01:20:16] Run vpl: Step create_bd: Completed
+[01:20:16] Run vpl: Step update_bd: Started
+[01:20:16] Run vpl: Step update_bd: Completed
+[01:20:16] Run vpl: Step generate_target: Started
+[01:20:43] Run vpl: Step generate_target: Completed
+[01:20:43] Run vpl: Step config_hw_runs: Started
+[01:20:45] Run vpl: Step config_hw_runs: Completed
+[01:20:45] Run vpl: Step synth: Started
+[01:21:16] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:21:46] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:22:16] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:22:47] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:23:17] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:23:47] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:24:17] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:24:47] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:25:17] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:25:47] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:26:17] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:26:47] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:27:17] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:27:47] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:28:17] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:28:47] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:29:18] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:29:48] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A[01:30:18] Block-level synthesis in progress, 0 of 1
+ jobs complete, 1 job running.
+^[[A^[[A[01:30:48] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job runnin
+g.
+[01:31:18] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:31:48] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:32:18] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:32:48] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:33:18] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:33:48] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:34:18] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:34:49] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:35:19] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:35:49] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:36:19] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:36:49] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:37:19] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:37:49] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+^[[B^[[B^[[B^[[B^[[B^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A
+^[[A^[[A^[[A^[[A[01:38:19] Block-level synthesis in progress, 0 of 1 jobs complete, 1 jo
+b running.
+[01:38:49] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:39:19] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:39:49] Block-level synthesis in progress, 0 of 1 jobs complete, 1 job running.
+[01:40:20] Block-level synthesis in progress, 1 of 1 jobs complete, 0 jobs running.
+^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A
+^[[A^[[A^[[A[01:40:50] Top-level synthesis in progress.
+[01:41:20] Top-level synthesis in progress.
+[01:41:50] Top-level synthesis in progress.
+[01:42:01] Run vpl: Step synth: Completed
+[01:42:01] Run vpl: Step impl: Started
+^[[B^[[B^[[B^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[B^[[B^[[B^[[B^[[B^[[B^[[B
+^[[B^[[B^[[B^[[B^[[B^[[B^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[B^[[B^[[B^[[B[01:53:05] Finished
+2nd of 6 tasks (FPGA linking synthesized kernels to platform). Elapsed time: 00h 33m 26s
+
+
+[01:53:05] Starting logic optimization..
+^[[B^[[B^[[B^[[B^[[B^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A[01:54:35] Phase 1 Retarget
+[01:54:35] Phase 2 Constant propagation
+[01:54:35] Phase 3 Sweep
+[01:55:05] Phase 4 BUFG optimization
+[01:55:35] Phase 5 Shift Register Optimization
+[01:55:35] Phase 6 Post Processing Netlist
+[01:57:05] Finished 3rd of 6 tasks (FPGA logic optimization). Elapsed time: 00h 04m 00s
+
+[01:57:05] Starting logic placement..
+[01:58:06] Phase 1 Placer Initialization
+[01:58:06] Phase 1.1 Placer Initialization Netlist Sorting
+[01:58:36] Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device
+[02:00:36] Phase 1.3 Build Placer Netlist Model
+[02:02:07] Phase 1.4 Constrain Clocks/Macros
+^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A[02:02:37] P
+hase 2 Global Placement
+[02:02:37] Phase 2.1 Floorplanning
+[02:02:37] Phase 2.1.1 Partition Driven Placement
+[02:02:37] Phase 2.1.1.1 PBP: Partition Driven Placement
+[02:02:37] Phase 2.1.1.2 PBP: Clock Region Placement
+^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[A^[[A^[[A^[[A^[[A^[[A^[[A[02:03:37] Phase 2.1.1.3 PBP
+: Discrete Incremental
+[02:03:37] Phase 2.1.1.4 PBP: Compute Congestion
+[02:04:07] Phase 2.1.1.5 PBP: Macro Placement
+[02:04:07] Phase 2.1.1.6 PBP: UpdateTiming
+[02:04:37] Phase 2.1.1.7 PBP: Add part constraints
+[02:04:37] Phase 2.2 Update Timing before SLR Path Opt
+[02:04:37] Phase 2.3 Post-Processing in Floorplanning
+[02:04:37] Phase 2.4 Global Placement Core
+^[[B^[[B^[[B^[[B^[[B^[[B^[[A^[[A^[[A^[[A^[[A^[[A^[[A[02:07:08] Phase 2.4.1 UpdateTiming
+Before Physical Synthesis
+[02:07:08] Phase 2.4.2 Physical Synthesis In Placer
+[02:08:39] Phase 3 Detail Placement
+[02:09:09] Phase 3.1 Commit Multi Column Macros
+[02:09:09] Phase 3.2 Commit Most Macros & LUTRAMs
+[02:10:09] Phase 3.3 Small Shape DP
+[02:10:09] Phase 3.3.1 Small Shape Clustering
+[02:10:09] Phase 3.3.2 Flow Legalize Slice Clusters
+[02:10:09] Phase 3.3.3 Slice Area Swap
+[02:10:09] Phase 3.3.3.1 Slice Area Swap Initial
+[02:10:39] Phase 3.4 Place Remaining
+[02:10:39] Phase 3.5 Optimize BEL assignments
+[02:11:39] Phase 3.6 Pipeline Register Optimization
+[02:11:39] Phase 3.7 Fast Optimization
+[02:12:10] Phase 4 Post Placement Optimization and Clean-Up
+[02:12:10] Phase 4.1 Post Commit Optimization
+[02:14:10] Phase 4.1.1 Post Placement Optimization
+[02:14:40] Phase 4.1.1.1 Post Placement Timing Optimization
+[02:15:10] Phase 4.2 Post Placement Cleanup
+^[[B^[[B^[[B^[[B^[[A^[[A^[[A[02:15:41] Phase 4.3 Placer Reporting
+[02:15:41] Phase 4.3.1 Print Estimated Congestion
+[02:15:41] Phase 4.4 Final Placement Cleanup
+[02:17:41] Finished 4th of 6 tasks (FPGA logic placement). Elapsed time: 00h 20m 35s
+
+[02:17:41] Starting logic routing..
+[02:18:11] Phase 1 Build RT Design
+[02:22:42] Phase 2 Router Initialization
+[02:22:42] Phase 2.1 Fix Topology Constraints
+[02:22:42] Phase 2.2 Pre Route Cleanup
+[02:23:13] Phase 2.3 Global Clock Net Routing
+[02:23:13] Phase 2.4 Update Timing
+[02:25:43] Phase 2.5 Update Timing for Bus Skew
+[02:25:43] Phase 2.5.1 Update Timing
+[02:26:44] Phase 3 Initial Routing
+[02:26:44] Phase 3.1 Global Routing
+[02:26:44] Phase 3.1.1 SLL Assignment
+[02:32:15] Phase 4 Rip-up And Reroute
+[02:32:15] Phase 4.1 Global Iteration 0
+^[[A^[[B^[[B^[[B^[[B^[[B^[[B[02:36:46] Phase 4.2 Additional Iteration for Hold
+[02:37:16] Phase 5 Delay and Skew Optimization
+[02:37:16] Phase 5.1 Delay CleanUp
+[02:37:16] Phase 5.1.1 Update Timing
+[02:37:46] Phase 5.1.2 Update Timing
+[02:38:47] Phase 5.2 Clock Skew Optimization
+[02:38:47] Phase 6 Post Hold Fix
+[02:38:47] Phase 6.1 Hold Fix Iter
+[02:38:47] Phase 6.1.1 Update Timing
+^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[A^[[A^[[A^[[A^[[A^[[A[02:39:47] Phase 7 Leaf Clock Pr
+og Delay Opt
+[02:40:47] Phase 8 Route finalize
+[02:40:47] Phase 9 Verifying routed nets
+[02:41:17] Phase 10 Depositing Routes
+[02:41:17] Phase 11 Post Router Timing
+[02:43:18] Finished 5th of 6 tasks (FPGA routing). Elapsed time: 00h 25m 36s
+
+[02:43:18] Starting bitstream generation..
+^[[A^[[A^[[A^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[A^[[A[02:49:50] C
+reating bitmap...
+^[[B^[[A^[[A^[[A^[[A^[[A^[[A^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B
+^[[B^[[B^[[B^[[B[02:57:21] Finished 6th of 6 tasks (FPGA bitstream generation). Elapsed
+time: 00h 14m 03s
+Check VPL, containing 1 checks, has run: 0 errors
+[03:22:34] Run vpl: Step impl: Completed
+[03:22:34] Run vpl: FINISHED. Run Status: impl Complete!
+INFO: [v++ 60-1441] [03:22:34] Run run_link: Step vpl: Completed
+Time (s): cpu = 00:00:26 ; elapsed = 02:02:57 . Memory (MB): peak = 454.578 ; gain = 0.0
+00 ; free physical = 8016 ; free virtual = 24374
+INFO: [v++ 60-1443] [03:22:34] Run run_link: Step rtdgen: Started
+INFO: [v++ 60-1453] Command Line: rtdgen
+INFO: [v++ 60-1454] Run Directory: /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link
+/run_link
+INFO: [v++ 60-991] clock name 'blp_s_aclk_kernel_01' (clock ID '1') is being mapped to c
+lock name 'KERNEL_CLK' in the xclbin
+INFO: [v++ 60-991] clock name 'blp_s_aclk_kernel_00' (clock ID '0') is being mapped to c
+lock name 'DATA_CLK' in the xclbin
+INFO: [v++ 60-1230] The compiler selected the following frequencies for the runtime cont
+rollable kernel clock(s) and scalable system clock(s): Kernel (KERNEL) clock: blp_s_aclk
+_kernel_01 = 500, Kernel (DATA) clock: blp_s_aclk_kernel_00 = 200
+INFO: [v++ 60-1453] Command Line: cf2sw -a /home/ailisha_shukla/comp/kernel/build_dir.v3
+.hw/link/int/address_map.xml -sdsl /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link
+/int/sdsl.dat -xclbin /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link/int/xclbin_o
+rig.xml -rtd /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link/int/conv3x3_l2_v3_hw.
+rtd -o /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link/int/conv3x3_l2_v3_hw.xml
+INFO: [v++ 60-1652] Cf2sw returned exit code: 0
+INFO: [v++ 60-1441] [03:22:36] Run run_link: Step rtdgen: Completed
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 454.578 ; gain = 0.0
+00 ; free physical = 8038 ; free virtual = 24396
+INFO: [v++ 60-1443] [03:22:36] Run run_link: Step xclbinutil: Started
+INFO: [v++ 60-1453] Command Line: xclbinutil --add-section DEBUG_IP_LAYOUT:JSON:/home/ai
+lisha_shukla/comp/kernel/build_dir.v3.hw/link/int/debug_ip_layout.rtd --add-section BITS
+TREAM_PARTIAL_PDI:raw:/home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link/int/partial.
+pdi --force --target hw --key-value SYS:dfx_enable:true --add-section :JSON:/home/ailish
+a_shukla/comp/kernel/build_dir.v3.hw/link/int/conv3x3_l2_v3_hw.rtd --append-section :JSO
+N:/home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link/int/appendSection.rtd --add-sect
+ion CLOCK_FREQ_TOPOLOGY:JSON:/home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link/int/c
+onv3x3_l2_v3_hw_xml.rtd --add-section BUILD_METADATA:JSON:/home/ailisha_shukla/comp/kern
+el/build_dir.v3.hw/link/int/conv3x3_l2_v3_hw_build.rtd --add-section EMBEDDED_METADATA:R
+AW:/home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link/int/conv3x3_l2_v3_hw.xml --add-
+section SYSTEM_METADATA:RAW:/home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link/int/sy
+stemDiagramModelSlrBaseAddress.json --key-value SYS:PlatformVBNV:xilinx_vck5000_gen4x8_q
+dma_2_202220_1 --output /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link/int/conv3x
+3_l2_v3_hw.xclbin
+INFO: [v++ 60-1454] Run Directory: /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link
+/run_link
+XRT Build Version: 2.14.384 (2022.2)
+       Build Date: 2022-12-09 00:55:08
+          Hash ID: 090bb050d570d2b668477c3bd0f979dc3a34b9db
+Creating a default 'in-memory' xclbin image.
+
+Section: 'DEBUG_IP_LAYOUT'(9) was successfully added.
+Size   : 440 bytes
+Format : JSON
+File   : '/home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link/int/debug_ip_layout.rtd'
+
+Section: 'BITSTREAM_PARTIAL_PDI'(19) was successfully added.
+Size   : 11056032 bytes
+Format : raw
+File   : '/home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link/int/partial.pdi'
+
+Section: 'MEM_TOPOLOGY'(6) was successfully added.
+Format : JSON
+File   : 'mem_topology'
+
+Section: 'IP_LAYOUT'(8) was successfully added.
+Format : JSON
+File   : 'ip_layout'
+
+Section: 'CONNECTIVITY'(7) was successfully added.
+Format : JSON
+File   : 'connectivity'
+
+Section: 'CLOCK_FREQ_TOPOLOGY'(11) was successfully added.
+Size   : 274 bytes
+Format : JSON
+File   : '/home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link/int/conv3x3_l2_v3_hw_xml
+.rtd'
+
+Section: 'BUILD_METADATA'(14) was successfully added.
+Size   : 3002 bytes
+Format : JSON
+File   : '/home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link/int/conv3x3_l2_v3_hw_bui
+ld.rtd'
+
+Section: 'EMBEDDED_METADATA'(2) was successfully added.
+Size   : 29132 bytes
+Format : RAW
+File   : '/home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link/int/conv3x3_l2_v3_hw.xml
+'
+
+Section: 'SYSTEM_METADATA'(22) was successfully added.
+Size   : 13193 bytes
+Format : RAW
+File   : '/home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link/int/systemDiagramModelSl
+rBaseAddress.json'
+
+Section: 'PARTITION_METADATA'(20) was successfully appended to.
+Format : JSON
+File   : 'partition_metadata'
+Successfully wrote (11111199 bytes) to the output file: /home/ailisha_shukla/comp/kernel
+/build_dir.v3.hw/link/int/conv3x3_l2_v3_hw.xclbin
+Leaving xclbinutil.
+INFO: [v++ 60-1441] [03:22:36] Run run_link: Step xclbinutil: Completed
+Time (s): cpu = 00:00:00.09 ; elapsed = 00:00:00.13 . Memory (MB): peak = 454.578 ; gain
+ = 0.000 ; free physical = 8028 ; free virtual = 24397
+INFO: [v++ 60-1443] [03:22:36] Run run_link: Step xclbinutilinfo: Started
+INFO: [v++ 60-1453] Command Line: xclbinutil --quiet --force --info /home/ailisha_shukla
+/comp/kernel/build_dir.v3.hw/link/int/conv3x3_l2_v3_hw.xclbin.info --input /home/ailisha
+_shukla/comp/kernel/build_dir.v3.hw/link/int/conv3x3_l2_v3_hw.xclbin
+INFO: [v++ 60-1454] Run Directory: /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link
+/run_link
+INFO: [v++ 60-1441] [03:22:37] Run run_link: Step xclbinutilinfo: Completed
+Time (s): cpu = 00:00:00.15 ; elapsed = 00:00:00.17 . Memory (MB): peak = 454.578 ; gain
+ = 0.000 ; free physical = 8028 ; free virtual = 24397
+INFO: [v++ 60-1443] [03:22:37] Run run_link: Step generate_sc_driver: Started
+INFO: [v++ 60-1453] Command Line:
+INFO: [v++ 60-1454] Run Directory: /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/link
+/run_link
+INFO: [v++ 60-1441] [03:22:37] Run run_link: Step generate_sc_driver: Completed
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 454.578 ; gain = 0.0
+00 ; free physical = 8028 ; free virtual = 24397
+Check POST-VPL, containing 1 checks, has run: 0 errors
+INFO: [v++ 60-244] Generating system estimate report...
+INFO: [v++ 60-1092] Generated system estimate report: /home/ailisha_shukla/comp/kernel/b
+uild_dir.v3.hw/reports/link/system_estimate_conv3x3_l2_v3_hw.xtxt
+INFO: [v++ 82-3844] Successfully added runtime data to ./conv3x3_l2_v3_hw.xsa
+INFO: [v++ 60-586] Created /home/ailisha_shukla/comp/kernel/conv3x3_l2_v3_hw.ltx
+INFO: [v++ 60-586] Created conv3x3_l2_v3_hw.xsa
+INFO: [v++ 60-1307] Run completed. Additional information can be found in:
+        Guidance: /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/reports/link/v++_link
+_conv3x3_l2_v3_hw_guidance.html
+        Timing Report: /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/reports/link/imp
+/impl_1_xilinx_vck5000_gen4x8_qdma_2_202220_1_bb_locked_timing_summary_routed.rpt
+        Vivado Log: /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/logs/link/vivado.lo
+g
+        Steps Log File: /home/ailisha_shukla/comp/kernel/build_dir.v3.hw/logs/link/link.
+steps.log
+
+INFO: [v++ 60-2343] Use the vitis_analyzer tool to visualize and navigate the relevant r
+eports. Run the following command.
+    vitis_analyzer /home/ailisha_shukla/comp/kernel/conv3x3_l2_v3_hw.xsa.link_summary
+INFO: [v++ 60-791] Total elapsed time: 2h 3m 30s
+INFO: [v++ 60-1653] Closing dispatch client.
+v++ -p -t hw -f xilinx_vck5000_gen4x8_qdma_2_202220_1 conv3x3_l2_v3_hw.xsa -o conv3x3_l2
+_v3_hw.xclbin --package.boot_mode=ospi
+Option Map File Used: '/tools/Xilinx/Vitis/2022.2/data/vitis/vpp/optMap.xml'
+
+****** v++ v2022.2 (64-bit)
+  **** SW Build 3671529 on 2022-10-13-17:52:11
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+INFO: [v++ 60-1306] Additional information associated with this v++ package can be found
+ at:
+        Reports: /home/ailisha_shukla/comp/kernel/_x/reports/package
+        Log files: /home/ailisha_shukla/comp/kernel/_x/logs/package
+Running Dispatch Server on port: 42777
+INFO: [v++ 60-1548] Creating build summary session with primary output /home/ailisha_shu
+kla/comp/kernel/conv3x3_l2_v3_hw.xclbin.package_summary, at Fri Dec 11 03:22:59 2026
+INFO: [v++ 60-1315] Creating rulecheck session with output '/home/ailisha_shukla/comp/ke
+rnel/_x/reports/package/v++_package_conv3x3_l2_v3_hw_guidance.html', at Fri Dec 11 03:22
+:59 2026
+INFO: [v++ 60-895]   Target platform: /opt/xilinx/platforms/xilinx_vck5000_gen4x8_qdma_2
+_202220_1/xilinx_vck5000_gen4x8_qdma_2_202220_1.xpfm
+INFO: [v++ 60-1578]   This platform contains Xilinx Shell Archive '/opt/xilinx/platforms
+/xilinx_vck5000_gen4x8_qdma_2_202220_1/hw/xilinx_vck5000_gen4x8_qdma_2_202220_1.xsa'
+INFO: [v++ 74-78] Compiler Version string: 2022.2
+INFO: [v++ 60-2256] Packaging for hardware
+INFO: [v++ 60-2460] Successfully copied a temporary xclbin to the output xclbin: /home/a
+ilisha_shukla/comp/kernel/conv3x3_l2_v3_hw.xclbin
+INFO: [v++ 60-2343] Use the vitis_analyzer tool to visualize and navigate the relevant r
+eports. Run the following command.
+    vitis_analyzer /home/ailisha_shukla/comp/kernel/conv3x3_l2_v3_hw.xclbin.package_summ
+ary
+INFO: [v++ 60-791] Total elapsed time: 0h 0m 13s
+INFO: [v++ 60-1653] Closing dispatch client.
+### conv3x3_l2_v3_hw.xclbin done
+ailisha_shukla@localhost:~/comp/kernel$ clear
+ailisha_shukla@localhost:~/comp/kernel$ grep -A3 "WNS(ns)" build_dir.v3.hw/reports/link/
+imp/*timing_summary_routed.rpt | head -4
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      T
+HS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Faili
+ng Endpoints  TPWS Total Endpoints
+    -------      -------  ---------------------  -------------------      -------      -
+------  ---------------------  -------------------     --------     --------  ----------
+------------  --------------------
+      0.123        0.000                      0               449081        0.011
+ 0.000                      0               448935        0.000        0.000
+           0                123010
+
+ailisha_shukla@localhost:~/comp/kernel$ make save VERSION=v3
+mkdir -p ../results/v3
+cp src/pl_v3.cpp ../results/v3/
+cp conv3x3_l2_v3_hw.xclbin ../results/v3/
+cp ./_x.v3.hw/conv3x3_l2.log ../results/v3/hls.log
+cp ./build_dir.v3.hw/reports/link/imp/impl_1_full_util_routed.rpt ./build_dir.v3.hw/repo
+rts/link/imp/impl_1_slr_util_routed.rpt ../results/v3/
+cp ./build_dir.v3.hw/reports/link/imp/impl_1_xilinx_vck5000_gen4x8_qdma_2_202220_1_bb_lo
+cked_timing_summary_routed.rpt ../results/v3/
+test -f ../results/v3/NOTES.md || cp ../results/TEMPLATE_NOTES.md ../results/v3/NOTES.md
+saved to ../results/v3. Add run.log from the VCK and fill in NOTES.md + metrics.json
+ailisha_shukla@localhost:~/comp/kernel$ scp host.exe conv3x3_l2_v3_hw.xclbin vck5000:~/c
+omp/
+ailisha_shukla@172.16.100.1's password:
+host.exe                                     100%   48KB  90.3MB/s   00:00
+conv3x3_l2_v3_hw.xclbin                      100%   11MB 264.8MB/s   00:00
+ailisha_shukla@localhost:~/comp/kernel$ make all VERSION=v3 TARGET=hw_emu 2>&1 | tee bui
+ld_v3_hw_emu.log
+mkdir -p ./_x.v3.hw_emu
+v++ --platform xilinx_vck5000_gen4x8_qdma_2_202220_1 -t hw_emu -s -g --kernel conv3x3_l2
+ -Isrc -I../golden --hls.clock 300000000:conv3x3_l2 --temp_dir ./_x.v3.hw_emu -c -o _x.v
+3.hw_emu/conv3x3_l2.xo src/pl_v3.cpp | tee ./_x.v3.hw_emu/conv3x3_l2.log
+Option Map File Used: '/tools/Xilinx/Vitis/2022.2/data/vitis/vpp/optMap.xml'
+
+****** v++ v2022.2 (64-bit)
+  **** SW Build 3671529 on 2022-10-13-17:52:11
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+INFO: [v++ 60-1306] Additional information associated with this v++ compile can be found
+ at:
+        Reports: /home/ailisha_shukla/comp/kernel/_x.v3.hw_emu/reports/conv3x3_l2
+        Log files: /home/ailisha_shukla/comp/kernel/_x.v3.hw_emu/logs/conv3x3_l2
+Running Dispatch Server on port: 43463
+INFO: [v++ 60-1548] Creating build summary session with primary output /home/ailisha_shu
+kla/comp/kernel/_x.v3.hw_emu/conv3x3_l2.xo.compile_summary, at Fri Dec 11 03:24:35 2026
+INFO: [v++ 60-1315] Creating rulecheck session with output '/home/ailisha_shukla/comp/ke
+rnel/_x.v3.hw_emu/reports/conv3x3_l2/v++_compile_conv3x3_l2_guidance.html', at Fri Dec 1
+1 03:24:35 2026
+INFO: [v++ 60-895]   Target platform: /opt/xilinx/platforms/xilinx_vck5000_gen4x8_qdma_2
+_202220_1/xilinx_vck5000_gen4x8_qdma_2_202220_1.xpfm
+INFO: [v++ 60-1578]   This platform contains Xilinx Shell Archive '/opt/xilinx/platforms
+/xilinx_vck5000_gen4x8_qdma_2_202220_1/hw/xilinx_vck5000_gen4x8_qdma_2_202220_1.xsa'
+INFO: [v++ 74-78] Compiler Version string: 2022.2
+INFO: [v++ 60-585] Compiling for hardware emulation target
+INFO: [v++ 60-423]   Target device: xilinx_vck5000_gen4x8_qdma_2_202220_1
+INFO: [v++ 60-242] Creating kernel: 'conv3x3_l2'
+INFO: [v++ 60-1616] Creating a HLS clock using hls.clock option: 300 MHz
+^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A
+===>The following messages were generated while  performing high-level synthesis for ker
+nel: conv3x3_l2 Log file: /home/ailisha_shukla/comp/kernel/_x.v3.hw_emu/conv3x3_l2/conv3
+x3_l2/vitis_hls.log :
+INFO: [v++ 204-61] Pipelining loop 'read_ifm'.
+INFO: [v++ 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 3, loop 'r
+ead_ifm'
+INFO: [v++ 204-61] Pipelining loop 'load_wts'.
+INFO: [v++ 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 3, loop 'l
+oad_wts'
+INFO: [v++ 204-61] Pipelining loop 'load_bias'.
+INFO: [v++ 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 3, loop 'l
+oad_bias'
+INFO: [v++ 204-61] Pipelining loop 'prime_row0'.
+INFO: [v++ 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'p
+rime_row0'
+INFO: [v++ 204-61] Pipelining function 'requantize_relu'.
+INFO: [v++ 200-1470] Pipelining result : Target II = 0, Final II = 1, Depth = 6, functio
+n 'requantize_relu'
+INFO: [v++ 204-61] Pipelining loop 'compute'.
+INFO: [v++ 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 38, loop '
+compute'
+INFO: [v++ 204-61] Pipelining loop 'write_ofm'.
+INFO: [v++ 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 3, loop 'w
+rite_ofm'
+INFO: [v++ 200-790] **** Loop Constraint Status: All loop constraints were satisfied.
+INFO: [v++ 200-789] **** Estimated Fmax: 22.24 MHz
+INFO: [v++ 60-594] Finished kernel compilation
+INFO: [v++ 60-244] Generating system estimate report...
+INFO: [v++ 60-1092] Generated system estimate report: /home/ailisha_shukla/comp/kernel/_
+x.v3.hw_emu/reports/conv3x3_l2/system_estimate_conv3x3_l2.xtxt
+INFO: [v++ 60-586] Created _x.v3.hw_emu/conv3x3_l2.xo
+INFO: [v++ 60-2343] Use the vitis_analyzer tool to visualize and navigate the relevant r
+eports. Run the following command.
+    vitis_analyzer /home/ailisha_shukla/comp/kernel/_x.v3.hw_emu/conv3x3_l2.xo.compile_s
+ummary
+INFO: [v++ 60-791] Total elapsed time: 0h 4m 31s
+INFO: [v++ 60-1653] Closing dispatch client.
+mkdir -p ./build_dir.v3.hw_emu
+v++ -l --kernel_frequency 200 --platform xilinx_vck5000_gen4x8_qdma_2_202220_1 -t hw_emu
+ -s -g --temp_dir ./build_dir.v3.hw_emu -o conv3x3_l2_v3_hw_emu.xsa _x.v3.hw_emu/conv3x3
+_l2.xo | tee ./build_dir.v3.hw_emu/link.log
+Option Map File Used: '/tools/Xilinx/Vitis/2022.2/data/vitis/vpp/optMap.xml'
+
+****** v++ v2022.2 (64-bit)
+  **** SW Build 3671529 on 2022-10-13-17:52:11
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+INFO: [v++ 60-1306] Additional information associated with this v++ link can be found at
+:
+        Reports: /home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/reports/link
+        Log files: /home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/logs/link
+Running Dispatch Server on port: 46797
+INFO: [v++ 60-1548] Creating build summary session with primary output /home/ailisha_shu
+kla/comp/kernel/conv3x3_l2_v3_hw_emu.xsa.link_summary, at Fri Dec 11 03:29:09 2026
+INFO: [v++ 60-1315] Creating rulecheck session with output '/home/ailisha_shukla/comp/ke
+rnel/build_dir.v3.hw_emu/reports/link/v++_link_conv3x3_l2_v3_hw_emu_guidance.html', at F
+ri Dec 11 03:29:09 2026
+INFO: [v++ 60-895]   Target platform: /opt/xilinx/platforms/xilinx_vck5000_gen4x8_qdma_2
+_202220_1/xilinx_vck5000_gen4x8_qdma_2_202220_1.xpfm
+INFO: [v++ 60-1578]   This platform contains Xilinx Shell Archive '/opt/xilinx/platforms
+/xilinx_vck5000_gen4x8_qdma_2_202220_1/hw_emu/hw_emu.xsa'
+INFO: [v++ 74-78] Compiler Version string: 2022.2
+INFO: [v++ 60-629] Linking for hardware emulation target
+INFO: [v++ 60-423]   Target device: xilinx_vck5000_gen4x8_qdma_2_202220_1
+INFO: [v++ 60-1332] Run 'run_link' status: Not started
+INFO: [v++ 60-1443] [03:29:14] Run run_link: Step system_link: Started
+INFO: [v++ 60-1453] Command Line: system_link --xo /home/ailisha_shukla/comp/kernel/_x.v
+3.hw_emu/conv3x3_l2.xo -keep --xpfm /opt/xilinx/platforms/xilinx_vck5000_gen4x8_qdma_2_2
+02220_1/xilinx_vck5000_gen4x8_qdma_2_202220_1.xpfm --target emu --output_dir /home/ailis
+ha_shukla/comp/kernel/build_dir.v3.hw_emu/link/int --temp_dir /home/ailisha_shukla/comp/
+kernel/build_dir.v3.hw_emu/link/sys_link
+INFO: [v++ 60-1454] Run Directory: /home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/
+link/run_link
+INFO: [SYSTEM_LINK 82-70] Extracting xo v3 file /home/ailisha_shukla/comp/kernel/_x.v3.h
+w_emu/conv3x3_l2.xo
+INFO: [SYSTEM_LINK 82-53] Creating IP database /home/ailisha_shukla/comp/kernel/build_di
+r.v3.hw_emu/link/sys_link/_sysl/.cdb/xd_ip_db.xml
+INFO: [SYSTEM_LINK 82-38] [03:29:16] build_xd_ip_db started: /tools/Xilinx/Vitis/2022.2/
+bin/build_xd_ip_db -ip_search 0  -sds-pf /home/ailisha_shukla/comp/kernel/build_dir.v3.h
+w_emu/link/sys_link/hw_emu.hpfm -clkid 0 -ip /home/ailisha_shukla/comp/kernel/build_dir.
+v3.hw_emu/link/sys_link/iprepo/xilinx_com_hls_conv3x3_l2_1_0,conv3x3_l2 -o /home/ailisha
+_shukla/comp/kernel/build_dir.v3.hw_emu/link/sys_link/_sysl/.cdb/xd_ip_db.xml
+INFO: [SYSTEM_LINK 82-37] [03:29:24] build_xd_ip_db finished successfully
+Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 429.152 ; gain = 0.0
+00 ; free physical = 14208 ; free virtual = 31031
+INFO: [SYSTEM_LINK 82-51] Create system connectivity graph
+INFO: [SYSTEM_LINK 82-102] Applying explicit connections to the system connectivity grap
+h: /home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/link/sys_link/cfgraph/cfgen_cfgr
+aph.xml
+INFO: [SYSTEM_LINK 82-38] [03:29:24] cfgen started: /tools/Xilinx/Vitis/2022.2/bin/cfgen
+  -dpa_mem_offload false -dmclkid 0 -r /home/ailisha_shukla/comp/kernel/build_dir.v3.hw_
+emu/link/sys_link/_sysl/.cdb/xd_ip_db.xml -o /home/ailisha_shukla/comp/kernel/build_dir.
+v3.hw_emu/link/sys_link/cfgraph/cfgen_cfgraph.xml
+INFO: [CFGEN 83-0] Kernel Specs:
+INFO: [CFGEN 83-0]   kernel: conv3x3_l2, num: 1  {conv3x3_l2_1}
+INFO: [CFGEN 83-2226] Inferring mapping for argument conv3x3_l2_1.ifm to MC_NOC0
+INFO: [CFGEN 83-2226] Inferring mapping for argument conv3x3_l2_1.wts to MC_NOC0
+INFO: [CFGEN 83-2226] Inferring mapping for argument conv3x3_l2_1.bias to MC_NOC0
+INFO: [CFGEN 83-2226] Inferring mapping for argument conv3x3_l2_1.ofm to MC_NOC0
+INFO: [SYSTEM_LINK 82-37] [03:29:28] cfgen finished successfully
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 429.152 ; gain = 0.0
+00 ; free physical = 14208 ; free virtual = 31031
+INFO: [SYSTEM_LINK 82-52] Create top-level block diagram
+INFO: [SYSTEM_LINK 82-38] [03:29:28] cf2bd started: /tools/Xilinx/Vitis/2022.2/bin/cf2bd
+  --linux --trace_buffer 1024 --input_file /home/ailisha_shukla/comp/kernel/build_dir.v3
+.hw_emu/link/sys_link/cfgraph/cfgen_cfgraph.xml --ip_db /home/ailisha_shukla/comp/kernel
+/build_dir.v3.hw_emu/link/sys_link/_sysl/.cdb/xd_ip_db.xml --cf_name dr --working_dir /h
+ome/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/link/sys_link/_sysl/.xsd --temp_dir /
+home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/link/sys_link --output_dir /home/ail
+isha_shukla/comp/kernel/build_dir.v3.hw_emu/link/int
+INFO: [CF2BD 82-31] Launching cf2xd: cf2xd -linux -trace-buffer 1024 -i /home/ailisha_sh
+ukla/comp/kernel/build_dir.v3.hw_emu/link/sys_link/cfgraph/cfgen_cfgraph.xml -r /home/ai
+lisha_shukla/comp/kernel/build_dir.v3.hw_emu/link/sys_link/_sysl/.cdb/xd_ip_db.xml -o dr
+.xml
+INFO: [CF2BD 82-28] cf2xd finished successfully
+INFO: [CF2BD 82-31] Launching cf_xsd: cf_xsd -disable-address-gen -dn dr -dp /home/ailis
+ha_shukla/comp/kernel/build_dir.v3.hw_emu/link/sys_link/_sysl/.xsd
+INFO: [CF2BD 82-28] cf_xsd finished successfully
+INFO: [SYSTEM_LINK 82-37] [03:29:30] cf2bd finished successfully
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 429.152 ; gain = 0.0
+00 ; free physical = 14203 ; free virtual = 31030
+INFO: [v++ 60-1441] [03:29:30] Run run_link: Step system_link: Completed
+Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 446.574 ; gain = 0.0
+00 ; free physical = 14261 ; free virtual = 31088
+INFO: [v++ 60-1443] [03:29:30] Run run_link: Step cf2sw: Started
+INFO: [v++ 60-1453] Command Line: cf2sw -sdsl /home/ailisha_shukla/comp/kernel/build_dir
+.v3.hw_emu/link/int/sdsl.dat -rtd /home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/l
+ink/int/cf2sw.rtd -nofilter /home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/link/in
+t/cf2sw_full.rtd -xclbin /home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/link/int/x
+clbin_orig.xml -o /home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/link/int/xclbin_o
+rig.1.xml
+INFO: [v++ 60-1454] Run Directory: /home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/
+link/run_link
+INFO: [v++ 60-1441] [03:29:33] Run run_link: Step cf2sw: Completed
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 446.574 ; gain = 0.0
+00 ; free physical = 14262 ; free virtual = 31089
+INFO: [v++ 60-1443] [03:29:33] Run run_link: Step rtd2_system_diagram: Started
+INFO: [v++ 60-1453] Command Line: rtd2SystemDiagram
+INFO: [v++ 60-1454] Run Directory: /home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/
+link/run_link
+INFO: [v++ 60-1441] [03:29:33] Run run_link: Step rtd2_system_diagram: Completed
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.24 . Memory (MB): peak = 446.574 ; gain =
+0.000 ; free physical = 14250 ; free virtual = 31077
+INFO: [v++ 60-1443] [03:29:33] Run run_link: Step vpl: Started
+INFO: [v++ 60-1453] Command Line: vpl -t hw_emu -f xilinx_vck5000_gen4x8_qdma_2_202220_1
+ -s -g --kernel_frequency 200 --remote_ip_cache /home/ailisha_shukla/comp/kernel/.ipcach
+e --output_dir /home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/link/int --log_dir /
+home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/logs/link --report_dir /home/ailisha
+_shukla/comp/kernel/build_dir.v3.hw_emu/reports/link --config /home/ailisha_shukla/comp/
+kernel/build_dir.v3.hw_emu/link/int/vplConfig.ini -k /home/ailisha_shukla/comp/kernel/bu
+ild_dir.v3.hw_emu/link/int/kernel_info.dat --webtalk_flag Vitis --temp_dir /home/ailisha
+_shukla/comp/kernel/build_dir.v3.hw_emu/link --emulation_mode debug_waveform --no-info -
+-iprepo /home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/link/int/xo/ip_repo/xilinx_
+com_hls_conv3x3_l2_1_0 --messageDb /home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/
+link/run_link/vpl.pb /home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/link/int/dr.bd
+.tcl
+INFO: [v++ 60-1454] Run Directory: /home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/
+link/run_link
+
+****** vpl v2022.2 (64-bit)
+  **** SW Build 3671529 on 2022-10-13-17:52:11
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+INFO: [VPL 60-839] Read in kernel information from file '/home/ailisha_shukla/comp/kerne
+l/build_dir.v3.hw_emu/link/int/kernel_info.dat'.
+INFO: [VPL 74-78] Compiler Version string: 2022.2
+INFO: [VPL 60-423]   Target device: xilinx_vck5000_gen4x8_qdma_2_202220_1
+INFO: [VPL 60-1032] Extracting hardware platform to /home/ailisha_shukla/comp/kernel/bui
+ld_dir.v3.hw_emu/link/vivado/vpl/.local/hw_platform
+[03:29:49] Run vpl: Step create_project: Started
+Creating Vivado project.
+[03:30:14] Run vpl: Step create_project: Completed
+[03:30:14] Run vpl: Step create_bd: Started
+[03:30:49] Run vpl: Step create_bd: Completed
+[03:30:49] Run vpl: Step update_bd: Started
+[03:30:50] Run vpl: Step update_bd: Completed
+[03:30:50] Run vpl: Step generate_target: Started
+[03:32:06] Run vpl: Step generate_target: RUNNING...
+[03:33:22] Run vpl: Step generate_target: RUNNING...
+[03:34:37] Run vpl: Step generate_target: RUNNING...
+[03:35:52] Run vpl: Step generate_target: RUNNING...
+[03:37:07] Run vpl: Step generate_target: RUNNING...
+[03:37:43] Run vpl: Step generate_target: Completed
+[03:37:43] Run vpl: Step config_hw_emu.gen_scripts: Started
+[03:38:59] Run vpl: Step config_hw_emu.gen_scripts: RUNNING...
+[03:40:14] Run vpl: Step config_hw_emu.gen_scripts: RUNNING...
+[03:40:17] Run vpl: Step config_hw_emu.gen_scripts: Completed
+[03:40:17] Run vpl: Step config_hw_emu.compile: Started
+[03:41:33] Run vpl: Step config_hw_emu.compile: RUNNING...
+^[[B^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B
+^[[B^[[B^[[B^[[B[03:42:48] Run vpl: Step config_hw_emu.compile: RUNNING...
+[03:42:59] Run vpl: Step config_hw_emu.compile: Completed
+[03:42:59] Run vpl: Step config_hw_emu.elaborate: Started
+[03:44:15] Run vpl: Step config_hw_emu.elaborate: RUNNING...
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0
+_ConfigNoc_0 is locked. The IP is locked for the following reason - * The IP Data in the
+ repository is incompatible with the current instance (despite having identical Version
+and Revision). You will need to upgrade the IP before viewing the customization and gene
+rating outputs.
+ * IP 'VitisRegion_inst_0_ConfigNoc_0' contains one or more locked subcores.* Please upg
+rade the IP.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0
+_DDRNoc_0 is locked. The IP is locked for the following reason - * The IP Data in the re
+pository is incompatible with the current instance (despite having identical Version and
+ Revision). You will need to upgrade the IP before viewing the customization and generat
+ing outputs.
+ * IP 'VitisRegion_inst_0_DDRNoc_0' contains one or more locked subcores.* Please upgrad
+e the IP.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0
+_ai_engine_0_0 is locked. The IP is locked for the following reason - * IP definition 'A
+I Engine (2.0)' for IP 'VitisRegion_inst_0_ai_engine_0_0' (customized with software rele
+ase 2022.1) has a different revision in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0
+_axi_bram_ctrl_0_0 is locked. The IP is locked for the following reason - * IP definitio
+n 'AXI BRAM Controller (4.1)' for IP 'VitisRegion_inst_0_axi_bram_ctrl_0_0' (customized
+with software release 2022.1) has a different revision in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0
+_clk_wizard_0_0 is locked. The IP is locked for the following reason - * IP definition '
+Clocking Wizard (1.0)' for IP 'VitisRegion_inst_0_clk_wizard_0_0' (customized with softw
+are release 2022.1) has a different revision in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0
+_emb_mem_gen_0_0 is locked. The IP is locked for the following reason - * The IP Data in
+ the repository is incompatible with the current instance (despite having identical Vers
+ion and Revision). You will need to upgrade the IP before viewing the customization and
+generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0
+_icn_ctrl_1_0 is locked. The IP is locked for the following reason - * IP definition 'AX
+I SmartConnect (1.0)' for IP 'VitisRegion_inst_0_icn_ctrl_1_0' (customized with software
+ release 2022.1) has a different revision in the IP Catalog.
+ * IP 'VitisRegion_inst_0_icn_ctrl_1_0' contains one or more locked subcores.* Target IP
+ definition 'AXI SmartConnect (1.0)' requires a revision change. Please review the chang
+e log before upgrading the IP.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0
+_icn_ctrl_2_0 is locked. The IP is locked for the following reason - * IP definition 'AX
+I SmartConnect (1.0)' for IP 'VitisRegion_inst_0_icn_ctrl_2_0' (customized with software
+ release 2022.1) has a different revision in the IP Catalog.
+ * IP 'VitisRegion_inst_0_icn_ctrl_2_0' contains one or more locked subcores.* Target IP
+ definition 'AXI SmartConnect (1.0)' requires a revision change. Please review the chang
+e log before upgrading the IP.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0
+_icn_ctrl_3_0 is locked. The IP is locked for the following reason - * IP definition 'AX
+I SmartConnect (1.0)' for IP 'VitisRegion_inst_0_icn_ctrl_3_0' (customized with software
+ release 2022.1) has a different revision in the IP Catalog.
+ * IP 'VitisRegion_inst_0_icn_ctrl_3_0' contains one or more locked subcores.* Target IP
+ definition 'AXI SmartConnect (1.0)' requires a revision change. Please review the chang
+e log before upgrading the IP.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0
+_icn_ctrl_4_0 is locked. The IP is locked for the following reason - * IP definition 'AX
+I SmartConnect (1.0)' for IP 'VitisRegion_inst_0_icn_ctrl_4_0' (customized with software
+ release 2022.1) has a different revision in the IP Catalog.
+ * IP 'VitisRegion_inst_0_icn_ctrl_4_0' contains one or more locked subcores.* Target IP
+ definition 'AXI SmartConnect (1.0)' requires a revision change. Please review the chang
+e log before upgrading the IP.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0
+_icn_ctrl_5_0 is locked. The IP is locked for the following reason - * IP definition 'AX
+I SmartConnect (1.0)' for IP 'VitisRegion_inst_0_icn_ctrl_5_0' (customized with software
+ release 2022.1) has a different revision in the IP Catalog.
+ * IP 'VitisRegion_inst_0_icn_ctrl_5_0' contains one or more locked subcores.* Target IP
+ definition 'AXI SmartConnect (1.0)' requires a revision change. Please review the chang
+e log before upgrading the IP.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0
+_noc_c2h_0 is locked. The IP is locked for the following reason - * The IP Data in the r
+epository is incompatible with the current instance (despite having identical Version an
+d Revision). You will need to upgrade the IP before viewing the customization and genera
+ting outputs.
+ * IP 'VitisRegion_inst_0_noc_c2h_0' contains one or more locked subcores.* Please upgra
+de the IP.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0
+_to_delete_kernel_ctrl_0_0 is locked. The IP is locked for the following reason - * IP d
+efinition 'AXI GPIO (2.0)' for IP 'VitisRegion_inst_0_to_delete_kernel_ctrl_0_0' (custom
+ized with software release 2022.1) has a different revision in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0
+_to_delete_kernel_ctrl_1_0 is locked. The IP is locked for the following reason - * IP d
+efinition 'AXI GPIO (2.0)' for IP 'VitisRegion_inst_0_to_delete_kernel_ctrl_1_0' (custom
+ized with software release 2022.1) has a different revision in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0
+_to_delete_kernel_ctrl_2_0 is locked. The IP is locked for the following reason - * IP d
+efinition 'AXI GPIO (2.0)' for IP 'VitisRegion_inst_0_to_delete_kernel_ctrl_2_0' (custom
+ized with software release 2022.1) has a different revision in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP VitisRegion_inst_0
+_to_delete_kernel_ctrl_3_0 is locked. The IP is locked for the following reason - * IP d
+efinition 'AXI GPIO (2.0)' for IP 'VitisRegion_inst_0_to_delete_kernel_ctrl_3_0' (custom
+ized with software release 2022.1) has a different revision in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP design_1_CIPS_0_0
+is locked. The IP is locked for the following reason - * IP definition 'Control, Interfa
+ces & Processing System (3.2)' for IP 'design_1_CIPS_0_0' (customized with software rele
+ase 2022.1) has a newer minor version in the IP Catalog.
+ * IP definition 'Control, Interfaces & Processing System (3.2)' for IP 'design_1_CIPS_0
+_0' (customized with software release 2022.1) has a different revision in the IP Catalog
+.* Target IP definition 'Control, Interfaces & Processing System (3.3)' requires a minor
+ version change. Please review the change log before upgrading the IP.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP design_1_cips_noc_
+0 is locked. The IP is locked for the following reason - * The IP Data in the repository
+ is incompatible with the current instance (despite having identical Version and Revisio
+n). You will need to upgrade the IP before viewing the customization and generating outp
+uts.
+ * IP 'design_1_cips_noc_0' contains one or more locked subcores.* Please upgrade the IP
+.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP design_1_dfx_decou
+pler_0 is locked. The IP is locked for the following reason - * IP definition 'DFX Decou
+pler (1.0)' for IP 'design_1_dfx_decoupler_0' (customized with software release 2022.1)
+has a different revision in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP design_1_icn_ctrl_
+0_0 is locked. The IP is locked for the following reason - * IP definition 'AXI SmartCon
+nect (1.0)' for IP 'design_1_icn_ctrl_0_0' (customized with software release 2022.1) has
+ a different revision in the IP Catalog.
+ * IP 'design_1_icn_ctrl_0_0' contains one or more locked subcores.* Target IP definitio
+n 'AXI SmartConnect (1.0)' requires a revision change. Please review the change log befo
+re upgrading the IP.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP design_1_noc_ddr_0
+ is locked. The IP is locked for the following reason - * The IP Data in the repository
+is incompatible with the current instance (despite having identical Version and Revision
+). You will need to upgrade the IP before viewing the customization and generating outpu
+ts.
+ * IP 'design_1_noc_ddr_0' contains one or more locked subcores.* Please upgrade the IP.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_0920_M00_INI_st
+ub_nmu_0 is locked. The IP is locked for the following reason - * The IP Data in the rep
+ository is incompatible with the current instance (despite having identical Version and
+Revision). You will need to upgrade the IP before viewing the customization and generati
+ng outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_0920_no_black_b
+ox_0 is locked. The IP is locked for the following reason - * The IP Data in the reposit
+ory is incompatible with the current instance (despite having identical Version and Revi
+sion). You will need to upgrade the IP before viewing the customization and generating o
+utputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_0920_stub_clock
+_0 is locked. The IP is locked for the following reason - * The IP Data in the repositor
+y is incompatible with the current instance (despite having identical Version and Revisi
+on). You will need to upgrade the IP before viewing the customization and generating out
+puts.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_2f4f_MC0_ddrc_0
+ is locked. The IP is locked for the following reason - * The IP Data in the repository
+is incompatible with the current instance (despite having identical Version and Revision
+). You will need to upgrade the IP before viewing the customization and generating outpu
+ts.
+ * IP 'bd_2f4f_MC0_ddrc_0' contains one or more locked subcores.* Please repackage the p
+arent IP 'bd_2f4f'.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_2f4f_MC1_ddrc_0
+ is locked. The IP is locked for the following reason - * The IP Data in the repository
+is incompatible with the current instance (despite having identical Version and Revision
+). You will need to upgrade the IP before viewing the customization and generating outpu
+ts.
+ * IP 'bd_2f4f_MC1_ddrc_0' contains one or more locked subcores.* Please repackage the p
+arent IP 'bd_2f4f'.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_2f4f_MC2_ddrc_0
+ is locked. The IP is locked for the following reason - * The IP Data in the repository
+is incompatible with the current instance (despite having identical Version and Revision
+). You will need to upgrade the IP before viewing the customization and generating outpu
+ts.
+ * IP 'bd_2f4f_MC2_ddrc_0' contains one or more locked subcores.* Please repackage the p
+arent IP 'bd_2f4f'.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_2f4f_MC3_ddrc_0
+ is locked. The IP is locked for the following reason - * The IP Data in the repository
+is incompatible with the current instance (despite having identical Version and Revision
+). You will need to upgrade the IP before viewing the customization and generating outpu
+ts.
+ * IP 'bd_2f4f_MC3_ddrc_0' contains one or more locked subcores.* Please repackage the p
+arent IP 'bd_2f4f'.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_3ac8_S00_AXI_nm
+u_0 is locked. The IP is locked for the following reason - * The IP Data in the reposito
+ry is incompatible with the current instance (despite having identical Version and Revis
+ion). You will need to upgrade the IP before viewing the customization and generating ou
+tputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_3ac8_S01_AXI_nm
+u_0 is locked. The IP is locked for the following reason - * The IP Data in the reposito
+ry is incompatible with the current instance (despite having identical Version and Revis
+ion). You will need to upgrade the IP before viewing the customization and generating ou
+tputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_3ac8_S02_AXI_nm
+u_0 is locked. The IP is locked for the following reason - * The IP Data in the reposito
+ry is incompatible with the current instance (despite having identical Version and Revis
+ion). You will need to upgrade the IP before viewing the customization and generating ou
+tputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_3ac8_S03_AXI_nm
+u_0 is locked. The IP is locked for the following reason - * The IP Data in the reposito
+ry is incompatible with the current instance (despite having identical Version and Revis
+ion). You will need to upgrade the IP before viewing the customization and generating ou
+tputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_3ac8_const_0_0
+is locked. The IP is locked for the following reason - * The IP Data in the repository i
+s incompatible with the current instance (despite having identical Version and Revision)
+. You will need to upgrade the IP before viewing the customization and generating output
+s.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_3e08_one_0 is l
+ocked. The IP is locked for the following reason - * The IP Data in the repository is in
+compatible with the current instance (despite having identical Version and Revision). Yo
+u will need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_3e08_s00mmu_0 i
+s locked. The IP is locked for the following reason - * IP definition 'SC MMU (1.0)' for
+ IP 'bd_3e08_s00mmu_0' (customized with software release 2022.1) has a different revisio
+n in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_3e08_s00sic_0 i
+s locked. The IP is locked for the following reason - * IP definition 'SC SI_CONVERTER (
+1.0)' for IP 'bd_3e08_s00sic_0' (customized with software release 2022.1) has a differen
+t revision in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_3ef8_one_0 is l
+ocked. The IP is locked for the following reason - * The IP Data in the repository is in
+compatible with the current instance (despite having identical Version and Revision). Yo
+u will need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_3ef8_s00mmu_0 i
+s locked. The IP is locked for the following reason - * IP definition 'SC MMU (1.0)' for
+ IP 'bd_3ef8_s00mmu_0' (customized with software release 2022.1) has a different revisio
+n in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_3ef8_s00sic_0 i
+s locked. The IP is locked for the following reason - * IP definition 'SC SI_CONVERTER (
+1.0)' for IP 'bd_3ef8_s00sic_0' (customized with software release 2022.1) has a differen
+t revision in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_3f18_one_0 is l
+ocked. The IP is locked for the following reason - * The IP Data in the repository is in
+compatible with the current instance (despite having identical Version and Revision). Yo
+u will need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_3f18_s00mmu_0 i
+s locked. The IP is locked for the following reason - * IP definition 'SC MMU (1.0)' for
+ IP 'bd_3f18_s00mmu_0' (customized with software release 2022.1) has a different revisio
+n in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_3f18_s00sic_0 i
+s locked. The IP is locked for the following reason - * IP definition 'SC SI_CONVERTER (
+1.0)' for IP 'bd_3f18_s00sic_0' (customized with software release 2022.1) has a differen
+t revision in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_5a06_one_0 is l
+ocked. The IP is locked for the following reason - * The IP Data in the repository is in
+compatible with the current instance (despite having identical Version and Revision). Yo
+u will need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_5a06_s00mmu_0 i
+s locked. The IP is locked for the following reason - * IP definition 'SC MMU (1.0)' for
+ IP 'bd_5a06_s00mmu_0' (customized with software release 2022.1) has a different revisio
+n in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_5a06_s00sic_0 i
+s locked. The IP is locked for the following reason - * IP definition 'SC SI_CONVERTER (
+1.0)' for IP 'bd_5a06_s00sic_0' (customized with software release 2022.1) has a differen
+t revision in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_73bb_M00_AXI_ns
+u_0 is locked. The IP is locked for the following reason - * The IP Data in the reposito
+ry is incompatible with the current instance (despite having identical Version and Revis
+ion). You will need to upgrade the IP before viewing the customization and generating ou
+tputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_7b0f_M00_AXI_ns
+u_0 is locked. The IP is locked for the following reason - * The IP Data in the reposito
+ry is incompatible with the current instance (despite having identical Version and Revis
+ion). You will need to upgrade the IP before viewing the customization and generating ou
+tputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_7b0f_M01_AXI_ns
+u_0 is locked. The IP is locked for the following reason - * The IP Data in the reposito
+ry is incompatible with the current instance (despite having identical Version and Revis
+ion). You will need to upgrade the IP before viewing the customization and generating ou
+tputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_7b0f_S00_AXI_nm
+u_0 is locked. The IP is locked for the following reason - * The IP Data in the reposito
+ry is incompatible with the current instance (despite having identical Version and Revis
+ion). You will need to upgrade the IP before viewing the customization and generating ou
+tputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_7b0f_S01_AXI_nm
+u_0 is locked. The IP is locked for the following reason - * The IP Data in the reposito
+ry is incompatible with the current instance (despite having identical Version and Revis
+ion). You will need to upgrade the IP before viewing the customization and generating ou
+tputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_7b0f_S02_AXI_nm
+u_0 is locked. The IP is locked for the following reason - * The IP Data in the reposito
+ry is incompatible with the current instance (despite having identical Version and Revis
+ion). You will need to upgrade the IP before viewing the customization and generating ou
+tputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_7b0f_S03_AXI_nm
+u_0 is locked. The IP is locked for the following reason - * The IP Data in the reposito
+ry is incompatible with the current instance (despite having identical Version and Revis
+ion). You will need to upgrade the IP before viewing the customization and generating ou
+tputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_7b0f_S04_AXI_nm
+u_0 is locked. The IP is locked for the following reason - * The IP Data in the reposito
+ry is incompatible with the current instance (despite having identical Version and Revis
+ion). You will need to upgrade the IP before viewing the customization and generating ou
+tputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_7b0f_S05_AXI_nm
+u_0 is locked. The IP is locked for the following reason - * The IP Data in the reposito
+ry is incompatible with the current instance (despite having identical Version and Revis
+ion). You will need to upgrade the IP before viewing the customization and generating ou
+tputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_7b0f_S06_AXI_nm
+u_0 is locked. The IP is locked for the following reason - * The IP Data in the reposito
+ry is incompatible with the current instance (despite having identical Version and Revis
+ion). You will need to upgrade the IP before viewing the customization and generating ou
+tputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_7b0f_S07_AXI_rp
+u_0 is locked. The IP is locked for the following reason - * The IP Data in the reposito
+ry is incompatible with the current instance (despite having identical Version and Revis
+ion). You will need to upgrade the IP before viewing the customization and generating ou
+tputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_7b0f_const_0_0
+is locked. The IP is locked for the following reason - * The IP Data in the repository i
+s incompatible with the current instance (despite having identical Version and Revision)
+. You will need to upgrade the IP before viewing the customization and generating output
+s.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_c6da_cpm_0_0 is
+ locked. The IP is locked for the following reason - * IP definition 'Versal ACAP CPM4 (
+1.0)' for IP 'bd_c6da_cpm_0_0' (customized with software release 2022.1) has a different
+ revision in the IP Catalog.
+ * IP 'bd_c6da_cpm_0_0' contains one or more locked subcores.* Please repackage the pare
+nt IP 'bd_c6da'.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_c6da_pspmc_0_0
+is locked. The IP is locked for the following reason - * IP 'bd_c6da_pspmc_0_0' contains
+ one or more locked subcores.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_fea9_one_0 is l
+ocked. The IP is locked for the following reason - * The IP Data in the repository is in
+compatible with the current instance (despite having identical Version and Revision). Yo
+u will need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_fea9_s00mmu_0 i
+s locked. The IP is locked for the following reason - * IP definition 'SC MMU (1.0)' for
+ IP 'bd_fea9_s00mmu_0' (customized with software release 2022.1) has a different revisio
+n in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_fea9_s00sic_0 i
+s locked. The IP is locked for the following reason - * IP definition 'SC SI_CONVERTER (
+1.0)' for IP 'bd_fea9_s00sic_0' (customized with software release 2022.1) has a differen
+t revision in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_ff49_one_0 is l
+ocked. The IP is locked for the following reason - * The IP Data in the repository is in
+compatible with the current instance (despite having identical Version and Revision). Yo
+u will need to upgrade the IP before viewing the customization and generating outputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_ff49_s00mmu_0 i
+s locked. The IP is locked for the following reason - * IP definition 'SC MMU (1.0)' for
+ IP 'bd_ff49_s00mmu_0' (customized with software release 2022.1) has a different revisio
+n in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_ff49_s00sic_0 i
+s locked. The IP is locked for the following reason - * IP definition 'SC SI_CONVERTER (
+1.0)' for IP 'bd_ff49_s00sic_0' (customized with software release 2022.1) has a differen
+t revision in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_2f4f_MC0_ddrc_0
+_phy is locked. The IP is locked for the following reason - * The IP Data in the reposit
+ory is incompatible with the current instance (despite having identical Version and Revi
+sion). You will need to upgrade the IP before viewing the customization and generating o
+utputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_2f4f_MC1_ddrc_0
+_phy is locked. The IP is locked for the following reason - * The IP Data in the reposit
+ory is incompatible with the current instance (despite having identical Version and Revi
+sion). You will need to upgrade the IP before viewing the customization and generating o
+utputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_2f4f_MC2_ddrc_0
+_phy is locked. The IP is locked for the following reason - * The IP Data in the reposit
+ory is incompatible with the current instance (despite having identical Version and Revi
+sion). You will need to upgrade the IP before viewing the customization and generating o
+utputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_2f4f_MC3_ddrc_0
+_phy is locked. The IP is locked for the following reason - * The IP Data in the reposit
+ory is incompatible with the current instance (despite having identical Version and Revi
+sion). You will need to upgrade the IP before viewing the customization and generating o
+utputs.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_c6da_cpm_0_0_gt
+_quad_0 is locked. The IP is locked for the following reason - * IP definition 'Versal A
+CAPs Transceivers Wizard (1.1)' for IP 'bd_c6da_cpm_0_0_gt_quad_0' (customized with soft
+ware release 2022.1) has a different revision in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP bd_c6da_cpm_0_0_gt
+_quad_1 is locked. The IP is locked for the following reason - * IP definition 'Versal A
+CAPs Transceivers Wizard (1.1)' for IP 'bd_c6da_cpm_0_0_gt_quad_1' (customized with soft
+ware release 2022.1) has a different revision in the IP Catalog.
+.
+WARNING: [IP-LOCK-01] In your vivado project:prj for design:dr the IP versal_cips_ps_vip
+_0 is locked. The IP is locked for the following reason - * IP definition 'Everest VIP (
+1.0)' for IP 'versal_cips_ps_vip_0' (customized with software release 2022.1) has a diff
+erent revision in the IP Catalog.
+.
+Check VPL, containing 2 checks, has run: 0 errors, 72 warning violations
+[03:44:42] Run vpl: Step config_hw_emu.elaborate: Completed
+[03:44:42] Run vpl: FINISHED. Run Status: config_hw_emu.elaborate Complete!
+INFO: [v++ 60-1441] [03:44:43] Run run_link: Step vpl: Completed
+Time (s): cpu = 00:00:09 ; elapsed = 00:15:10 . Memory (MB): peak = 446.574 ; gain = 0.0
+00 ; free physical = 5521 ; free virtual = 23678
+INFO: [v++ 60-1443] [03:44:43] Run run_link: Step rtdgen: Started
+INFO: [v++ 60-1453] Command Line: rtdgen
+INFO: [v++ 60-1454] Run Directory: /home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/
+link/run_link
+INFO: [v++ 60-991] clock name 'clk_wizard_0/clk_out1' (clock ID '0') is being mapped to
+clock name 'DATA_CLK' in the xclbin
+INFO: [v++ 60-1230] The compiler selected the following frequencies for the runtime cont
+rollable kernel clock(s) and scalable system clock(s): Kernel (DATA) clock: clk_wizard_0
+/clk_out1 = 200, Kernel (KERNEL) clock: clk_wizard_0/clk_out1 = 200
+INFO: [v++ 60-1453] Command Line: cf2sw -a /home/ailisha_shukla/comp/kernel/build_dir.v3
+.hw_emu/link/int/address_map.xml -sdsl /home/ailisha_shukla/comp/kernel/build_dir.v3.hw_
+emu/link/int/sdsl.dat -xclbin /home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/link/
+int/xclbin_orig.xml -rtd /home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/link/int/c
+onv3x3_l2_v3_hw_emu.rtd -o /home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/link/int
+/conv3x3_l2_v3_hw_emu.xml
+INFO: [v++ 60-1652] Cf2sw returned exit code: 0
+WARNING: [v++ 60-1455] Debuggable symbols are not generated successfully, clean up /home
+/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/link/int/consolidated.cf
+INFO: [v++ 60-1441] [03:44:48] Run run_link: Step rtdgen: Completed
+Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 446.574 ; gain = 0.0
+00 ; free physical = 9694 ; free virtual = 27891
+INFO: [v++ 60-1443] [03:44:48] Run run_link: Step xclbinutil: Started
+INFO: [v++ 60-1453] Command Line: xclbinutil --add-section PDI:RAW:/home/ailisha_shukla/
+comp/kernel/build_dir.v3.hw_emu/link/run_link/../int/vpl_gen_fixed_presynth.pdi --add-se
+ction DEBUG_IP_LAYOUT:JSON:/home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/link/int
+/debug_ip_layout.rtd --add-section BITSTREAM:RAW:/home/ailisha_shukla/comp/kernel/build_
+dir.v3.hw_emu/link/int/behav.xse --force --target hw_emu --key-value SYS:dfx_enable:fals
+e --add-section :JSON:/home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/link/int/conv
+3x3_l2_v3_hw_emu.rtd --add-section CLOCK_FREQ_TOPOLOGY:JSON:/home/ailisha_shukla/comp/ke
+rnel/build_dir.v3.hw_emu/link/int/conv3x3_l2_v3_hw_emu_xml.rtd --add-section BUILD_METAD
+ATA:JSON:/home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/link/int/conv3x3_l2_v3_hw_
+emu_build.rtd --add-section EMBEDDED_METADATA:RAW:/home/ailisha_shukla/comp/kernel/build
+_dir.v3.hw_emu/link/int/conv3x3_l2_v3_hw_emu.xml --add-section SYSTEM_METADATA:RAW:/home
+/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/link/int/systemDiagramModelSlrBaseAddres
+s.json --key-value SYS:PlatformVBNV:xilinx.com_xd_vck5000_1_0 --output /home/ailisha_shu
+kla/comp/kernel/build_dir.v3.hw_emu/link/int/conv3x3_l2_v3_hw_emu.xclbin
+INFO: [v++ 60-1454] Run Directory: /home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/
+link/run_link
+XRT Build Version: 2.14.384 (2022.2)
+       Build Date: 2022-12-09 00:55:08
+          Hash ID: 090bb050d570d2b668477c3bd0f979dc3a34b9db
+Creating a default 'in-memory' xclbin image.
+
+Section: 'PDI'(18) was successfully added.
+Size   : 419632 bytes
+Format : RAW
+File   : '/home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/link/run_link/../int/vpl_
+gen_fixed_presynth.pdi'
+
+Section: 'DEBUG_IP_LAYOUT'(9) was successfully added.
+Size   : 584 bytes
+Format : JSON
+File   : '/home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/link/int/debug_ip_layout.
+rtd'
+
+Section: 'BITSTREAM'(0) was successfully added.
+Size   : 40799425 bytes
+Format : RAW
+File   : '/home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/link/int/behav.xse'
+
+Section: 'MEM_TOPOLOGY'(6) was successfully added.
+Format : JSON
+File   : 'mem_topology'
+
+Section: 'IP_LAYOUT'(8) was successfully added.
+Format : JSON
+File   : 'ip_layout'
+
+Section: 'CONNECTIVITY'(7) was successfully added.
+Format : JSON
+File   : 'connectivity'
+
+Section: 'CLOCK_FREQ_TOPOLOGY'(11) was successfully added.
+Size   : 274 bytes
+Format : JSON
+File   : '/home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/link/int/conv3x3_l2_v3_hw
+_emu_xml.rtd'
+
+Section: 'BUILD_METADATA'(14) was successfully added.
+Size   : 3019 bytes
+Format : JSON
+File   : '/home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/link/int/conv3x3_l2_v3_hw
+_emu_build.rtd'
+
+Section: 'EMBEDDED_METADATA'(2) was successfully added.
+Size   : 28962 bytes
+Format : RAW
+File   : '/home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/link/int/conv3x3_l2_v3_hw
+_emu.xml'
+
+Section: 'SYSTEM_METADATA'(22) was successfully added.
+Size   : 17851 bytes
+Format : RAW
+File   : '/home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/link/int/systemDiagramMod
+elSlrBaseAddress.json'
+Successfully wrote (41279855 bytes) to the output file: /home/ailisha_shukla/comp/kernel
+/build_dir.v3.hw_emu/link/int/conv3x3_l2_v3_hw_emu.xclbin
+Leaving xclbinutil.
+INFO: [v++ 60-1441] [03:44:48] Run run_link: Step xclbinutil: Completed
+Time (s): cpu = 00:00:00.09 ; elapsed = 00:00:00.18 . Memory (MB): peak = 446.574 ; gain
+ = 0.000 ; free physical = 9651 ; free virtual = 27888
+INFO: [v++ 60-1443] [03:44:48] Run run_link: Step xclbinutilinfo: Started
+INFO: [v++ 60-1453] Command Line: xclbinutil --quiet --force --info /home/ailisha_shukla
+/comp/kernel/build_dir.v3.hw_emu/link/int/conv3x3_l2_v3_hw_emu.xclbin.info --input /home
+/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/link/int/conv3x3_l2_v3_hw_emu.xclbin
+INFO: [v++ 60-1454] Run Directory: /home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/
+link/run_link
+INFO: [v++ 60-1441] [03:44:49] Run run_link: Step xclbinutilinfo: Completed
+Time (s): cpu = 00:00:00.33 ; elapsed = 00:00:00.38 . Memory (MB): peak = 446.574 ; gain
+ = 0.000 ; free physical = 9651 ; free virtual = 27887
+INFO: [v++ 60-1443] [03:44:49] Run run_link: Step generate_sc_driver: Started
+INFO: [v++ 60-1453] Command Line:
+INFO: [v++ 60-1454] Run Directory: /home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/
+link/run_link
+INFO: [v++ 60-1441] [03:44:49] Run run_link: Step generate_sc_driver: Completed
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 446.574 ; gain = 0.0
+00 ; free physical = 9651 ; free virtual = 27887
+Check POST-VPL, containing 1 checks, has run: 0 errors
+INFO: [v++ 60-244] Generating system estimate report...
+INFO: [v++ 60-1092] Generated system estimate report: /home/ailisha_shukla/comp/kernel/b
+uild_dir.v3.hw_emu/reports/link/system_estimate_conv3x3_l2_v3_hw_emu.xtxt
+INFO: [v++ 82-3844] Successfully added runtime data to ./conv3x3_l2_v3_hw_emu.xsa
+INFO: [v++ 60-586] Created conv3x3_l2_v3_hw_emu.xsa
+INFO: [v++ 60-1307] Run completed. Additional information can be found in:
+        Guidance: /home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/reports/link/v++_
+link_conv3x3_l2_v3_hw_emu_guidance.html
+        Steps Log File: /home/ailisha_shukla/comp/kernel/build_dir.v3.hw_emu/logs/link/l
+ink.steps.log
+
+INFO: [v++ 60-2343] Use the vitis_analyzer tool to visualize and navigate the relevant r
+eports. Run the following command.
+    vitis_analyzer /home/ailisha_shukla/comp/kernel/conv3x3_l2_v3_hw_emu.xsa.link_summar
+y
+INFO: [v++ 60-791] Total elapsed time: 0h 15m 54s
+INFO: [v++ 60-1653] Closing dispatch client.
+v++ -p -t hw_emu -f xilinx_vck5000_gen4x8_qdma_2_202220_1 conv3x3_l2_v3_hw_emu.xsa -o co
+nv3x3_l2_v3_hw_emu.xclbin --package.boot_mode=ospi
+Option Map File Used: '/tools/Xilinx/Vitis/2022.2/data/vitis/vpp/optMap.xml'
+
+****** v++ v2022.2 (64-bit)
+  **** SW Build 3671529 on 2022-10-13-17:52:11
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+INFO: [v++ 60-1306] Additional information associated with this v++ package can be found
+ at:
+        Reports: /home/ailisha_shukla/comp/kernel/_x/reports/package
+        Log files: /home/ailisha_shukla/comp/kernel/_x/logs/package
+Running Dispatch Server on port: 45667
+INFO: [v++ 60-1548] Creating build summary session with primary output /home/ailisha_shu
+kla/comp/kernel/conv3x3_l2_v3_hw_emu.xclbin.package_summary, at Fri Dec 11 03:45:05 2026
+INFO: [v++ 60-1315] Creating rulecheck session with output '/home/ailisha_shukla/comp/ke
+rnel/_x/reports/package/v++_package_conv3x3_l2_v3_hw_emu_guidance.html', at Fri Dec 11 0
+3:45:05 2026
+INFO: [v++ 60-895]   Target platform: /opt/xilinx/platforms/xilinx_vck5000_gen4x8_qdma_2
+_202220_1/xilinx_vck5000_gen4x8_qdma_2_202220_1.xpfm
+INFO: [v++ 60-1578]   This platform contains Xilinx Shell Archive '/opt/xilinx/platforms
+/xilinx_vck5000_gen4x8_qdma_2_202220_1/hw/xilinx_vck5000_gen4x8_qdma_2_202220_1.xsa'
+INFO: [v++ 74-78] Compiler Version string: 2022.2
+INFO: [v++ 60-2256] Packaging for hardware emulation
+INFO: [v++ 82-3881] device architecture set to versal
+INFO: [v++ 82-1012] deleting existing /home/ailisha_shukla/comp/kernel/boot_image.bif
+INFO: [v++ 82-1022] generating /home/ailisha_shukla/comp/kernel/boot_image.bif
+INFO: [v++ 82-3884] generating pdi for arch versal with bif /home/ailisha_shukla/comp/ke
+rnel/boot_image.bif
+
+
+****** Xilinx Bootgen v2022.2.0
+  **** Build date : Oct 13 2022-12:22:43
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+[WARNING]: No partition images given
+
+[INFO]   : Bootimage generated successfully
+
+INFO: [v++ 82-1023] generating boot files
+
+
+****** Xilinx Bootgen v2022.2.0
+  **** Build date : Oct 13 2022-12:22:43
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+INFO: [v++ 82-6533] Set the flow to generate the DTB from the QEMU Component.
+INFO: [v++ 82-3582] QEMU and NOC addressing from XSA database
+INFO: [v++ 82-3564] Deleting existing file: /home/ailisha_shukla/comp/kernel/_x/package/
+qemu_dts_files/ddr_memspec.dtsi
+INFO: [v++ 82-3571] Creating noc_memory_config file
+INFO: [v++ 82-3579] Launched the XSCT to generate qemu addressing.
+ERROR: xlsclients is not available on the system, please make sure xlsclients is availab
+le on the system.
+ERROR: [v++ 82-3578] Failed to execute the qemu_addressing tcl script
+INFO: [v++ 82-3574] Executing ddr_memspec.dtsi to generate PS and PMC DTB files
+1+0 records in
+1+0 records out
+536870912 bytes (537 MB, 512 MiB) copied, 4.31572 s, 124 MB/s
+418928+0 records in
+418928+0 records out
+418928 bytes (419 kB, 409 KiB) copied, 0.687623 s, 609 kB/s
+INFO: [v++ 82-1017] deleting existing qemu_args.txt
+INFO: [v++ 82-1016] deleting existing pmc_args.txt
+INFO: [v++ 82-3854] deleting existing cfg directory
+INFO: [v++ 82-3501] Deleting existing emulation_data directory
+INFO: [v++ 82-1069] deleting existing sim directory
+INFO: [v++ 82-1014] deleting existing launch_hw_emulator.sh
+INFO: [v++ 82-1022] generating /home/ailisha_shukla/comp/kernel/launch_hw_emu.sh
+INFO: [v++ 60-2460] Successfully copied a temporary xclbin to the output xclbin: /home/a
+ilisha_shukla/comp/kernel/conv3x3_l2_v3_hw_emu.xclbin
+INFO: [v++ 60-2343] Use the vitis_analyzer tool to visualize and navigate the relevant r
+eports. Run the following command.
+    vitis_analyzer /home/ailisha_shukla/comp/kernel/conv3x3_l2_v3_hw_emu.xclbin.package_
+summary
+INFO: [v++ 60-791] Total elapsed time: 0h 0m 39s
+INFO: [v++ 60-1653] Closing dispatch client.
+### conv3x3_l2_v3_hw_emu.xclbin done
+ailisha_shukla@localhost:~/comp/kernel$ export XCL_EMULATION_MODE=hw_emu
+
+ailisha_shukla@localhost:~/comp/kernel$ ./host.exe conv3x3_l2_v3_hw_emu.xclbin ../vector
+s/random_small_1 1 2>&1 | tee
+frame 16x16  mult=1225613774 shift=41  runs=1+1
+load conv3x3_l2_v3_hw_emu.xclbin
+INFO: [HW-EMU 05] Path of the simulation directory : /home/ailisha_shukla/comp/kernel/.r
+un/402425/hw_em/device0/binary_0/behav_waveform/xsim
+INFO: [HW-EMU 01] Hardware emulation runs simulation underneath. Using a large data set
+will result in long simulation times. It is recommended that a small dataset is used for
+ faster execution. The flow uses approximate models for Global memories and interconnect
+ and hence the performance data generated is approximate.
+qemu-system-microblazeel: /ps_pmc_rp@0: Disconnected clk=34454116206 ns
+
+configuring penguin scheduler mode
+scheduler config ert(0), dataflow(1), slots(16), cudma(1), cuisr(0), cdma(0), cus(1)
+
+=== metrics (docs/03-metrics.md) ===
+frame             16 x 16
+t_kernel_median   17.003156 s
+t_kernel_min      17.003156 s
+t_kernel_max      17.003156 s
+runs              1 (+1 warm-up)
+spread            0.0 %
+t_h2d             0.294867 s
+t_d2h             0.020679 s
+gops              0.001
+measured_cycles   3400631171
+mismatches        0 / 8192
+TEST PASSED!
+INFO: [HW-EMU 06-0] Waiting for the simulator process to exit
+INFO: [HW-EMU 06-1] All the simulator processes exited successfully
+INFO: [HW-EMU 07-0] Please refer the path "/home/ailisha_shukla/comp/kernel/.run/402425/
+hw_em/device0/binary_0/behav_waveform/xsim/simulate.log" for more detailed simulation in
+fos, errors and warnings.
+ailisha_shukla@localhost:~/comp/kernel$ ../results/v3/hw_emu_small.log
+-bash: ../results/v3/hw_emu_small.log: No such file or directory
+ailisha_shukla@localhost:~/comp/kernel$ tmux capture-pane -p -S -3000 > ../results/v3/hw
+_emu_small.log
+
